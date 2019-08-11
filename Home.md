@@ -16,7 +16,7 @@ Write based on your IRC nickname, sorted order.
 - raydeeam: read about django translation and struggling with his python django web app.
 - saptaks: Trying to help a friend through hard time.
 - sayan: I met a best friend of mine after a long time. Also, I rode 2nd bike of my life.
-
+- schubisu: Cycled several kilometres upwind with the family to have some fries and other deep fried stuff and got carried downwind back home.
 
 
 ## 2019-08-10
