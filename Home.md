@@ -7,6 +7,7 @@ Write based on your IRC nickname, sorted order.
 
 - brute4s99: I ate Pav-bhaji today ^_^
 - championshuttler: Closed 200 browser tabs. Feeling light
+- gargantua_kerr: met my school friends after a long time. Felt really nice.
 - j605: I completed a draft and found this wiki!
 - jasonbraganza: I went to church. I meditated for 20 minutes today. I had a heart to heart with Kushal. He inspires me lots.
 - kushal: Build a santa Lego along with Py (my first ever proper Lego).
