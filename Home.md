@@ -1,0 +1,30 @@
+Write down the best thing you did today. Feel free to write more than one line if you want to.
+Write based on your IRC nickname, sorted order.
+
+
+## 2019-08-11
+
+
+- brute4s99: I ate Pav-bhaji today ^_^
+- championshuttler: Closed 200 browser tabs. Feeling light
+- jasonbraganza: I went to church. I meditated for 20 minutes today. I had a heart to heart with Kushal. He inspires me lots.
+- kushal: Build a santa Lego along with Py (my first ever proper Lego).
+- pradhvan: Video called my parents back home.Wrote some small code snippits to get the basic idea of async.create_task() and async.sleep().
+- priyankasaggu119: Talked to dad about my new hardware exploring hobby and thus, got a green signal to exploit/experiment with his old desktop. Got to know about some useful "lsof" commands.
+- saptaks: Trying to help a friend through hard time.
+- raydeeam: read about django translation and struggling with his python django web app.
+- sayan: I met a best friend of mine after a long time. Also, I rode 2nd bike of my life.
+
+
+
+## 2019-08-10
+
+- BhaveshSGupta: Video chat with people at dgplug also a long chat with elijah
+- brute4s99: Caught up with dgplug folks at the video chat
+- jasonbraganza: I installed Ubuntu on my desktop with LUKS on the drives
+- kushal: I read a JSON file into a Rust structure.
+- pradhvan: Read about the diffrence between time.sleep() and async.sleep().
+- priyankasaggu119: I managed to sleep at 11pm and wake up at 4:20 in the morning.
+- saptaks: Wrote a blog on cleaner ES6 imports using babel and webpack
+- schubisu: pushed to his first gitlab project, a html postcard generator https://gitlab.com/schubisu/postcard
+- raydeeam: watched Gladiator movie and searched a lot about ancient rome. I did the same after playing Assassin's Creed game. Never liked history though. 
