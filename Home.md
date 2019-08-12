@@ -3,12 +3,13 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-12
 - brute4s99: pushed my first big contribution to KNotifications master
+- darshna: I learnt a lot new things for writing a good blog post.
 - gargantua_kerr: I relaxed and slept to my heart's saturation after so many days.
 - iinternaut: I came home to meet my family.
 - jasonbraganza: I meditated.
 - priyankasaggu119: I literally forced myself to change my sudo user's password via enabling "chage" on it.
-raydeeam: Wasn't feeling well so I took care of my health today.
-- darshna: i learnt a lot new things for writing a good blog post.
+- raydeeam: Wasn't feeling well,  so I took care of my health today.
+
 
 ## 2019-08-11
 
