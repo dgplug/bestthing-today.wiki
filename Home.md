@@ -16,7 +16,7 @@ Write based on your IRC nickname, sorted order.
 - priyankasaggu119: I literally forced myself to change my sudo user's password via enabling "chage" on it.
 - raydeeam: Wasn't feeling well,  so I took care of my health today.
 - saptaks: Setup a huge chunk of frontend testing with jest
-
+- schubisu: Enjoyed a full day at the beach, building sand constructs and reading about Extreme Programming
 
 ## 2019-08-11
 
@@ -27,7 +27,6 @@ Write based on your IRC nickname, sorted order.
 - j605: I completed a draft and found this wiki!
 - jasonbraganza: I went to church. I meditated for 20 minutes today. I had a heart to heart with Kushal. He inspires me lots.
 - kushal: Build a santa Lego along with Py (my first ever proper Lego).
-- nightwarrior-xxx: Solved some matrix inverse problems and asked by Dad to introduce my sister to the World of Programming.
 - pradhvan: Video called my parents back home.Wrote some small code snippits to get the basic idea of async.create_task() and async.sleep().
 - priyankasaggu119: Talked to dad about my new hardware exploring hobby and thus, got a green signal to exploit/experiment with his old desktop. Got to know about some useful "lsof" commands.
 - raydeeam: read about django translation and struggling with his python django web app.
