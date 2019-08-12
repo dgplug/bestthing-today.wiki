@@ -8,6 +8,7 @@ Write based on your IRC nickname, sorted order.
 - darshna: I learnt a lot new things for writing a good blog post.
 - gargantua_kerr: I relaxed and slept to my heart's saturation after so many days.
 - iinternaut: I came home to meet my family.
+- j605: I had coffee with a friend after a long time (in relativistic terms :D).
 - jasonbraganza: I meditated.
 - kushal: Visited senior physiotherapist and had some therapy today.
 - mrinalraj_ : I pushed 20 commits to git contribution project.
