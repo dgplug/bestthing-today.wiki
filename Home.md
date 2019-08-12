@@ -2,6 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2019-08-12
+- brute4s99: pushed my first big contribution to KNotifications master
 - iinternaut: I came home to meet my family.
 - jasonbraganza: I meditated.
 - priyankasaggu119: I literally forced myself to change my sudo user's password via enabling "chage" on it.
