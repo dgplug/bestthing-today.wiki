@@ -7,6 +7,7 @@ Write based on your IRC nickname, sorted order.
 - gargantua_kerr: I relaxed and slept to my heart's saturation after so many days.
 - iinternaut: I came home to meet my family.
 - jasonbraganza: I meditated.
+- pradhvan: bought a star wars model, The Last Jedi Kylo Ren's TIE Silencer. 
 - priyankasaggu119: I literally forced myself to change my sudo user's password via enabling "chage" on it.
 - raydeeam: Wasn't feeling well,  so I took care of my health today.
 
