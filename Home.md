@@ -6,6 +6,7 @@ Write based on your IRC nickname, sorted order.
 - iinternaut: I came home to meet my family.
 - jasonbraganza: I meditated.
 - priyankasaggu119: I literally forced myself to change my sudo user's password via enabling "chage" on it.
+- darshna: i learnt a lot new things for writing a good blog post.
 
 ## 2019-08-11
 
