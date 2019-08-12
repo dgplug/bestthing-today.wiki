@@ -17,6 +17,7 @@ Write based on your IRC nickname, sorted order.
 - raydeeam: Wasn't feeling well,  so I took care of my health today.
 - saptaks: Setup a huge chunk of frontend testing with jest
 - schubisu: Enjoyed a full day at the beach, building sand constructs and reading about Extreme Programming
+- sidntrivedi: Helped a blind man find his seat in the train.
 
 ## 2019-08-11
 
