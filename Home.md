@@ -12,6 +12,7 @@ Write based on your IRC nickname, sorted order.
 - jasonbraganza: I meditated.
 - kushal: Visited senior physiotherapist and had some therapy today.
 - mrinalraj_ : I pushed 20 commits to git contribution project.
+- nightwarrior-xxx: Asked my Dad to introduce my Sister to the World of Programming.
 - pradhvan: bought a star wars model, The Last Jedi Kylo Ren's TIE Silencer. 
 - priyankasaggu119: I literally forced myself to change my sudo user's password via enabling "chage" on it.
 - raydeeam: Wasn't feeling well,  so I took care of my health today.
