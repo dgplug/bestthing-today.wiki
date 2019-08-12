@@ -11,6 +11,7 @@ Write based on your IRC nickname, sorted order.
 - pradhvan: bought a star wars model, The Last Jedi Kylo Ren's TIE Silencer. 
 - priyankasaggu119: I literally forced myself to change my sudo user's password via enabling "chage" on it.
 - raydeeam: Wasn't feeling well,  so I took care of my health today.
+- saptaks: Setup a huge chunk of frontend testing with jest
 
 
 ## 2019-08-11
