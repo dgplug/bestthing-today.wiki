@@ -3,6 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-12
 - jasonbraganza: I meditated.
+- priyankasaggu119: I literally forced myself to change my sudo user's password via enabling "chage" on it.
 
 ## 2019-08-11
 
