@@ -4,7 +4,7 @@ Write based on your IRC nickname, sorted order.
 ## 2019-08-12
 - BhaveshSGupta: Figured out how to changed Color scheme in my bash on windows(permanently). Vim to follow next. 
 - brute4s99: pushed my first big contribution to KNotifications master
-- championshuttler - Ate crepes for the first time.
+- championshuttler: Ate crepes for the first time.
 - darshna: I learnt a lot new things for writing a good blog post.
 - gargantua_kerr: I relaxed and slept to my heart's saturation after so many days.
 - iinternaut: I came home to meet my family.
