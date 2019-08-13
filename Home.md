@@ -2,7 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2019-08-13
-- darshna: I got a blood test done today and saw an amazing thing, the tip of the needle was burnt and broken and then they disposed it. I am reading abouy python now, got a good inspiration from a dgplug folk!
+- darshna: I got a blood test done today and saw an amazing thing, the tip of the needle was burnt and broken and then they disposed it. I am reading about python now, got a good inspiration from a dgplug folk!
 
 - jasonbraganza: I meditated today. I learnt to shave with a straight razor. I watched a video on being inclusive. I read an article on the power of good books and stories, helping people be comfortable with who they are and to combat depression
 
