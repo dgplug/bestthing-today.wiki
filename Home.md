@@ -5,7 +5,7 @@ Write based on your IRC nickname, sorted order.
 - darshna: I got a blood test done today and saw an amazing thing, the tip of the needle was burnt and broken and then they disposed it. I am reading about python now, got a good inspiration from a dgplug folk!
 - jasonbraganza: I meditated today. I learnt to shave with a straight razor. I watched a video on being inclusive. I read an article on the power of good books and stories, helping people be comfortable with who they are and to combat depression.
 - pradhvan: Brainstormed with a friend on a bug he had been stuck since morning.
-- priyankasaggu119: I walked for a good while in the morning and managed to get myself a deep sleep.
+- priyankasaggu119: I walked for a good while in the morning and managed to get myself a deep sleep. I watched  [The Computer Chronicles - Hypercard (1987)](https://www.youtube.com/watch?v=FquNpWdf9vg).
 - saptaks: Drove a scooty today for the first time. Swam for 1 hour.
 
 ## 2019-08-12
