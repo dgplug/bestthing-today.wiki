@@ -9,6 +9,7 @@ Write based on your IRC nickname, sorted order.
 - pradhvan: Brainstormed with a friend on a bug he had been stuck since morning.
 - priyankasaggu119: I walked for a good while in the morning and managed to get myself a deep sleep. I watched  [The Computer Chronicles - Hypercard (1987)](https://www.youtube.com/watch?v=FquNpWdf9vg).
 - saptaks: Drove a scooty today for the first time. Swam for 1 hour.
+- schubisu: Wrote an article to invite to a local "Free Software in schools" meeting, and ate a big pan of fish.
 
 ## 2019-08-12
 
