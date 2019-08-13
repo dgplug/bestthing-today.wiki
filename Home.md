@@ -5,6 +5,7 @@ Write based on your IRC nickname, sorted order.
 - BhaveshSGupta: Listened to some of old songs after quite long time. Learned bit of React. Saw some old git repository and remembering why I had made them made me smile :)
 - brute4s99: Cleared a lot of stale patches.
 - darshna: I got a blood test done today and saw an amazing thing, the tip of the needle was burnt and broken and then they disposed it. I am reading about python now, got a good inspiration from a dgplug folk!
+- gargantua_kerr: I found an interesting project to contribute to.
 - jasonbraganza: I meditated today. I learnt to shave with a straight razor. I watched a video on being inclusive. I read an article on the power of good books and stories, helping people be comfortable with who they are and to combat depression.
 - kushal: I slept well enough.
 - pradhvan: Brainstormed with a friend on a bug he had been stuck since morning.
