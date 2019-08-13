@@ -1,7 +1,12 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2019-08-13
+
+- jasonbraganza: I meditated today
+
 ## 2019-08-12
+
 - BhaveshSGupta: Figured out how to changed Color scheme in my bash on windows(permanently). Vim to follow next. 
 - brute4s99: pushed my first big contribution to KNotifications master
 - championshuttler: Ate crepes for the first time.
