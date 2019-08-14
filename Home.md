@@ -2,10 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2019-08-15
+
 - raukadah - Finally things on which I was working from last 8 weeks, is working in production, It is all about testing stuff on RHEL8 and CentOS 7 and making sure both works very well irrespective of different distros.
 
 ## 2019-08-14
-- django_master: Sat for placements for first time with a company called NISSAN DIGITAL. I had to shave my beard properly for sitting in placements :(.
+
 - j605: TIL `git add --intent-to-add` to add untracked files to the index but not stage them.
 - jasonbraganza: I meditated today! was in lots of pain, and today’s physio felt really good! 
 - kushal: Very good physio experience.
@@ -13,6 +14,7 @@ Write based on your IRC nickname, sorted order.
 - schubisu: finally understood differenciating between integration tests and unit tests, reading the Rust Book and Extreme Programming practices. Also deleted his google and dropbox accounts.
 
 ## 2019-08-13
+
 - BhaveshSGupta: Listened to some of old songs after quite long time. Learned bit of React. Saw some old git repository and remembering why I had made them made me smile :)
 - brute4s99: Cleared a lot of stale patches.
 - darshna: I got a blood test done today and saw an amazing thing, the tip of the needle was burnt and broken and then they disposed it. I am reading about python now, got a good inspiration from a dgplug folk!
