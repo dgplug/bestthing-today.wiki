@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2019-08-15
+- raukadah - Finally things on which I was working from last 8 weeks, is working in production, It is all about testing stuff on RHEL8 and CentOS 7 and making sure both works very well irrespective of different distros.
+
 ## 2019-08-14
 - django_master: Sat for placements for first time with a company called NISSAN DIGITAL. I had to shave my beard properly for sitting in placements :(.
 - j605: TIL `git add --intent-to-add` to add untracked files to the index but not stage them.
