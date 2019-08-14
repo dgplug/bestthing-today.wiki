@@ -2,7 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2019-08-14
-
+- j605: TIL `git add --intent-to-add` to add untracked files to the index but not stage them.
 - jasonbraganza: I meditated today! was in lots of pain, and today’s physio felt really good! 
 
 ## 2019-08-13
