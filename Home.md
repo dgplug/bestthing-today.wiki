@@ -8,6 +8,7 @@ Write based on your IRC nickname, sorted order.
 - django_master: Sat for placements for first time with a company called NISSAN DIGITAL. I had to shave my beard properly for sitting in placements :(.
 - j605: TIL `git add --intent-to-add` to add untracked files to the index but not stage them.
 - jasonbraganza: I meditated today! was in lots of pain, and today’s physio felt really good! 
+- kushal: Very good physio experience.
 - priyankasaggu119: I finally managed to finish a very long hanging boring (but extremely important), personal work. So, now, I have "one less thing" to stress about.
 - schubisu: finally understood differenciating between integration tests and unit tests, reading the Rust Book and Extreme Programming practices. Also deleted his google and dropbox accounts.
 
