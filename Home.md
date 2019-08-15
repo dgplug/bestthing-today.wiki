@@ -6,7 +6,7 @@ Write based on your IRC nickname, sorted order.
 - darshna: I recorded my first ever audio story in an almost proper studio, and cleaned my college campus with some of my friends.
 - jasonbraganza: I meditated. Am sick, so taking care of myself today.
 - pradhvan: Spend time with my family.
-- priyankasaggu119: I finished another long-held work and finally enjoying my productive mornings.
+- priyankasaggu119: I finished another long-held work of sending emails and finally enjoying my productive mornings. Received lots of messages from people saying "you made my day" after they got my emails.
 - django_master: Made chai and popcorn for my family.
 - raukadah: Finally things on which I was working from last 8 weeks, is working in production, It is all about testing stuff on RHEL8 and CentOS 7 and making sure both works very well irrespective of different distros.
 - schubisu: Bought a big bag of cheese of different kinds, and stopped znc service on the server in exchange for a tmux+weechat setup.
