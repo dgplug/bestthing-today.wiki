@@ -9,6 +9,7 @@ Write based on your IRC nickname, sorted order.
 - priyankasaggu119: I finished another long-held work and finally enjoying my productive mornings.
 - django_master: Made chai and popcorn for my family.
 - raukadah: Finally things on which I was working from last 8 weeks, is working in production, It is all about testing stuff on RHEL8 and CentOS 7 and making sure both works very well irrespective of different distros.
+- schubisu: Bought a big bag of cheese of different kinds, and stopped znc service on the server in exchange for a tmux+weechat setup.
 
 ## 2019-08-14
 
