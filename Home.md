@@ -3,6 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-15
 
+- jasonbraganza: I meditated. Am sick, so taking care of myself today.
 - priyankasaggu119: I finished another long-held work and finally enjoying my productive mornings.
 - raukadah: Finally things on which I was working from last 8 weeks, is working in production, It is all about testing stuff on RHEL8 and CentOS 7 and making sure both works very well irrespective of different distros.
 
