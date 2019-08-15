@@ -3,6 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-15
 
+- darshna: I recorded my first ever audio story in an almost proper studio, and cleaned my college campus with some of my friends.
 - jasonbraganza: I meditated. Am sick, so taking care of myself today.
 - pradhvan: Spend time with my family.
 - priyankasaggu119: I finished another long-held work and finally enjoying my productive mornings.
