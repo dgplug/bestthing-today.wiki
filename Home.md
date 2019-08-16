@@ -4,6 +4,7 @@ Write based on your IRC nickname, sorted order.
 ## 2019-08-16
 - BhaveshSGupta: Cleaned excess soil from home using hoe
 - brute4s99: Finally fixed a 3-month long-standing issue.
+- gargantua-kerr: Learnt about Linux booting process tinkered with initramfs.
 - j605: I had dosa with friends and submitted the printed copy of the thesis.
 - jasonbraganza: I meditated! I’m happy :) I got my Lightroom back! (Albeit in a Windows VM.) I can indulge and play with my photos again :) I rested today. Indulged in sleeping and reading.
 - kushal: Avoided one medical emergency. I can sleep now after a day.
@@ -14,6 +15,7 @@ Write based on your IRC nickname, sorted order.
 - BhaveshSGupta: Travelled home and fun time playing with niece
 - brute4s99: did not eat fast food at all. xD
 - darshna: I recorded my first ever audio story in an almost proper studio, and cleaned my college campus with some of my friends.
+- gargantua-kerr: Was sick. Rested and felt a little better.
 - jasonbraganza: I meditated. Am sick, so taking care of myself today.
 - pradhvan: Spend time with my family.
 - priyankasaggu119: I finished another long-held work of sending emails and finally enjoying my productive mornings. Received lots of messages from people saying "you made my day" after they got my emails.
