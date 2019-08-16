@@ -2,11 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2019-08-16
-
+- brute4s99: Finally fixed a 3 month long standing issue.
 - jasonbraganza: I meditated! I’m happy :) I got my Lightroom back! (Albeit in a Windows VM.) I can indulge and play with my photos again :)
 
 ## 2019-08-15
-
+- brute4s99: did not eat fast food at all. xD
 - darshna: I recorded my first ever audio story in an almost proper studio, and cleaned my college campus with some of my friends.
 - jasonbraganza: I meditated. Am sick, so taking care of myself today.
 - pradhvan: Spend time with my family.
