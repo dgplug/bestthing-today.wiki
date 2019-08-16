@@ -3,6 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-16
 - brute4s99: Finally fixed a 3-month long-standing issue.
+- j605: I had dosa with friends and submitted the printed copy of the thesis.
 - jasonbraganza: I meditated! I’m happy :) I got my Lightroom back! (Albeit in a Windows VM.) I can indulge and play with my photos again :) I rested today. Indulged in sleeping and reading.
 - priyankasaggu119: I received a return gift which is *much huge/precious* than the gift itself.
 
