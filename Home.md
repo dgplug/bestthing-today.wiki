@@ -7,6 +7,7 @@ Write based on your IRC nickname, sorted order.
 - j605: I had dosa with friends and submitted the printed copy of the thesis.
 - jasonbraganza: I meditated! I’m happy :) I got my Lightroom back! (Albeit in a Windows VM.) I can indulge and play with my photos again :) I rested today. Indulged in sleeping and reading.
 - kushal: Avoided one medical emergency. I can sleep now after a day.
+- pradhvan: Caught up with championshuttler and philomath after one year, later all of us went to watch a stand up special by Kunal Kamra.
 - priyankasaggu119: I received a return gift which is *much huge/precious* than the gift itself.
 
 ## 2019-08-15
