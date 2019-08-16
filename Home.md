@@ -2,6 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2019-08-16
+- BhaveshSGupta: Cleaned excess soil from home using hoe
 - brute4s99: Finally fixed a 3-month long-standing issue.
 - j605: I had dosa with friends and submitted the printed copy of the thesis.
 - jasonbraganza: I meditated! I’m happy :) I got my Lightroom back! (Albeit in a Windows VM.) I can indulge and play with my photos again :) I rested today. Indulged in sleeping and reading.
@@ -9,6 +10,7 @@ Write based on your IRC nickname, sorted order.
 - priyankasaggu119: I received a return gift which is *much huge/precious* than the gift itself.
 
 ## 2019-08-15
+- BhaveshSGupta: Travelled home and fun time playing with niece
 - brute4s99: did not eat fast food at all. xD
 - darshna: I recorded my first ever audio story in an almost proper studio, and cleaned my college campus with some of my friends.
 - jasonbraganza: I meditated. Am sick, so taking care of myself today.
@@ -19,7 +21,7 @@ Write based on your IRC nickname, sorted order.
 - schubisu: Bought a big bag of cheese of different kinds, and stopped znc service on the server in exchange for a tmux+weechat setup.
 
 ## 2019-08-14
-
+- BhaveshSGupta: Got an extension to work on project more and to add more features.
 - gargantua_kerr: Made 2 PRs which got merged.
 - j605: TIL `git add --intent-to-add` to add untracked files to the index but not stage them.
 - jasonbraganza: I meditated today! was in lots of pain, and today’s physio felt really good! 
