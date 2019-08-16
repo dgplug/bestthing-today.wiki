@@ -3,7 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-16
 - brute4s99: Finally fixed a 3 month long standing issue.
-- jasonbraganza: I meditated! I’m happy :) I got my Lightroom back! (Albeit in a Windows VM.) I can indulge and play with my photos again :)
+- jasonbraganza: I meditated! I’m happy :) I got my Lightroom back! (Albeit in a Windows VM.) I can indulge and play with my photos again :) I rested today. Indulged in sleeping and reading.
 
 ## 2019-08-15
 - brute4s99: did not eat fast food at all. xD
