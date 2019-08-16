@@ -10,6 +10,7 @@ Write based on your IRC nickname, sorted order.
 - kushal: Avoided one medical emergency. I can sleep now after a day.
 - pradhvan: Caught up with championshuttler and philomath after one year, later all of us went to watch a stand up special by Kunal Kamra.
 - priyankasaggu119: I received a return gift which is *much huge/precious* than the gift itself.
+- schubisu: drove home, upgraded the server to Ubuntu-Server 18.04 and finally won the struggle against nginx/apache2/php-fpm/nextcloud with blood, sweat and tears.
 
 ## 2019-08-15
 - BhaveshSGupta: Travelled home and fun time playing with niece
