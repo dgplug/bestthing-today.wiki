@@ -4,7 +4,7 @@ Write based on your IRC nickname, sorted order.
 ## 2019-08-17
 
 - jasonbraganza: I meditated :) Had the best night’s sleep in a long time
-- priyankasaggu119: I read a book. Worked on 2 small side projects.
+- priyankasaggu119: I read a book. Worked on 2 small side projects (one finished and other in progress).
 - saptaks: I installed debian and wrote a setup.sh script to set my new machine up.
 
 ## 2019-08-16
