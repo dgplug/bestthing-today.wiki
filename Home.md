@@ -3,7 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-17
 
-jasonbraganza: I meditated :) Had the best night’s sleep in a long time
+- jasonbraganza: I meditated :) Had the best night’s sleep in a long time
 - saptaks: I installed debian and wrote a setup.sh script to set my new machine up.
 
 ## 2019-08-16
