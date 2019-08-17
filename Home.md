@@ -1,6 +1,10 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2019-08-17
+
+jasonbraganza: I meditated :) Had the best night’s sleep in a long time
+
 ## 2019-08-16
 - BhaveshSGupta: Cleaned excess soil from home using hoe
 - brute4s99: Finally fixed a 3-month long-standing issue.
