@@ -2,6 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2019-08-17
+- darshna: spent some time with my dad cooking food for dinner.
 - j605: Had salted caramel almond desert (yummy!) and biked around the outskirts for an hour.
 - jasonbraganza: I meditated :) Had the best night’s sleep in a long time
 - priyankasaggu119: I read a book. Worked on 2 small side projects (one finished and other in progress).
