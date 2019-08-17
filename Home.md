@@ -6,6 +6,7 @@ Write based on your IRC nickname, sorted order.
 - jasonbraganza: I meditated :) Had the best night’s sleep in a long time
 - priyankasaggu119: I read a book. Worked on 2 small side projects (one finished and other in progress).
 - saptaks: I installed debian and wrote a setup.sh script to set my new machine up.
+- schubisu: Deleted two old bank accounts (or atleast submitted ticket giving the order)
 
 ## 2019-08-16
 - BhaveshSGupta: Cleaned excess soil from home using hoe
