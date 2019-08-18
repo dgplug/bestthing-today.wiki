@@ -7,7 +7,7 @@ Write based on your IRC nickname, sorted order.
 - django_master: Solved a competitive program and got AC on the first submission itself
 - gargantua_kerr: Helped my friend today. Worked in a team.
 - matorix: Learnt to extract text from PDFs using textract
-- priyankasaggu119: I cooked for all three times and the whole family ate together after so long.
+- priyankasaggu119: I cooked for all three times and the whole family ate together after so long. I heard personal finance podcasts for ~2 hours.
 - sap143: We had video call for more than 2 hours that was great for me suddenly we taking interested in upgrading fedora 20 to fedora 30 in Darshana`s Desktop.
 - saptaks: wrote a lot of code for 3 different projects.
 - sayan: We installed Fedora 30 over a video call on darshna's laptop.
