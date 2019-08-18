@@ -5,6 +5,7 @@ Write based on your IRC nickname, sorted order.
 
 - jasonbraganza: I meditated. I went to church.
 - django_master: Solved a competitive program and got AC on the first submission itself
+- matorix: Learnt to extract text from PDFs using textract
 
 
 ## 2019-08-17
