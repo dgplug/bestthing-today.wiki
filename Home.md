@@ -7,6 +7,7 @@ Write based on your IRC nickname, sorted order.
 - django_master: Solved a competitive program and got AC on the first submission itself
 - matorix: Learnt to extract text from PDFs using textract
 - priyankasaggu119: I cooked for all three times and the whole family ate together after so long.
+- sayan: We installed Fedora 30 over a video call on darshna's laptop.
 - schubisu: Did a complete make-over to his dotfiles, switched from offlineimaps to mbsync.
 
 ## 2019-08-17
