@@ -1,6 +1,10 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2019-08-18
+
+jasonbraganza: I meditated. I went to church.
+
 ## 2019-08-17
 - darshna: spent some time with my dad cooking food for dinner.
 - j605: Had salted caramel almond desert (yummy!) and biked around the outskirts for an hour.
