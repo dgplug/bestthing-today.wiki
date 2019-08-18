@@ -8,6 +8,7 @@ Write based on your IRC nickname, sorted order.
 - matorix: Learnt to extract text from PDFs using textract
 - priyankasaggu119: I cooked for all three times and the whole family ate together after so long.
 - sap143: We had video call for more than 2 hours that was great for me suddenly we taking interested in upgrading fedora 20 to fedora 30 in Darshana`s Desktop.
+- saptaks: wrote a lot of code for 3 different projects.
 - sayan: We installed Fedora 30 over a video call on darshna's laptop.
 - schubisu: Did a complete make-over to his dotfiles, switched from offlineimaps to mbsync.
 
