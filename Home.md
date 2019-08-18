@@ -3,7 +3,9 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-18
 
-jasonbraganza: I meditated. I went to church.
+- jasonbraganza: I meditated. I went to church.
+- django_master: Solved a competitive program and got AC on the first submission itself
+
 
 ## 2019-08-17
 - darshna: spent some time with my dad cooking food for dinner.
