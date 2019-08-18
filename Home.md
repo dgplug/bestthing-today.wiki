@@ -5,6 +5,7 @@ Write based on your IRC nickname, sorted order.
 
 - jasonbraganza: I meditated. I went to church.
 - django_master: Solved a competitive program and got AC on the first submission itself
+- gargantua_kerr: Helped my friend today. Worked in a team.
 - matorix: Learnt to extract text from PDFs using textract
 - priyankasaggu119: I cooked for all three times and the whole family ate together after so long.
 - sap143: We had video call for more than 2 hours that was great for me suddenly we taking interested in upgrading fedora 20 to fedora 30 in Darshana`s Desktop.
@@ -14,6 +15,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-17
 - darshna: spent some time with my dad cooking food for dinner.
+- gargantua_kerr: Was sick. Rested well.
 - j605: Had salted caramel almond desert (yummy!) and biked around the outskirts for an hour.
 - jasonbraganza: I meditated :) Had the best night’s sleep in a long time
 - kushal: Pair programmed with cousin sister over video and moved <https://kushaldas.in> to a new server
