@@ -11,7 +11,7 @@ Write based on your IRC nickname, sorted order.
 
 - gargantua_kerr: Helped my friend today. Worked in a team.
 - jasonbraganza: I meditated. I went to church.
-- kushal: Wrote some code to monitor life network traffic
+- kushal: Wrote some code to monitor live network traffic
 - matorix: Learnt to extract text from PDFs using textract
 - priyankasaggu119: I cooked for all three times and the whole family ate together after so long. I heard personal finance podcasts for ~2 hours.
 - sap143: We had video call for more than 2 hours that was great for me suddenly we taking interested in upgrading fedora 20 to fedora 30 in Darshana`s Desktop.
