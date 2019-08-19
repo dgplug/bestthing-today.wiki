@@ -4,6 +4,7 @@ Write based on your IRC nickname, sorted order.
 ## 2019-08-19
 
 - jasonbraganza: I meditated!
+- saptaks: Shouted at a freelancing client on chat. My team lead agreed to a particular argument by me against his comment in a PR. :)
 
 ## 2019-08-18
 
