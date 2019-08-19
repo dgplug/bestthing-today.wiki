@@ -4,12 +4,10 @@ Write based on your IRC nickname, sorted order.
 ## 2019-08-19
 
 - jasonbraganza: I meditated!
+- priyankasaggu119: I finished one more side project. 
 - saptaks: Shouted at a freelancing client on chat. My team lead agreed to a particular argument by me against his comment in a PR. :)
 
 ## 2019-08-18
-
-
-
 - gargantua_kerr: Helped my friend today. Worked in a team.
 - jasonbraganza: I meditated. I went to church.
 - kushal: Wrote some code to monitor live network traffic
