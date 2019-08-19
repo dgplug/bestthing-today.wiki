@@ -6,6 +6,7 @@ Write based on your IRC nickname, sorted order.
 - jasonbraganza: I meditated!
 - priyankasaggu119: I finished one more side project. 
 - saptaks: Shouted at a freelancing client on chat. My team lead agreed to a particular argument by me against his comment in a PR. :)
+- sayan: I submitted two PRs today. I had my first class of intermediate swimming classes and also played TT after a long time.
 
 ## 2019-08-18
 - gargantua_kerr: Helped my friend today. Worked in a team.
