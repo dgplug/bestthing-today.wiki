@@ -9,6 +9,7 @@ Write based on your IRC nickname, sorted order.
 - j605: Got some administrative work done early morning to get it out of the way!
 - jasonbraganza: I meditated :)
 - kushal: Found one issue in a PR I was reviewing.
+- priyankasaggu119: I read a lot.
 - utkarsh2102: Learned about bestthing-today and loved it! :D
 
 ## 2019-08-19
