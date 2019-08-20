@@ -6,6 +6,7 @@ Write based on your IRC nickname, sorted order.
 - jasonbraganza: I meditated :)
 
 ## 2019-08-19
+- BhaveshSGupta: Completed small project which is going in office
 - j605: I had a video call with an old friend :)
 - jasonbraganza: I meditated!
 - priyankasaggu119: I finished one more side project. 
@@ -13,6 +14,7 @@ Write based on your IRC nickname, sorted order.
 - sayan: I submitted two PRs today. I had my first class of intermediate swimming classes and also played TT after a long time.
 
 ## 2019-08-18
+- BhaveshSGupta: We broke previous longest video call record on #dgplug
 - gargantua_kerr: Helped my friend today. Worked in a team.
 - jasonbraganza: I meditated. I went to church.
 - kushal: Wrote some code to monitor live network traffic
@@ -24,6 +26,7 @@ Write based on your IRC nickname, sorted order.
 - schubisu: Did a complete make-over to his dotfiles, switched from offlineimaps to mbsync.
 
 ## 2019-08-17
+- BhaveshSGupta: Had a great sleep of almost 10 hrs after such long time
 - darshna: spent some time with my dad cooking food for dinner.
 - gargantua_kerr: Was sick. Rested well.
 - j605: Had salted caramel almond desert (yummy!) and biked around the outskirts for an hour.
