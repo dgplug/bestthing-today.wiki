@@ -4,6 +4,7 @@ Write based on your IRC nickname, sorted order.
 ## 2019-08-20
 - j605: Got some administrative work done early morning to get it out of the way!
 - jasonbraganza: I meditated :)
+- utkarsh2102: Learned about bestthing-today and loved it! :D
 
 ## 2019-08-19
 - BhaveshSGupta: Completed small project which is going in office
