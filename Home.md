@@ -2,11 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2019-08-20
-
+- j605: Got some administrative work done early morning to get it out of the way!
 - jasonbraganza: I meditated :)
 
 ## 2019-08-19
-
+- j605: I had a video call with an old friend :)
 - jasonbraganza: I meditated!
 - priyankasaggu119: I finished one more side project. 
 - saptaks: Shouted at a freelancing client on chat. My team lead agreed to a particular argument by me against his comment in a PR. :)
