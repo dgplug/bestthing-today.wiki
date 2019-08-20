@@ -1,6 +1,10 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2019-08-20
+
+jasonbraganza: I meditated :)
+
 ## 2019-08-19
 
 - jasonbraganza: I meditated!
