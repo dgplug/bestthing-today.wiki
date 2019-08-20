@@ -2,12 +2,17 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2019-08-20
+
+
+## 2019-08-20
+
 - j605: Got some administrative work done early morning to get it out of the way!
 - jasonbraganza: I meditated :)
 - kushal: Found one issue in a PR I was reviewing.
 - utkarsh2102: Learned about bestthing-today and loved it! :D
 
 ## 2019-08-19
+
 - BhaveshSGupta: Completed small project which is going in office
 - j605: I had a video call with an old friend :)
 - jasonbraganza: I meditated!
@@ -17,6 +22,7 @@ Write based on your IRC nickname, sorted order.
 - sayan: I submitted two PRs today. I had my first class of intermediate swimming classes and also played TT after a long time.
 
 ## 2019-08-18
+
 - BhaveshSGupta: We broke previous longest video call record on #dgplug
 - gargantua_kerr: Helped my friend today. Worked in a team.
 - jasonbraganza: I meditated. I went to church.
@@ -29,6 +35,7 @@ Write based on your IRC nickname, sorted order.
 - schubisu: Did a complete make-over to his dotfiles, switched from offlineimaps to mbsync.
 
 ## 2019-08-17
+
 - BhaveshSGupta: Had a great sleep of almost 10 hrs after such long time
 - darshna: spent some time with my dad cooking food for dinner.
 - gargantua_kerr: Was sick. Rested well.
@@ -40,6 +47,7 @@ Write based on your IRC nickname, sorted order.
 - schubisu: Deleted two old bank accounts (or atleast submitted ticket giving the order)
 
 ## 2019-08-16
+
 - BhaveshSGupta: Cleaned excess soil from home using hoe
 - brute4s99: Finally fixed a 3-month long-standing issue.
 - gargantua-kerr: Learnt about Linux booting process tinkered with initramfs.
@@ -52,6 +60,7 @@ Write based on your IRC nickname, sorted order.
 - schubisu: drove home, upgraded the server to Ubuntu-Server 18.04 and finally won the struggle against nginx/apache2/php-fpm/nextcloud with blood, sweat and tears.
 
 ## 2019-08-15
+
 - BhaveshSGupta: Travelled home and fun time playing with niece
 - brute4s99: did not eat fast food at all. xD
 - darshna: I recorded my first ever audio story in an almost proper studio, and cleaned my college campus with some of my friends.
@@ -64,6 +73,7 @@ Write based on your IRC nickname, sorted order.
 - schubisu: Bought a big bag of cheese of different kinds, and stopped znc service on the server in exchange for a tmux+weechat setup.
 
 ## 2019-08-14
+
 - BhaveshSGupta: Got an extension to work on project more and to add more features.
 - gargantua_kerr: Made 2 PRs which got merged.
 - j605: TIL `git add --intent-to-add` to add untracked files to the index but not stage them.
