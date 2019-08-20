@@ -3,7 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-21
 
-jasonbraganza: I meditated :)
+- jasonbraganza: I meditated :)
 
 
 ## 2019-08-20
