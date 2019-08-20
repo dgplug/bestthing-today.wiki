@@ -4,12 +4,14 @@ Write based on your IRC nickname, sorted order.
 ## 2019-08-20
 - j605: Got some administrative work done early morning to get it out of the way!
 - jasonbraganza: I meditated :)
+- kushal: Found one issue in a PR I was reviewing.
 - utkarsh2102: Learned about bestthing-today and loved it! :D
 
 ## 2019-08-19
 - BhaveshSGupta: Completed small project which is going in office
 - j605: I had a video call with an old friend :)
 - jasonbraganza: I meditated!
+- kushal: Wrote some golang code after a long time.
 - priyankasaggu119: I finished one more side project. 
 - saptaks: Shouted at a freelancing client on chat. My team lead agreed to a particular argument by me against his comment in a PR. :)
 - sayan: I submitted two PRs today. I had my first class of intermediate swimming classes and also played TT after a long time.
