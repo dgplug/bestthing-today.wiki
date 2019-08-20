@@ -1,13 +1,15 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
-## 2019-08-20
+## 2019-08-21
+
+jasonbraganza: I meditated :)
 
 
 ## 2019-08-20
 
 - j605: Got some administrative work done early morning to get it out of the way!
-- jasonbraganza: I meditated :)
+- jasonbraganza: I meditated :) spent the day with an old friend.
 - kushal: Found one issue in a PR I was reviewing.
 - priyankasaggu119: I read a lot and heard some podcasts.
 - utkarsh2102: Learned about bestthing-today and loved it! :D
