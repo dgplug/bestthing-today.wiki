@@ -7,6 +7,7 @@ Write based on your IRC nickname, sorted order.
 - jasonbraganza: I meditated :) i know you might be tired of hearing it every day, but those 5-15 minutes bring me joy and are often the only good, best parts of my day!
 - kushal: Figured out a few common mistakes while installing Tails on a vm.
 - priyankasaggu119: I finally have a desktop too on my desk. :)
+- matorix: updated gems in project after a long time due to security alerts from Github :P
 
 
 ## 2019-08-20
