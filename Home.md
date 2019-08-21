@@ -9,6 +9,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-20
 
+- BhaveshSGupta: Spent another day to learn python and git
 - j605: Got some administrative work done early morning to get it out of the way!
 - jasonbraganza: I meditated :) spent the day with an old friend.
 - kushal: Found one issue in a PR I was reviewing.
