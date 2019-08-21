@@ -3,7 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-21
 
-- jasonbraganza: I meditated :)
+- jasonbraganza: I meditated :) i know you might be tired of hearing it every day, but those 5-15 minutes bring me joy and are often the only good, best parts of my day!
 
 
 ## 2019-08-20
