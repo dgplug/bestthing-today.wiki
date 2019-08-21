@@ -2,6 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2019-08-21
+- darshna__: gave some time to myself, spent some moments alone and relaxed. 
 
 - jasonbraganza: I meditated :) i know you might be tired of hearing it every day, but those 5-15 minutes bring me joy and are often the only good, best parts of my day!
 
