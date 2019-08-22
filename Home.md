@@ -4,7 +4,8 @@ Write based on your IRC nickname, sorted order.
 ## 2019-08-22
 
 - jasonbraganza: I meditated! I wrote my first python program. :) 
-- kanay: wake up early and install sublime text editor. 
+- kanay: wake up early and install sublime text editor.
+- pradhvan: Started working on the blog about threading in Python. 
 
 ## 2019-08-21
 
