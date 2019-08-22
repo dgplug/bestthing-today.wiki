@@ -1,6 +1,10 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2019-08-22
+
+- jasonbraganza: I meditated! I wrote my first python program. :) 
+
 ## 2019-08-21
 
 - darshna__: gave some time to myself, spent some moments alone and relaxed. 
