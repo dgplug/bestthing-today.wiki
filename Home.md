@@ -6,6 +6,7 @@ Write based on your IRC nickname, sorted order.
 - jasonbraganza: I meditated! I wrote my first python program. and my second python program :) 
 - kanay: wake up early and install sublime text editor.
 - pradhvan: Started working on the blog about threading in Python. 
+- utkarsh2102: Got my 200th package uploaded in Debian.  
 
 ## 2019-08-21
 
