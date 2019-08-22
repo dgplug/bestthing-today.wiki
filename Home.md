@@ -6,7 +6,8 @@ Write based on your IRC nickname, sorted order.
 - jasonbraganza: I meditated! I wrote my first python program. and my second python program :) 
 - kanay: wake up early and install sublime text editor.
 - matorix: Played football and tabla after a long time today.
-- pradhvan: Started working on the blog about threading in Python. 
+- pradhvan: Started working on the blog about threading in Python.
+- priyankasaggu119: I spent a lot of time troubleshooting the cabinet's power supply problem.
 - utkarsh2102: Got my 200th package uploaded in Debian.  
 
 ## 2019-08-21
@@ -17,8 +18,6 @@ Write based on your IRC nickname, sorted order.
 - kushal: Figured out a few common mistakes while installing Tails on a vm.
 - matorix: updated gems in project after a long time due to security alerts from Github :P
 - priyankasaggu119: I finally have a desktop too on my desk. :)
-
-
 
 ## 2019-08-20
 
