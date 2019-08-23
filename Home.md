@@ -7,6 +7,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-22
 
+- gargantua_kerr: I ate rajma rice today.
 - jasonbraganza: I meditated! I wrote my first python program. and my second python program :) 
 - kanay: wake up early and install sublime text editor.
 - matorix: Played football and tabla after a long time today.
