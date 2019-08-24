@@ -9,6 +9,7 @@ Write based on your IRC nickname, sorted order.
 ## 2019-08-23
 
 - jasonbraganza: Yes! I meditated :) Wrote a stupid blog post that makes me smile and learn every time I look at it.
+- kushal: I watched a movie
 - priyankasaggu119: After a few days of slow work, today I made some decent progress. Also, experimented with some different Linux distros. :)
 
 ## 2019-08-22
