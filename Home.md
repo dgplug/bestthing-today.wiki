@@ -5,7 +5,7 @@ Write based on your IRC nickname, sorted order.
 ## 2019-08-24
 
 - jasonbraganza: I meditated :) I went to church.
-- mrinalraj_ : Almost completed the blog on how to dual boot UBUNTU 18.04 (LTS bionic)
+- mrinalraj_ : Almost completed the blog on how to dual boot UBUNTU 18.04 (LTS bionic) link : https://blogs.dgplug.org/mrinalraj/installing-ubuntu-for-the-first-time
 - sidntrivedi: I donated blood to a hospital for my friend's grandfather.
 ## 2019-08-23
 
