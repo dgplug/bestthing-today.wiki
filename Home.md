@@ -5,7 +5,7 @@ Write based on your IRC nickname, sorted order.
 ## 2019-08-24
 
 - jasonbraganza: I meditated :)
-
+- sidntrivedi: I donated blood to a hospital for my friend's grandfather.
 ## 2019-08-23
 
 - jasonbraganza: Yes! I meditated :) Wrote a stupid blog post that makes me smile and learn every time I look at it.
