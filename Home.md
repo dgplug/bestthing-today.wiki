@@ -17,6 +17,7 @@ Write based on your IRC nickname, sorted order.
 - gargantua_kerr: I ate rajma rice today.
 - jasonbraganza: I meditated! I wrote my first python program. and my second python program :) 
 - kanay: wake up early and install sublime text editor.
+- kushal: Had a good HTML discussion with saptak
 - matorix: Played football and tabla after a long time today.
 - pradhvan: Started working on the blog about threading in Python.
 - priyankasaggu119: I spent a lot of time troubleshooting the cabinet's power supply problem.
