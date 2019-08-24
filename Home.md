@@ -11,6 +11,7 @@ Write based on your IRC nickname, sorted order.
 - jasonbraganza: Yes! I meditated :) Wrote a stupid blog post that makes me smile and learn every time I look at it.
 - kushal: I watched a movie
 - priyankasaggu119: After a few days of slow work, today I made some decent progress. Also, experimented with some different Linux distros. :)
+- saptaks: Had home cooked biriyani and mutton kebabs. They were delicious. Thanks Farhaan's Mom.
 
 ## 2019-08-22
 
@@ -21,7 +22,8 @@ Write based on your IRC nickname, sorted order.
 - matorix: Played football and tabla after a long time today.
 - pradhvan: Started working on the blog about threading in Python.
 - priyankasaggu119: I spent a lot of time troubleshooting the cabinet's power supply problem.
-- utkarsh2102: Got my 200th package uploaded in Debian.  
+- saptaks: Talked marquee with kushal at 2am in night (we should do this more often). Pulled an all nighter after a loooong time.
+- utkarsh2102: Got my 200th package uploaded in Debian.
 
 ## 2019-08-21
 
@@ -31,6 +33,7 @@ Write based on your IRC nickname, sorted order.
 - kushal: Figured out a few common mistakes while installing Tails on a vm.
 - matorix: updated gems in project after a long time due to security alerts from Github :P
 - priyankasaggu119: I finally have a desktop too on my desk. :)
+- saptaks: Helped someone on codementor with flask code
 
 ## 2019-08-20
 
@@ -39,6 +42,7 @@ Write based on your IRC nickname, sorted order.
 - jasonbraganza: I meditated :) spent the day with an old friend.
 - kushal: Found one issue in a PR I was reviewing.
 - priyankasaggu119: I read a lot and heard some podcasts.
+- saptaks: My PR for frontend testing in a repo got merged. Blog coming soon!
 - utkarsh2102: Learned about bestthing-today and loved it! :D
 
 ## 2019-08-19
