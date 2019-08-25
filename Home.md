@@ -5,6 +5,7 @@ Write based on your IRC nickname, sorted order.
 ## 2019-08-25
 
 - jasonbraganza: I meditated🧘🏾‍♂️🧘🏾‍♂️🧘🏾‍♂️
+- mrinalraj_ : I completed all 7 sessions of Inner Engineering.
 
 ## 2019-08-24
 
