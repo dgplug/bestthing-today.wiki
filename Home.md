@@ -6,6 +6,7 @@ Write based on your IRC nickname, sorted order.
 
 - jasonbraganza: I meditated🧘🏾‍♂️🧘🏾‍♂️🧘🏾‍♂️
 - mrinalraj_ : I completed all 7 sessions of Inner Engineering.
+- priyankasaggu119: I slept a lot. :)
 - sap143 : Today I installed Fedora 30 on my friend laptop and teach him some basics of terminal.
 - sidntrivedi: I cleaned my study table and book shelf.
 - sigmapie8: I read https://thesapota.com/2019/03/25/baba-ramdev-origins/
