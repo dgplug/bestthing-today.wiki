@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2019-08-26
+
+- jasonbraganza: I meditated :) I wrote a little note of gratitude :)
+
 ## 2019-08-25
 
 - jasonbraganza: I meditated🧘🏾‍♂️🧘🏾‍♂️🧘🏾‍♂️
