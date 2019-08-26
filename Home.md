@@ -8,7 +8,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-25
 
-- jasonbraganza: I meditated🧘🏾‍♂️🧘🏾‍♂️🧘🏾‍♂️
+- jasonbraganza: I meditated
 - mrinalraj_ : I completed all 7 sessions of Inner Engineering.
 - priyankasaggu119: I slept a lot. :)
 - sap143 : Today I installed Fedora 30 on my friend laptop and teach him some basics of terminal.
