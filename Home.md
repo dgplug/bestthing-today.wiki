@@ -8,7 +8,6 @@ Write based on your IRC nickname, sorted order.
 - jasonbraganza: I meditated :) I woke up to birthday wishes from so many people. feel grateful to have people who have warm thoughts and feelings for me :)
 - mrinalraj_ : Now I am under top 20 coders (from 47th rank within 3 days)in my institution in GeekforGeeks.
 - pradhvan: woke up at 7 Am and worked on the pending blog of last week that I could not finish as I was sick.
-- saptaks: Made codes for my brain signal projects open source
 
 ## 2019-08-26
 
