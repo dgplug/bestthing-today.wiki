@@ -4,6 +4,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-27
 
+- j605: I ran 5km again after a month's break. It was amazing to get back to it!
 - jasonbraganza: I meditated :) I woke up to birthday wishes from so many people. feel grateful to have people who have warm thoughts and feelings for me :)
 
 ## 2019-08-26
