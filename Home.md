@@ -6,12 +6,14 @@ Write based on your IRC nickname, sorted order.
 
 - j605: I ran 5km again after a month's break. It was amazing to get back to it!
 - jasonbraganza: I meditated :) I woke up to birthday wishes from so many people. feel grateful to have people who have warm thoughts and feelings for me :)
-- pradhvan: woke up at 7 Am and worked on the pending blog of last week that I could not finish as I was sick. 
+- pradhvan: woke up at 7 Am and worked on the pending blog of last week that I could not finish as I was sick.
+- saptaks: Made codes for my brain signal projects open source
 
 ## 2019-08-26
 
 - jasonbraganza: I meditated :) I wrote a little note of gratitude :)
 - kushal: Wrote a blog post
+- saptaks: Wrote a blog post
 
 ## 2019-08-25
 
@@ -20,6 +22,7 @@ Write based on your IRC nickname, sorted order.
 - mrinalraj_ : I completed all 7 sessions of Inner Engineering.
 - priyankasaggu119: I slept a lot. :)
 - sap143 : Today I installed Fedora 30 on my friend laptop and teach him some basics of terminal.
+- saptaks: Attended linux meetup on the occasion of birthday of Linux and heard experiences of people using linux when I was taking birth.
 - sidntrivedi: I cleaned my study table and book shelf.
 - sigmapie8: I read https://thesapota.com/2019/03/25/baba-ramdev-origins/
 
@@ -30,6 +33,7 @@ Write based on your IRC nickname, sorted order.
 - kushal: Started working on my public speaking skill
 - mrinalraj_ : Almost completed the blog on how to dual boot UBUNTU 18.04 (LTS bionic) link : https://blogs.dgplug.org/mrinalraj/installing-ubuntu-for-the-first-time
 - priyankasaggu119: A day spent well with some really good (and satisfying) work progress. :)
+- saptaks: Worked on a freelancing project
 - sidntrivedi: I donated blood to a hospital for my friend's grandfather.
 
 ## 2019-08-23
