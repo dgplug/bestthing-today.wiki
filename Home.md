@@ -1,6 +1,10 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2019-08-28
+
+- jasonbraganza: Yes, I meditated :) I listened to a friend :)
+
 ## 2019-08-27
 
 - j605: I ran 5km again after a month's break. It was amazing to get back to it!
