@@ -4,6 +4,7 @@ Write based on your IRC nickname, sorted order.
 ## 2019-08-28
 
 - jasonbraganza: Yes, I meditated :) I listened to a friend :)
+- mrinalraj_ : I faced my stage fear. 
 
 ## 2019-08-27
 
