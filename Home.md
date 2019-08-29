@@ -3,6 +3,10 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-28
 
+- jasonbraganza: I meditated! I resumed my morning walk.
+
+## 2019-08-28
+
 - jasonbraganza: Yes, I meditated :) I listened to a friend :)
 - mrinalraj_ : I faced my stage fear. 
 - priyankasaggu119: Very hard way I learned the importance of having multiple backups. More work progress. :)
