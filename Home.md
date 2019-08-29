@@ -5,6 +5,7 @@ Write based on your IRC nickname, sorted order.
 
 - jasonbraganza: I meditated! I resumed my morning walk.
 - matorix: Reached home early from college today.
+- mrinalraj_ : I learned the etiquette of eating in corporate life.
 - priyankasaggu119: I received a "Raspberry Pi 4, 4GB RAM" kit from kushal. Thank you so much kushal. :)
 
 ## 2019-08-28
