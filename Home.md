@@ -3,6 +3,10 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-29
 
+- jasonbraganza: I meditated. I made a plan to slow down and yet tackle learning.
+
+## 2019-08-29
+
 - jasonbraganza: I meditated! I resumed my morning walk.
 - matorix: Reached home early from college today.
 - mrinalraj_ : I learned the etiquette of eating in corporate life.
