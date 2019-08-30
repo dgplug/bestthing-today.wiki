@@ -3,6 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-30
 
+- BhaveshSGupta: Finally Completed the project as version 2
 - jasonbraganza: I meditated. I made a plan to slow down and yet tackle learning.
 
 ## 2019-08-29
@@ -20,6 +21,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-27
 
+- BhaveshSGupta: Finally Completed the project
 - j605: I ran 5km again after a month's break. It was amazing to get back to it!
 - jasonbraganza: I meditated :) I woke up to birthday wishes from so many people. feel grateful to have people who have warm thoughts and feelings for me :)
 - mrinalraj_ : Now I am under top 20 coders (from 47th rank within 3 days)in my institution in GeekforGeeks.
