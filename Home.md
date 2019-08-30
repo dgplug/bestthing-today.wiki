@@ -5,6 +5,7 @@ Write based on your IRC nickname, sorted order.
 
 - BhaveshSGupta: Finally Completed the project as version 2
 - jasonbraganza: I meditated. I made a plan to slow down and yet tackle learning.
+- priyankasaggu119: I started reading a book. 
 
 ## 2019-08-29
 
@@ -25,7 +26,7 @@ Write based on your IRC nickname, sorted order.
 - j605: I ran 5km again after a month's break. It was amazing to get back to it!
 - jasonbraganza: I meditated :) I woke up to birthday wishes from so many people. feel grateful to have people who have warm thoughts and feelings for me :)
 - mrinalraj_ : Now I am under top 20 coders (from 47th rank within 3 days)in my institution in GeekforGeeks.
-- pradhvan: woke up at 7 Am and worked on the pending blog of last week that I could not finish as I was sick.
+- pradhvan: woke up at 7 am and worked on the pending blog of last week that I could not finish as I was sick.
 - saptaks: Made my college project on brain signal with vivek_ open source
 
 ## 2019-08-26
@@ -42,7 +43,7 @@ Write based on your IRC nickname, sorted order.
 - priyankasaggu119: I slept a lot. :)
 - sap143 : Today I installed Fedora 30 on my friend laptop and teach him some basics of terminal.
 - saptaks: Attended linux meetup on the occasion of birthday of Linux and heard experiences of people using linux when I was taking birth.
-- sidntrivedi: I cleaned my study table and book shelf.
+- sidntrivedi: I cleaned my study table and bookshelf.
 - sigmapie8: I read https://thesapota.com/2019/03/25/baba-ramdev-origins/
 
 ## 2019-08-24
