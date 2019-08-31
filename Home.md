@@ -8,6 +8,7 @@ Write based on your IRC nickname, sorted order.
 
 - BhaveshSGupta: Finally Completed the project as version 2
 - jasonbraganza: I meditated. I made a plan to slow down and yet tackle learning.
+- kushal: Participated in a Python podcast along with Jen.
 - priyankasaggu119: I started reading a book. 
 - schubisu: settled everything for a "Free Software in schools - meeting" with locals in Muenster
 
