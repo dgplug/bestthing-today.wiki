@@ -1,11 +1,15 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2019-08-31
+- schubisu: Deleted my Twitter account. Definitively best thing today.
+
 ## 2019-08-30
 
 - BhaveshSGupta: Finally Completed the project as version 2
 - jasonbraganza: I meditated. I made a plan to slow down and yet tackle learning.
 - priyankasaggu119: I started reading a book. 
+- schubisu: settled everything for a "Free Software in schools - meeting" with locals in Muenster
 
 ## 2019-08-29
 
