@@ -3,6 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-08-31
 - schubisu: Deleted my Twitter account. Definitively best thing today.
+- django_master: Revised OS concepts 
 
 ## 2019-08-30
 
