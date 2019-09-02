@@ -2,6 +2,8 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2019-08-31
+
+- j605: Learnt to drive a cargo bike which was difficult than I thought.
 - django_master: Revised OS concepts 
 - priyankasaggu119: Worked on 3 tasks in series and all are finished. :)
 - schubisu: Deleted my Twitter account. Definitively best thing today.
