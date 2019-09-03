@@ -1,6 +1,10 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2019-09-03
+
+- jasonbraganza: I meditated. I am grateful, I recovered from a bout of sickness
+
 ## 2019-08-31
 
 - j605: Learnt to drive a cargo bike which was difficult than I thought.
