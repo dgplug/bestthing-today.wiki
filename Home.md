@@ -4,6 +4,7 @@ Write based on your IRC nickname, sorted order.
 ## 2019-09-03
 
 - jasonbraganza: I meditated. I am grateful, I recovered from a bout of sickness
+- django_master: Realised I was selected as a speaker for Pycon India
 
 ## 2019-08-31
 
