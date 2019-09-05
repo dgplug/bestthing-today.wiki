@@ -8,11 +8,13 @@ Write based on your IRC nickname, sorted order.
 ## 2019-09-04
 
 - BhaveshSGupta: Finally released small product at office. YAY!
+- kushal: managed to get into one Windows Box at OSCP lab after 5 hours
 
 ## 2019-09-03
 
 - jasonbraganza: I meditated. I am grateful, I recovered from a bout of sickness
 - django_master: Realised I was selected as a speaker for Pycon India
+- kushal: learned a bit about TLS 1.3
 
 ## 2019-08-31
 
