@@ -5,6 +5,10 @@ Write based on your IRC nickname, sorted order.
 
 - j605: I made tea in the new house! Things seems to have finally calmed down :)
 
+## 2019-09-04
+
+- BhaveshSGupta: Finally released small product at office. YAY!
+
 ## 2019-09-03
 
 - jasonbraganza: I meditated. I am grateful, I recovered from a bout of sickness
