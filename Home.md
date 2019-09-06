@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2019-09-05
+- Pradhvan: Woke up 6:30 Am and went for a job.
+
+## 2019-09-05
 
 - j605: I made tea in the new house! Things seems to have finally calmed down :)
 
