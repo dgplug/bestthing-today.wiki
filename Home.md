@@ -7,6 +7,7 @@ Write based on your IRC nickname, sorted order.
 ## 2019-09-05
 
 - j605: I made tea in the new house! Things seems to have finally calmed down :)
+- Pradhvan: Came back to the office after being sick for two days and finally pushed my code review.
 
 ## 2019-09-04
 
