@@ -3,6 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-09-05
 - Pradhvan: Woke up 6:30 Am and went for a job.
+- sidntrivedi: Completed an online course.
 
 ## 2019-09-05
 
