@@ -2,6 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2019-09-07
+- darshna__:I exercised and stretched today feeling really good.
 
 
 ## 2019-09-06
@@ -12,6 +13,7 @@ Write based on your IRC nickname, sorted order.
 - sidntrivedi: Completed an online course.
 
 ## 2019-09-05
+-darshna__: successfully organized teacher's day in my college and every teacher loved it. "It was a great program after many years" a comment from some teachers made me really proud of myself.
 
 - j605: I made tea in the new house! Things seems to have finally calmed down :)
 - Pradhvan: Came back to the office after being sick for two days and finally pushed my code review.
