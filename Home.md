@@ -4,6 +4,7 @@ Write based on your IRC nickname, sorted order.
 ## 2019-09-06
 
 - BhaveshSGupta: Solved a bug which was hanging around for a month. YAY
+- kushal: Read a lot about reverse-shells 
 - Pradhvan: Woke up 6:30 Am and went for a job.
 - sidntrivedi: Completed an online course.
 
