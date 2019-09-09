@@ -1,6 +1,12 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2019-09-09
+
+## 2019-09-08
+
+kushal: 2 Days of relaxed weekend
+
 ## 2019-09-07
 - darshna__:I exercised and stretched today feeling really good.
 
