@@ -1,7 +1,14 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2019-09-10
+
+- kushal: The podcast init episode came out
+
+
 ## 2019-09-09
+
+- kushal: Reached home on time without trouble due to rain
 
 ## 2019-09-08
 
