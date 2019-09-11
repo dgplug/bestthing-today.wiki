@@ -1,10 +1,13 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2019-09-11
+- pradhvan: Submitted a PR to aiomysql library. 
+
 ## 2019-09-10
 
 - kushal: The podcast init episode came out
-
+- pradhvan: Started practicing writing Hiragana.  
 
 ## 2019-09-09
 
