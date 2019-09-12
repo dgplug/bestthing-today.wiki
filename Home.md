@@ -3,6 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-09-12
 - pradhvan: Read Hiragana for 15 min and finished the first draft of the blog that I was procrastinating. 
+- priyankasaggu119: I started with packaging ruby gems under Debian and done with packaging 2 gems so far.
 
 ## 2019-09-11
 
