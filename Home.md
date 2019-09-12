@@ -2,6 +2,8 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2019-09-11
+
+- kushal: I slipped on stairs, and had a fall, but, nothing broken.
 - pradhvan: Submitted a PR to aiomysql library. 
 
 ## 2019-09-10
