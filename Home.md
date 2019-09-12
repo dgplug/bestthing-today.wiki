@@ -2,6 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2019-09-12
+- pradhvan: Read Hiragana for 15 min and finished the first draft of the blog that I was procrastinating. 
 
 ## 2019-09-11
 
