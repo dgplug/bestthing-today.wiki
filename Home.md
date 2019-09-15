@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2019-09-16
+
+
 ## 2019-09-15
 
 - jasonbraganza: Slowly crawling out from under a sick spell. Happy to learn today, that I am not slowly going blind.
