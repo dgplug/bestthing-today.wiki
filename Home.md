@@ -5,6 +5,7 @@ Write based on your IRC nickname, sorted order.
 ## 2019-09-15
 
 - jasonbraganza: Slowly crawling out from under a sick spell. Happy to learn today, that I am not slowly going blind.
+- kushal: Spent some time is designing an idea with Saptak.
 
 ## 2019-09-14
 
