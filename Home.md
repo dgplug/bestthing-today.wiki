@@ -1,7 +1,13 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2019-09-14
+
+- kushal: Spent more time with Elastic
+
 ## 2019-09-13
+
+- kushal: Learning about Elastic
 - Matorix: Learnt some new words today.
 
 ## 2019-09-12
