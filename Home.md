@@ -4,7 +4,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-09-15
 
-- Slowly crawling out from under a sick spell. Happy to learn today, that I am not slowly going blind.
+- jasonbraganza: Slowly crawling out from under a sick spell. Happy to learn today, that I am not slowly going blind.
 
 ## 2019-09-14
 
