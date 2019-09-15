@@ -9,6 +9,7 @@ Write based on your IRC nickname, sorted order.
 
 - jasonbraganza: Slowly crawling out from under a sick spell. Happy to learn today, that I am not slowly going blind.
 - kushal: Spent some time is designing an idea with Saptak.
+- priyankasaggu119: I started reading the book "Kubernetes Up & Running". Besides, have some hands-on practice on Docker swarm and stack.
 
 ## 2019-09-14
 
