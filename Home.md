@@ -3,7 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 
 ## 2019-09-16
-
+- pradhvan: Bought Permanent Record by Edward Snowden
 
 ## 2019-09-15
 
