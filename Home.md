@@ -3,6 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2019-09-19
 - pradhvan: Revised casual greeting in Hiragana in the morning for 20 min.
+- sidntrivedi: Ordered a copy of Permanent Record by Edward Snowden.
 
 ## 2019-09-18
 - pradhvan: Read two chapters of Permanent Record 
