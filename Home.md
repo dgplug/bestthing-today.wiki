@@ -1,8 +1,13 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+# 2019-09-19
+- pradhvan: Revised casual greeting in Hiragana in the morning for 20 min.
 
-## 2019-09-16
+# 2019-09-18
+- pradhvan: Read two chapters of Permanent Record 
+
+## 2019-09-17
 - pradhvan: Bought Permanent Record by Edward Snowden
 
 ## 2019-09-15
