@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-02-15
+- jasonbraganza: Decided to get back to writing one thought here. Gratitude journalling helps me
+
 ## 2019-09-19
 - pradhvan: Revised casual greeting in Hiragana in the morning for 20 min.
 - sidntrivedi: Ordered a copy of Permanent Record by Edward Snowden.
