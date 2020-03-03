@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-03-03  
+- jasonbraganza: Finally started cranking through my 12th standard portion. as in stuff has started clicking for me.  
+
 ## 2020-02-25  
 - jasonbraganza: Learnt about how to properly warm up my calves before I run, so they don’t lock up
 
