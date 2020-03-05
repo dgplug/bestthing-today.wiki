@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-03-05
+- jasonbraganza: Figured out how to eat at a calorie deficit, consistently. it took a while, but this was the first time, i did a week :)
+
 ## 2020-03-04  
 - jasonbraganza: Found the full Byomkesh Bakshi TV Series on Youtube. Bookmarked to watch in May.  
 https://www.youtube.com/playlist?list=PLrjaG9TUwzTv3h7nNy0v4j27hY_vjR1wC
