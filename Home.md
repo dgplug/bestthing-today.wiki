@@ -1,6 +1,12 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2029-03-08
+- jasonbraganza: another day out with my better half! Watching a movie!
+
+## 2020-03-07
+- jasonbraganza: day out with the better half!
+
 ## 2020-03-06  
 - jasonbraganza: tired. so taking the day off for self care
 
