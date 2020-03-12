@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-03-12
+- jasonbraganza: sticking to matching my calories daily. no large overages anymore
+
 ## 2020-03-09
 - jasonbraganza: lost the most weight in my 3 month weight loss journey
 
