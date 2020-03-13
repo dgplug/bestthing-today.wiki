@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-03-13
+- jasonbraganza: finished with one practical exam. one more to go!
+
 ## 2020-03-12
 - jasonbraganza: sticking to matching my calories daily. no large overages anymore
 
