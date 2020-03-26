@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-03-26
+- jasonbraganza: lost another 500 grams in the past 48 hours! yippee!
+
 ## 2020-03-25
 - jasonbraganza: Best thing about these past 10 days was that I lost a kilo of weight.
 
