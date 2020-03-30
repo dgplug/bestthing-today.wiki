@@ -1,6 +1,10 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-03-30
+- Read the Oatmeal’s wonderful comic mini-series on creativity
+https://theoatmeal.com/comics/creativity_things  
+
 ## 2020-03-29  
 - jasonbraganza: Got up on time on a Sunday for once. More weight loss after a few days of gaining weight :)
 
