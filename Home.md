@@ -2,7 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2020-03-30
-- Read the Oatmeal’s wonderful comic mini-series on creativity
+- Read the Oatmeal’s wonderful comic mini-series on creativity  
 https://theoatmeal.com/comics/creativity_things  
 
 ## 2020-03-29  
