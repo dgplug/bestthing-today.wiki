@@ -2,7 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2020-03-31
-- jasonbraganza: I learnt how to concatenate lots of mp3files in to a single one. Makes life easy for me :)
+- jasonbraganza: I learnt how to concatenate lots of mp3 files in to a single one. Makes life easy for me :)
 
 ## 2020-03-30
 - jasonbraganza: Read the Oatmeal’s wonderful comic mini-series on creativity  
