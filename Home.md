@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-04-02
+- jasonbraganza: grateful i’m healthy and am able to support my family
+
 ## 2020-04-01
 - jasonbraganza: weight still continues to fall. for which i am *eternally* grateful!  
 
