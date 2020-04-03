@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-04-03  
+- jasonbraganza: finished reading, Stillness is the Key. That goes on my Lindy list. Perfect book for these turbulent times. grateful i got to read it at just the right moment
+
 ## 2020-04-02
 - jasonbraganza: grateful i’m healthy and am able to support my family
 
