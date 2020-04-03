@@ -3,14 +3,10 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-04-03  
 - jasonbraganza: finished reading, Stillness is the Key. That goes on my Lindy list. Perfect book for these turbulent times. grateful i got to read it at just the right moment  
-aha moment.
-
-the effects of stuff that you practice, stay with you for long and help you grow, even if you don’t notice it yourself.
-
-when you do, it’s a really pleasant surprise.
-
-I learnt some basics of french using the fluent forever app for a couple of months and abandoned it, because life …
-
+aha moment.  
+the effects of stuff that you practice, stay with you for long and help you grow, even if you don’t notice it yourself.  
+when you do, it’s a really pleasant surprise.  
+I learnt some basics of french using the fluent forever app for a couple of months and abandoned it, because life …  
 and yesterday, i read a couple of french quotes and it took me a moment before i realised that i had *read* french and understood it.
 without me noticing! 
 
