@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2020-04-03  
+- jasonbraganza: Lost 1.8kgs since last week. Pleased as punch :)  
+  
+## 2020-04-03  
 - jasonbraganza: finished reading, Stillness is the Key. That goes on my Lindy list. Perfect book for these turbulent times. grateful i got to read it at just the right moment  
 aha moment.  
 the effects of stuff that you practice, stay with you for long and help you grow, even if you don’t notice it yourself.  
