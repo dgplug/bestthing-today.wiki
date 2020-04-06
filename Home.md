@@ -1,7 +1,7 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
-## 2020-04-03  
+## 2020-04-06  
 - jasonbraganza: Lost 1.8kgs since last week. Pleased as punch :)  
   
 ## 2020-04-03  
