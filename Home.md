@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-04-07  
+- jasonbraganza: Realised that my life is now a really good routine. helps me [chop wood, carry water](https://www.sloww.co/enlightenment-chop-wood-carry-water/). grateful that my circumstances and my family enable me doing that.  
+  
 ## 2020-04-06  
 - jasonbraganza: Lost 1.8kgs since last week. Pleased as punch :)  
   
