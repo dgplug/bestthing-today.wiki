@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-04-09  
+- jasonbraganza: grateful all the elders in my family are ok
+
 ## 2020-04-08  
 - jasonbraganza: Grateful I am nearing the end of studying all my school subjects and I can get on with revision and testing
 
