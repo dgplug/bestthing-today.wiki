@@ -1,6 +1,14 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+
+
+## 2020-04-11  
+- jasonbraganza: grateful for my health
+
+## 2020-04-10  
+- jasonbraganza: Did geography tests and flunked them. Shows me I have a ways to go :)
+
 ## 2020-04-09  
 - jasonbraganza: grateful all the elders in my family are ok
 
