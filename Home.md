@@ -4,7 +4,7 @@ Write based on your IRC nickname, sorted order.
 
 
 ## 2020-04-11  
-- jasonbraganza: grateful for my health
+- jasonbraganza: grateful for my health. 10kgs down today since I started to work on my weight in earnest (ok, panic :P) and 20kgs lower than I was at my highest weight. 20 kgs was my first Salora National Color TV! I was carrying a whole 21" colour tv around.
 
 ## 2020-04-10  
 - jasonbraganza: Did geography tests and flunked them. Shows me I have a ways to go :)
