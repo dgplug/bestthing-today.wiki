@@ -2,6 +2,8 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-04-12  
+- jasonbraganza: Happy Easter!
 
 ## 2020-04-11  
 - jasonbraganza: grateful for my health. 10kgs down today since I started to work on my weight in earnest (ok, panic :P) and 20kgs lower than I was at my highest weight. 20 kgs was my first Salora National Color TV! I was carrying a whole 21" colour tv around.
