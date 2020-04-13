@@ -3,6 +3,9 @@ Write based on your IRC nickname, sorted order.
 
 
 ## 2020-04-12  
+- jasonbraganza: grateful for my Easter feast and my day of rest!
+
+## 2020-04-12  
 - jasonbraganza: Happy Easter! I’m going to do nothing today :)
 
 ## 2020-04-11  
