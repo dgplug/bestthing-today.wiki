@@ -2,7 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-## 2020-04-12  
+## 2020-04-13  
 - jasonbraganza: grateful for my Easter feast and my day of rest!
 
 ## 2020-04-12  
