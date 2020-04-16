@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-04-16  
+- jasonbraganza: began programming in earnest  
+
 ## 2020-04-15  
 - jasonbraganza: getting better at school tests
 
