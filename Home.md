@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+##2020-04-20  
+- jasonbraganza: missed a few days. But I kept working. Grateful for the biggest amount of weight I ever lost in a week.
+
 ## 2020-04-16  
 - jasonbraganza: began programming in earnest  
 
