@@ -4,7 +4,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-04-21  
 - jasonbraganza: Two happy things …  
-    1. My BMI has finally slid to normal on my scale. (At the high end of normal, but still … normal!) 
+    1. My BMI has finally slid to normal on my scale. (At the high end of normal, but still … normal!)  
 *I am no longer overweight!*
     2. My metabolic age reads a year younger that my actual age. Never saw that coming!
 
