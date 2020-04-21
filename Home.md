@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+
+## 2020-04-22  
+- jasonbraganza: I learnt to cook a basic fried rice.
+
 ## 2020-04-21  
 - jasonbraganza: Two happy things …  
     1. My BMI has finally slid to normal on my scale. (At the high end of normal, but still … normal!)  
