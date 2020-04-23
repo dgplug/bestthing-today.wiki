@@ -3,6 +3,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-04-23  
+- jasonbraganza: I finished a bunch of Geography portion
+
 ## 2020-04-22  
 - jasonbraganza: I learnt to cook a basic fried rice.
 
