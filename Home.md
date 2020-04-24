@@ -3,6 +3,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-04-24  
+- jasonbraganza: made a bunch of questions for Geo & BS and put them into Anki
+
 ## 2020-04-23  
 - jasonbraganza: I finished a bunch of Geography portion
 
