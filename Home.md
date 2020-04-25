@@ -4,7 +4,7 @@ Write based on your IRC nickname, sorted order.
 
 
 ## 2020-04-25  
-- jasonbraganza: finished up another program from the Python Jumpstart course
+- jasonbraganza: finished up another program from the Python Jumpstart course. I did the laundry!
 
 ## 2020-04-24  
 - jasonbraganza: made a bunch of questions for Geo & BS and put them into Anki
