@@ -3,6 +3,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-04-26  
+- jasonbraganza: took the day off for self care.
+
 ## 2020-04-25  
 - jasonbraganza: finished up another program from the Python Jumpstart course. I did the laundry!
 
