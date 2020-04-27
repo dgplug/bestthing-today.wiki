@@ -3,6 +3,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-04-27  
+- jasonbraganza: Finished up a Python program faster than expected!  
+Lost weight, 700g  
+
 ## 2020-04-26  
 - jasonbraganza: took the day off for self care.
 
