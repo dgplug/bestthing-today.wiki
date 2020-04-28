@@ -3,6 +3,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-04-28  
+- jasonbraganza: back is hurt. took the day off and rested! 
+
 ## 2020-04-27  
 - jasonbraganza: Finished up a Python program faster than expected!  
 Lost weight, 700g  
