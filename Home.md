@@ -3,6 +3,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-04-29  
+- jasonbraganza: another day of rest! 
+
 ## 2020-04-28  
 - jasonbraganza: back is hurt. took the day off and rested! 
 
