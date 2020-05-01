@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-05-01  
+- jasonbraganza: Learnt the basics of CSS
+
 ## 2020-04-30  
 - jasonbraganza: I wrote a heartfelt blog post. Words tumbled out after a long time  
 
