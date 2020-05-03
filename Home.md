@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-05-03  
+- jasonbraganza: just generally grateful!
+
 ## 2020-05-02  
 - jasonbraganza: managed to workout whole day with minimal back pain
 
