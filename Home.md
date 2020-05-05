@@ -2,8 +2,15 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+
+## 2020-05-05  
+- jasonbraganza: done solving papers for two subjects out of three. that’s a load off my head!  
+
+## 2020-05-04  
+- jasonbraganza: grateful I got to guide a bunch of youngsters on the basics of time management.      
+
 ## 2020-05-03  
-- jasonbraganza: just generally grateful!
+- jasonbraganza: just generally grateful!  
 
 ## 2020-05-02  
 - jasonbraganza: managed to workout whole day with minimal back pain
