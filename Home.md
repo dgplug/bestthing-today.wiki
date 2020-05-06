@@ -3,6 +3,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-05-06  
+- jasonbraganza: Spent time with friends on the irc channel #learnandteach  
+
 ## 2020-05-05  
 - jasonbraganza: done solving papers for two subjects out of three. that’s a load off my head!  
 
