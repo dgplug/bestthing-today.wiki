@@ -2,6 +2,8 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-05-07  
+- jasonbraganza: Read a new Wild Cards story, [Berlin is never Berlin](https://www.tor.com/2020/05/06/berlin-is-never-berlin-marko-kloos/) *and* a beautiful poem, [The Laughing Heart](https://wordsfortheyear.com/2016/10/05/the-laughing-heart-by-charles-bukowski-repost/)
 
 ## 2020-05-06  
 - jasonbraganza: Spent time with friends on the irc channel #learnandteach  
