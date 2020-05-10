@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-05-11  
+- jasonbraganza: reorganised my day
+
 ## 2020-05-10
 - j605: Cleared a lot of chores yesterday and oiled the chains in the cycle. Now it runs without squeaking and gears change smoothly. Now getting some studying done would round out the weekend nicely.    
 - jasonbraganza: The realisation that I have a vocabulary problem with most things I am learning now. I realised that as I was learning my French. and then i realised I had what Taleb calls, domain blindness. I had the *exact same issue* with Python and programming too. I know enough to know I don’t know enough.  
