@@ -3,6 +3,13 @@ Write based on your IRC nickname, sorted order.
 
 
 ## 2020-05-09    
+- jasonbraganza: The realisation that I have a vocabulary problem with most things I am learning now. I realised that as I was learning my French. and then i realised I had what Taleb calls, domain blindness. I had the *exact same issue* with Python and programming too. I know enough to know I don’t know enough.  
+So what do I do about it? Continue with the practice as usual. Practice Python. Review French.  
+And add small amounts of learning at regular intervals. Just hard enough, that I can stretch and reach it.  
+Read a book / watch a video with Python every week.  
+Add five words to French vocabulary every day.  
+
+## 2020-05-09    
 - jasonbraganza: Somehow managed to read an entire 300 page book in a day. AND understand it :)  
   
 ## 2020-05-08  
