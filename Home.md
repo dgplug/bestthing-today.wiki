@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-05-12  
+- jasonbraganza: realised my focus is improving, i could do an 12 hour session.
+
 ## 2020-05-11  
 - jasonbraganza: reorganised my day
 
