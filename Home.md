@@ -3,6 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 
 ## 2020-05-12  
+- j605: submitted an issue to pygments and had a productive work day trying to track down a bug with a colleague.
 - jasonbraganza: realised my focus is improving, i could do an 12 learning hour session.
 - mrinalraj_ : started learning Firebase cloud Firestore. 
 
