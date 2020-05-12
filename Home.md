@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-05-13  
+- jasonbraganza: wrote a program all by myself to solve a problem I had
+
 ## 2020-05-12  
 - j605: submitted an issue to pygments and had a productive work day trying to track down a bug with a colleague.
 - jasonbraganza: realised my focus is improving, i could do an 12 learning hour session.
