@@ -3,7 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 
 ## 2020-05-12  
-- jasonbraganza: realised my focus is improving, i could do an 12 hour session.
+- jasonbraganza: realised my focus is improving, i could do an 12 learning hour session.
 
 ## 2020-05-11  
 - jasonbraganza: reorganised my day
