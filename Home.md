@@ -3,6 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 
 ## 2020-05-13  
+- j605: managed to do the dutch class after a tiring day of work.
 - jasonbraganza: wrote a program all by myself to solve a problem I had
 
 ## 2020-05-12  
