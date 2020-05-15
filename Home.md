@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-05-15  
+- jasonbraganza: busy day. got nothing done. just proud of noticing myself and consciously letting plans and goals drop/change  
+
 ## 2020-05-14  
 - j605: fixed a bug at work and explained the deep sea cable system to my roommate!
 - jasonbraganza: managed to do a huge load of work without tiring myself out!
