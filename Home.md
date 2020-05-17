@@ -3,7 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 
 ## 2020-05-17 
-- jasonbraganza: tmi, but got up from my Indian potty, on my own, without using the wall to help myself up and then support my standing position a bit. Better late than never, but lesson learnt! *Taking care of my physical health is really, really, important!*
+- jasonbraganza: tmi, but got up from my Indian potty, on my own, without using the wall to help myself up and then use it again to support my standing position a bit. Better late than never, but lesson learnt! *Taking care of my physical health is really, really, important!*
 
 ## 2020-05-16 
 - jasonbraganza: finished a regex course! understand the basics now.  
