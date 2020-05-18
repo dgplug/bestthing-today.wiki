@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-05-18 
+- jasonbraganza: Hit a weight loss goal!  
+  
 ## 2020-05-17 
 - jasonbraganza: Probably tmi, but got up from my Indian potty, on my own, without using the wall to help myself up and then use it again to support my standing position a bit. Better late than never, but lesson learnt! *Taking care of my physical health is really, really, important!*
 
