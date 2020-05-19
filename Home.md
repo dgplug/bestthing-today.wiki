@@ -4,9 +4,6 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-05-19 
 - jasonbraganza: Not well. Taking the day off :)
-
-## 2020-05-18 
-- jasonbraganza: learnt Regular Expressions!  
   
 ## 2020-05-18 
 - jasonbraganza: Hit a weight loss goal!  
