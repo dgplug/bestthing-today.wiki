@@ -1,6 +1,10 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+
+## 2020-05-21
+- jasonbraganza: spoke to an old friend for hours
+
 ## 2020-05-20
 - j605: Got some CDs and found even the discs are art which you miss out on streaming among other things.  
 <small>*now imagine records and their liner art :) — mjb*</small>  
