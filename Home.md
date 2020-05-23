@@ -2,6 +2,13 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+
+## 2020-05-23  
+- jasonbraganza: took stock of all the things I am currently doing and dropped/deferred, quite a few  
+
+## 2020-05-22 
+- jasonbraganza: realised that i have now learnt 500 words in French
+ 
 ## 2020-05-21
 - jasonbraganza: spoke to an old friend for hours
 
