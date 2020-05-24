@@ -3,6 +3,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-05-24  
+- jasonbraganza: got up early for once, and had 5 hours of quiet solitude, all to myself.  
+
 ## 2020-05-23  
 - jasonbraganza: took stock of all the things I am currently doing and dropped/deferred, quite a few  
 
