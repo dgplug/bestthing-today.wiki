@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-05-26  
+- jasonbraganza: learnt how to make coconut & dried prawns chutney, just like my grandmother used to …
+
 ## 2020-05-25  
 - j605: Slept well in the weekend and finished off the day with good deal of work done.
 - jasonbraganza: More solitude today :) Also bought myself the Happy Scale App, to track weight  
