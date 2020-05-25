@@ -3,6 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 
 ## 2020-05-25  
+- j605: Slept well in the weekend and finished off the day with good deal of work done.
 - jasonbraganza: More solitude today :) Also bought myself the Happy Scale App, to track weight  
 
 ## 2020-05-24  
