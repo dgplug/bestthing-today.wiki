@@ -2,6 +2,8 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-05-25  
+- jasonbraganza: More solitude today :) Also bought myself the Happy Scale App, to track weight  
 
 ## 2020-05-24  
 - jasonbraganza: got up early for once, and had 5 hours of quiet solitude, all to myself.  
