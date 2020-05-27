@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+
+## 2020-05-27  
+- jasonbraganza: began practicing Ansible skills  
+
 ## 2020-05-26  
 - jasonbraganza: learnt how to make coconut & dried prawns chutney, just like my grandmother used to …
 
