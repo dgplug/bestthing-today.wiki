@@ -3,6 +3,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-05-28  
+- jasonbraganza: got a basic system up, using Ansible
+
 ## 2020-05-27  
 - jasonbraganza: began practicing Ansible skills  
 
