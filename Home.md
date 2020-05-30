@@ -3,6 +3,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+
+## 2020-05-30
+- jasonbraganza: got to finally attend a live programming session. Kushal was awesome. 
+
 ## 2020-05-29
 - jasonbraganza: got a chance to practice meditation and intentional decision making in a chaotic day
 
