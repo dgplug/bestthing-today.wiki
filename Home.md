@@ -3,6 +3,8 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-05-31
+- j605: had a nice chat with some folks from the channel.
 
 ## 2020-05-30
 - jasonbraganza: got to finally attend a live programming session. Kushal was awesome. 
