@@ -3,7 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 
 
-2020-06-01  
+## 2020-06-01  
 jasonbraganza: had a virtual powwow with a small group of young friends and shared the basics of nutrition with them. Felt really nice.  
 
 ## 2020-05-31
