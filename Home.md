@@ -3,7 +3,8 @@ Write based on your IRC nickname, sorted order.
 
 
 
-## 2020-06-01  
+## 2020-06-01
+- j605: after Jason's session, followed it up with some tracking on cronometer. I am hoping to first limit the amount of large carbs (rice, bread) and try to keep tabs on other macronutrients. Interesting to see that I mostly get my share of iron without trying. I think growing up with eating every vegetable in sight helps :)
 - jasonbraganza: had a virtual powwow with a small group of young friends and shared the basics of nutrition with them. Felt really nice.  
 
 ## 2020-05-31
