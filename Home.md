@@ -4,7 +4,7 @@ Write based on your IRC nickname, sorted order.
 
 
 ## 2020-06-01  
-jasonbraganza: had a virtual powwow with a small group of young friends and shared the basics of nutrition with them. Felt really nice.  
+- jasonbraganza: had a virtual powwow with a small group of young friends and shared the basics of nutrition with them. Felt really nice.  
 
 ## 2020-05-31
 - j605: had a nice chat with some folks from the channel.
