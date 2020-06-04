@@ -3,6 +3,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-06-03  
+- jasonbraganza: spent the day, battening down the hatches for Cyclone Nisarga, both at mom’s and mine. Really grateful the storm decided to swerve away a few miles outside the city.
+
 ## 2020-06-02  
 - jasonbraganza: finished up a tiny little program. for the first time, i felt like things … just flowed. I still had to look things up, but I did not struggle much.  feels good. feels like tiny progress :) 
  
