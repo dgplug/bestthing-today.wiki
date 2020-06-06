@@ -3,6 +3,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+
+## 2020-06-05  
+- jasonbraganza: Got groceries! lots of it!  
+  
 ## 2020-06-04  
 - jasonbraganza: Learnt the power of slow progress. Comfortable doing 2 review sessions in French now, instead of the single one, I was doing all these months. Have also learnt to very slowly increase focus. Today was only the second time, I could finish a whole 300 page technical book in a day. and understand most of it.  
 
