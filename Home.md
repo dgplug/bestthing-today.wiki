@@ -4,6 +4,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-06-06  
+- jasonbraganza: Read a book
+
 ## 2020-06-05  
 - jasonbraganza: Got groceries! lots of it!  
   
