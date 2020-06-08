@@ -4,6 +4,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-06-07  
+- jasonbraganza: Read a lot of Asterix.  
+
 ## 2020-06-06  
 - jasonbraganza: Read a book
 
