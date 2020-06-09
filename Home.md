@@ -4,6 +4,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-06-08  
+- jasonbraganza: Solved a dodgy sync problem hounding my computers and read some Asterix.   
+  
 ## 2020-06-07  
 - jasonbraganza: Read a lot of Asterix.  
 
