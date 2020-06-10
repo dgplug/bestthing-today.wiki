@@ -3,7 +3,8 @@ Write based on your IRC nickname, sorted order.
 
 
 
-## 2020-06-09  
+## 2020-06-09
+- j605: Biked in the woods yesterday evening and started today fresh. Solved some issues and going strong :)
 - jasonbraganza: learnt to slow down and prioritise intentionally, rather than letting energetic momentum guide me
 
 ## 2020-06-08  
