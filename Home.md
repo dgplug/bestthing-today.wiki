@@ -3,6 +3,8 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-06-09  
+- jasonbraganza: learnt to slow down and prioritise intentionally, rather than letting energetic momentum guide me
 
 ## 2020-06-08  
 - jasonbraganza: Solved a dodgy sync problem hounding my computers and read some Asterix.   
