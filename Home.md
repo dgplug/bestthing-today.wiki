@@ -4,6 +4,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-06-11  
+- jasonbraganza: had another crazy day, only this time I met it with intention. Slow, calm, progress works.
+
 ## 2020-06-10  
 - jasonbraganza: finished everything that I planned for. Now I realise what slow, methodical progress while conserving energy means.  
 
