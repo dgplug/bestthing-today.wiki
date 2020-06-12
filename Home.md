@@ -4,7 +4,8 @@ Write based on your IRC nickname, sorted order.
 
 
 
-## 2020-06-11  
+## 2020-06-11
+- j605: good progress on the day at work and ended it nicely with long ride to another town this time.
 - jasonbraganza: had another crazy day, only this time I met it with intention. Slow, calm, progress works.
 
 ## 2020-06-10  
