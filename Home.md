@@ -3,6 +3,12 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-06-14     
+- jasonbraganza: finally reached the end of my weight-loss journey. Lost 30kgs, coming down from 97 to my goal weight of 67kgs
+
+## 2020-06-13     
+- jasonbraganza: figured out that the only way to pursue multiple goals that are cognitively or physically demanding is to work at all of them, a little bit, consistently every day.
+
 ## 2020-06-12    
 - jasonbraganza: practiced saying no
 
