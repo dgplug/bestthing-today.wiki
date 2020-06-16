@@ -2,6 +2,8 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-06-15   
+- jasonbraganza: Continuing the practice of slowly working at multiple hard things without panic or frustration.  
 
 ## 2020-06-14     
 - jasonbraganza: finally reached the end of my weight-loss journey. Lost 30kgs, coming down from 97 to my goal weight of 67kgs
