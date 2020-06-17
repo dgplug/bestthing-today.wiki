@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-06-16  
+- jasonbraganza: had a hard day. Learnt to be calm in the middle of it all. Practiced Amor Fati
+
 ## 2020-06-15   
 - jasonbraganza: Continuing the practice of slowly working at multiple hard things without panic or frustration.  
 
