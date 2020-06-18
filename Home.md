@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-06-18  
+- jasonbraganza: took the time to calm my heart and mind ever so often in the middle of a crazy day
+
 ## 2020-06-17  
 - jasonbraganza: friend lost her husband at night. Have never been more grateful to see the sunrise
 
