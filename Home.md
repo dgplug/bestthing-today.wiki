@@ -2,7 +2,8 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-## 2020-06-19    
+## 2020-06-19
+- j605: biked with a friend and talked a lot. I missed doing this.    
 - jasonbraganza: cooked a vegetable Biryani. Turned out a bit sour, but had fun making it :)
 
 ## 2020-06-18  
