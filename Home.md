@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-06-19    
+- jasonbraganza: cooked a vegetable Biryani. Turned out a bit sour, but had fun making it :)
+
 ## 2020-06-18  
 - jasonbraganza: took the time to calm my heart and mind ever so often in the middle of a crazy day
 
