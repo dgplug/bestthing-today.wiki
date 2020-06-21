@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-06-20   
+- jasonbraganza: learning to live with uncertainty. Trying to stop worrying about the unknown and at the same time realise that I can face, whatever happens.
+  
 ## 2020-06-19
 - j605: biked with a friend and talked a lot. I missed doing this.    
 - jasonbraganza: cooked a vegetable Biryani. Turned out a bit sour, but had fun making it :)
