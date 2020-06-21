@@ -1,6 +1,8 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-06-21
+- j605: went to the weekend market after a long time. It feels like a partial return to normalcy to visit the same baker after three months.
 
 ## 2020-06-20   
 - jasonbraganza: learning to live with uncertainty. Trying to stop worrying about the unknown and at the same time realise that I can face, whatever happens.
