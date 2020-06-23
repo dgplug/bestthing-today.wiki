@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-06-22  
+- jasonbraganza: learnt the art of eating for weight maintenance. My weight is about the same as last week.
+  
 ## 2020-06-21
 - j605: went to the weekend market after a long time. It feels like a partial return to normalcy to visit the same baker after three months.
 - jasonbraganza: Binge watched a Korean TV drama. 
