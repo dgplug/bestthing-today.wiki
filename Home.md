@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-06-23  
+- jasonbraganza: *finally* out of quarantine! Went on two long, leisurely walks  
+  
 ## 2020-06-22  
 - jasonbraganza: learnt the art of eating for weight maintenance. My weight is about the same as last week.
   
