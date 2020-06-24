@@ -1,6 +1,10 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+
+## 2020-06-24    
+- jasonbraganza: studied for 10 hours. first time, i could pull off such a focus duration. bodes well for me :)  
+  
 ## 2020-06-23  
 - jasonbraganza: *finally* out of quarantine! Went on two long, leisurely walks  
   
