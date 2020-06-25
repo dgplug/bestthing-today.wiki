@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-06-25   
+- jasonbraganza: second 10 hour day. getting the hang of deep focus.  
+
 ## 2020-06-24 
 - j605: ran for the second time this week. It would be great to the third time on Friday to round out the week.   
 - jasonbraganza: studied for 10 hours. first time, i could pull off such a focus duration. bodes well for me :)  
