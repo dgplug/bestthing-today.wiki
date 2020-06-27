@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-06-26    
+- jasonbraganza: moved my linode
+
 ## 2020-06-25   
 - jasonbraganza: second 10 hour day. getting the hang of deep focus.  
 
