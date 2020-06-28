@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+
+
+## 2020-06-27
+- jasonbraganza: took a break!
+
 ## 2020-06-26
 - j605: did the third run for the week! It wasn't that difficult now.    
 - jasonbraganza: moved my linode
