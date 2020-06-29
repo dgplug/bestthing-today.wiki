@@ -3,6 +3,8 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-06-28  
+- jasonbraganza: escaped into movie world! Watched City of Angels (Penny Dreadful) and Terminator, Dark Fate
 
 ## 2020-06-27
 - jasonbraganza: took a break!
