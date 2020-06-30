@@ -3,6 +3,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-06-29  
+- jasonbraganza: tested myself in studies. 100 odd questions. Knew close to 95. Pleasantly surprised!
+
 ## 2020-06-28  
 - jasonbraganza: escaped into movie world! Watched City of Angels (Penny Dreadful) and Terminator, Dark Fate
 
