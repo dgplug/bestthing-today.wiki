@@ -3,6 +3,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+
+## 2020-06-30  
+- jasonbraganza: helped one young friend with career advice and another with nutrition.  
+
 ## 2020-06-29  
 - jasonbraganza: tested myself in studies. 100 odd questions. Knew close to 95. Pleasantly surprised!
 
