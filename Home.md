@@ -3,6 +3,11 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-07-02  
+- jasonbraganza: got to do a grocery run! 
+
+## 2020-07-01  
+- jasonbraganza: setup my monthly budget
 
 ## 2020-06-30  
 - jasonbraganza: helped one young friend with career advice and another with nutrition.  
