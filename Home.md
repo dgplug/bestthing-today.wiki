@@ -3,6 +3,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+
+## 2020-07-03  
+- jasonbraganza: installed Linux Mint on my desktop!
+
 ## 2020-07-02  
 - jasonbraganza: got to do a grocery run! 
 
