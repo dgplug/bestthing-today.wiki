@@ -4,6 +4,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-07-04  
+- jasonbraganza: did my first, really imperfect, pullup
+
 ## 2020-07-03  
 - jasonbraganza: installed Linux Mint on my desktop!
 
