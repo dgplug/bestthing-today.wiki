@@ -3,6 +3,8 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-07-05 
+- jasonbraganza: today is the day, I read as many Asterixs’ as I possibly can :)
 
 ## 2020-07-04  
 - jasonbraganza: did my first, really imperfect, pullup
