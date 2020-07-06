@@ -3,6 +3,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-07-06  
+- jasonbraganza: Spent a quiet day, celebrating the better half’s birthday.
+
 ## 2020-07-05 
 - jasonbraganza: today is the day, I read as many Asterixs’ as I possibly can :)
 
