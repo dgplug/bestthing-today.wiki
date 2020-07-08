@@ -3,6 +3,11 @@ Write based on your IRC nickname, sorted order.
 
 
 
+
+
+## 2020-07-07  
+- jasonbraganza: Spent time on irc chatting with friends  
+  
 ## 2020-07-06  
 - jasonbraganza: Spent a quiet day, celebrating the better half’s birthday.
 
