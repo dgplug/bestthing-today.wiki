@@ -5,6 +5,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-07-08  
+- jasonbraganza: Started up another round of A hundred days of code.
+
 ## 2020-07-07  
 - jasonbraganza: Spent time on irc chatting with friends  
   
