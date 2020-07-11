@@ -4,6 +4,8 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-07-10
+- jasonbraganza: finished a module about Python classes, twice as fast as I thought I would. methinks I’m gettin’ the hang of this coding game. Much slower than other folks, for sure, but I am getting there!  
 
 ## 2020-07-09
 - jasonbraganza: Went ahead and lowered the bar and did a tiny bit of Python study
