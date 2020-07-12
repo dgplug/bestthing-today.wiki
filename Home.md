@@ -5,7 +5,7 @@ Write based on your IRC nickname, sorted order.
 
 
 ## 2020-07-11
-- jasonbraganza: Watched a movie.
+- jasonbraganza: Made more progress at my Python Classes course
 
 ## 2020-07-10
 - jasonbraganza: finished a module about Python classes, twice as fast as I thought I would. methinks I’m gettin’ the hang of this coding game. Much slower than other folks, for sure, but I am getting there!  
