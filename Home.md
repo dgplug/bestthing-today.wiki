@@ -5,7 +5,7 @@ Write based on your IRC nickname, sorted order.
 
 
 ## 2020-07-12
-- jasonbraganza: Finished my OOP basics course. An extremely generous friend swooped and and paid for me to do more of them! Am so, so, so, grateful, I do not have the words.
+- jasonbraganza: Finished my OOP basics course. An extremely generous friend swooped in and paid for me to do more of them! Am so, so, so, grateful, I do not have the words.
 
 ## 2020-07-11
 - jasonbraganza: Made more progress at my Python Classes course
