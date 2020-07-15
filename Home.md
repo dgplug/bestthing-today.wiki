@@ -6,6 +6,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-07-15
 - jasonbraganza: have slowly built up to ~10~, 13 imperfect daily pullups! not at a go, yet XD 
+- sahilister: discovered this repo.
 
 ## 2020-07-14
 - jasonbraganza: helped a friend with editing. helped a friend with technology. helped a friend with time management. helped a friend deal with a personal loss. was a very good day. so when i feel dumb about not learning quickly enough, i should remember today. i had enough knowledge and wisdom across multiple domains to help a lot of people. i am *not* dumb :)
