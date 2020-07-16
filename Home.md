@@ -3,7 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 
 ## 2020-07-16
-- sahilister: found xkcd can be used under CC license. Going to use xkcd comics in my blog
+- sahilister: found xkcd can be used under CC license. Going to use xkcd comics in my blog.
 
 ## 2020-07-15
 - jasonbraganza: have slowly built up to ~10~, 13 imperfect daily pullups! not at a go, yet XD 
