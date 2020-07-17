@@ -1,6 +1,8 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-07-17
+- j605: down by 5kg! I started reading at 21:00 in the hall sitting and it is a lot better than just reading 15 minutes before dozing off while lying in the bed.
 
 ## 2020-07-16
 - jasonbraganza: finally learnt how to tell, when I am mentally tiring, and stopping instead of just powering through. feels similar to when I discovered what real hunger feels like. not the fake, ooh I ought to eat something, but real, your body will crash if you don’t fuel it, hunger
