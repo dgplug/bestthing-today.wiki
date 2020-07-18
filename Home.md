@@ -3,6 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-07-17
 - j605: down by 5kg! I started reading at 21:00 in the hall sitting and it is a lot better than just reading 15 minutes before dozing off while lying in the bed.
+- no particular thing stands out. just had a really good day. hard work. dead tired at the end.  
 - sahilister: hosted ILUG Delhi weekly quiz. it was fun.
 
 ## 2020-07-16
