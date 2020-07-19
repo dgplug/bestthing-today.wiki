@@ -1,6 +1,8 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-07-18
+- sahilister: slept for almost 13 hours straight. been sleeping for less than 6 hours straight for almost 3 weeks.
  
 ## 2020-07-18  
 - jasonbraganza: made a plan of action, on how to approach my Python studies.     
