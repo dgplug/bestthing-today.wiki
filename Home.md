@@ -2,6 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2020-07-19
+- jasonbraganza: had a slow day to recover
 - sahilister: slept for almost 13 hours straight. been sleeping for less than 6 hours straight for almost 3 weeks.
  
 ## 2020-07-18  
