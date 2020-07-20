@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-07-20
+- sahilister: today i realised editing and contributing to Wikipedia and openlibrary is also giving back to community (something other than codeing and programming) so added a breach alert on wattpad wiki.
+
 ## 2020-07-19
 - jasonbraganza: had a slow day to recover
 - sahilister: slept for almost 13 hours straight. been sleeping for less than 6 hours straight for almost 3 weeks.
