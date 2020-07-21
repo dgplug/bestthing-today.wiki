@@ -2,6 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2020-07-20
+- j605: went on a 80km bike ride and had an amazing dinner at Saravana Bhavan. By some miracle there are no cramps :)
 - jasonbraganza: had my first ‘flow state’ in months  
 - sahilister: today i realised editing and contributing to Wikipedia and openlibrary is also giving back to community (something other than coding and programming) so added a breach alert on wattpad wiki.
 
