@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-07-21
+- sahilister: had long, informative chats on #dgplug during and after class. felt good interacting with so many like minded folks.
+
 ## 2020-07-20
 - j605: went on a 80km bike ride and had an amazing dinner at Saravana Bhavan. By some miracle there are no cramps :)
 - jasonbraganza: had my first ‘flow state’ in months  
