@@ -2,6 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2020-07-21
+- jasonbraganza: two long and one short phone calls with friends. Feels good to be of service somehow in this day and age
 - sahilister: had long, informative chats on #dgplug during and after class. felt good interacting with so many like minded folks.
 
 ## 2020-07-20
