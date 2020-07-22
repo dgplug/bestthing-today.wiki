@@ -3,7 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-07-22
 - jasonbraganza: finished up another Python course today. Realising the compounding effect of small amounts of disciplined, daily effort.
-- sahilister: recieved real warm welcome today on joining Pune Linux Users Group (#pluggies). Felt nice.
+- sahilister: received real warm welcome today on joining Pune Linux Users Group (#Pluggies on irc). Felt nice.
 
 ## 2020-07-21
 - jasonbraganza: two long and one short phone calls with friends. Feels good to be of service somehow in this day and age
