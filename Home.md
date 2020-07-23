@@ -2,6 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2020-07-22
+- sahilister: successfully embedded video using invidious in place of direct youtube embed. 
+
+## 2020-07-22
 - jasonbraganza: finished up another Python course today. Realising the compounding effect of small amounts of disciplined, daily effort.
 - sahilister: received real warm welcome today on joining Pune Linux Users Group (#Pluggies on irc). Felt nice.
 
