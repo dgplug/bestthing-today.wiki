@@ -1,7 +1,7 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
-## 2020-07-22
+## 2020-07-23
 - sahilister: successfully embedded video using invidious in place of direct youtube embed. 
 
 ## 2020-07-22
