@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-07-24
+- sahilister: today's #dgplug. Started with architecture, just a boot loader and mind blown.
+
 ## 2020-07-23
 - jasonbraganza: had a really good, study day
 - sahilister: successfully embedded video using invidious in place of direct youtube embed. 
