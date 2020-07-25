@@ -2,6 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2020-07-24
+- jasonbraganza: made massive progress with the Python objects class
 - sahilister: today's #dgplug. Started with architecture, just a boot loader and mind blown.
 
 ## 2020-07-23
