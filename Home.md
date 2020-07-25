@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-07-25
+- sahilister: wrote my first mail in a mailing list (a link for a guide). Feeling of helping someone through a new medium feels good.
+
 ## 2020-07-24
 - jasonbraganza: made massive progress with the Python objects class. two days of 6+ hours of focussed study. feels good.
 - sahilister: today's #dgplug. Started with architecture, just a boot loader and mind blown.
