@@ -4,6 +4,7 @@ Write based on your IRC nickname, sorted order.
 ## 2020-07-26
 - j605: vacuumed and mopped the flat and it feels amazing.  
 - jasonbraganza: spent time with my niece.  
+- sahilister: [This](https://fosstodon.org/web/statuses/104579455021648649). Though i might not be ready yet but that won't be long.
 
 ## 2020-07-25
 - j605: Had a good run of 40 minutes and walked an hour to get back home :) In the end cooked up a nice dinner.
