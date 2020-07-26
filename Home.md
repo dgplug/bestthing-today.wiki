@@ -2,6 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2020-07-25
+- jasonbraganza: monster study day. managed close to eight and a half hours.  
 - sahilister: wrote my first mail in a mailing list (a link for a guide). Feeling of helping someone through a new medium feels good.
 
 ## 2020-07-24
