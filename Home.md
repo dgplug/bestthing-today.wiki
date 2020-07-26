@@ -2,7 +2,8 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2020-07-26
-- j605: vacuumed and mopped the flat and it feels amazing.
+- j605: vacuumed and mopped the flat and it feels amazing.  
+- jasonbraganza: spent time with my niece.  
 
 ## 2020-07-25
 - j605: Had a good run of 40 minutes and walked an hour to get back home :) In the end cooked up a nice dinner.
