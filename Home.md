@@ -1,7 +1,11 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-07-26
+- j605: vacuumed and mopped the flat and it feels amazing.
+
 ## 2020-07-25
+- j605: Had a good run of 40 minutes and walked an hour to get back home :) In the end cooked up a nice dinner.
 - jasonbraganza: monster study day. managed close to eight and a half hours.  
 - sahilister: wrote my first mail in a mailing list (a link for a guide). Feeling of helping someone through a new medium feels good.
 
