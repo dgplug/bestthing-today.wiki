@@ -2,7 +2,8 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2020-07-27
-- jasonbraganza: got done with all my python courses.  
+- jasonbraganza: got done with all my python courses.
+- sahilister: went through IRC logs to learn about Debian packaging. Truly irc is one of best medium for technical teaching. An irc log truly makes a good wiki in itself.
 
 ## 2020-07-26
 - j605: vacuumed and mopped the flat and it feels amazing.  
