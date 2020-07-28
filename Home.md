@@ -1,6 +1,9 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-07-28
+- sahilister: fiber is here. Now will try all the distros i every wanted to fiddle with. 
+
 ## 2020-07-27
 - jasonbraganza: got done with all my python courses.
 - sahilister: went through IRC logs to learn about Debian packaging. Truly irc is one of best medium for technical teaching. An irc log truly makes a good wiki in itself.
