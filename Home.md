@@ -2,8 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 ## 2020-07-28
+- sahilister: had chilled day. Had good long discussion/debate in communication class. Interaction is fun.
+
+## 2020-07-28
 - jasonbraganza: had a heart to heart with a friend
-- sahilister: fiber is here. Now will try all the distros i every wanted to fiddle with. 
+- sahilister: fiber is here. Now will try all the distros i ever wanted to fiddle with. 
 
 ## 2020-07-27
 - jasonbraganza: got done with all my python courses.
