@@ -1,7 +1,8 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
-## 2020-07-28
+## 2020-07-29
+- jasonbraganza: got me my very own nextcloud instance. at least my contacts and calendars are under my control now.
 - sahilister: had chilled day. Had good long discussion/debate in communication class. Interaction is fun.
 
 ## 2020-07-28
