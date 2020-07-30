@@ -1,9 +1,12 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-07-30
+- sahilister: again realized problems are temporary, a little break, a little diversion and helps seeing the problem in whole new light which almost always helps in solving the problem.
+
 ## 2020-07-29
 - jasonbraganza: got me my very own nextcloud instance. at least my contacts and calendars are under my control now.
-- sahilister: had chilled day. Had good long discussion/debate in communication class. Interaction is fun.
+- sahilister: had a chilled day. Had good long discussion/debate in communication class. Interaction is fun.
 
 ## 2020-07-28
 - jasonbraganza: had a heart to heart with a friend
