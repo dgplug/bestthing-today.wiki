@@ -5,6 +5,7 @@ Write based on your IRC nickname, sorted order.
 - sahilister: ran `echo 3 | sudo tee brightness` in `/sys/class/backlight`. Complete darkness. Good reminder to check commands before execution.
 
 ## 2020-07-30
+- jasonbraganza: realised that I have somehow become a mentor to three smart, hard-working girls.  
 - sahilister: again realized problems are temporary, a little break, a little diversion and helps seeing the problem in whole new light which almost always helps in solving the problem.
 
 ## 2020-07-29
