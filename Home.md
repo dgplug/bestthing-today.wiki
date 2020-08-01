@@ -1,7 +1,12 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+
+## 2020-08-01
+- jasonbraganza: Wrote my first tiny Python project.
+
 ## 2020-07-31
+- jasonbraganza: made the monthly budget  
 - sahilister: ran `echo 3 | sudo tee brightness` in `/sys/class/backlight`. Complete darkness. Good reminder to check commands before execution.
 
 ## 2020-07-30
