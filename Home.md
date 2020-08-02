@@ -5,6 +5,7 @@ Write based on your IRC nickname, sorted order.
 
 - jasonbraganza: managed to do a lot of study despite issues at home.  
 - kushal: still alive.
+- sahilister: did absolutely nothing today. Not the best thing but sunday's are stress free days.
   
 
 ## 2020-08-01  
