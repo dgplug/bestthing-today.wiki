@@ -4,152 +4,194 @@ Write based on your IRC nickname, sorted order.
 ## 2020-08-02
 
 - kushal: still alive.
+  
 
-## 2020-08-01
+## 2020-08-01  
+  
 - jasonbraganza: Wrote my first tiny [Python project](https://janusworx.com/blog/a-hundred-days-of-code-day-023-day-24-tiny-utility-to-do-comparative-dns-lookups/).
 - sahilister: helped a stranger with a linux command.
-
-## 2020-07-31
+  
+## 2020-07-31  
+  
 - jasonbraganza: made the monthly budget  
 - sahilister: ran `echo 3 | sudo tee brightness` in `/sys/class/backlight`. Complete darkness. Good reminder to check commands before execution.
-
-## 2020-07-30
+  
+## 2020-07-30  
+  
 - jasonbraganza: realised that I have somehow become a mentor to three smart, hard-working girls.  
 - sahilister: again realized problems are temporary, a little break, a little diversion and helps seeing the problem in whole new light which almost always helps in solving the problem.
-
-## 2020-07-29
+  
+## 2020-07-29  
+  
 - jasonbraganza: got me my very own nextcloud instance. at least my contacts and calendars are under my control now.
 - sahilister: had a chilled day. Had good long discussion/debate in communication class. Interaction is fun.
-
-## 2020-07-28
+  
+## 2020-07-28  
+  
 - jasonbraganza: had a heart to heart with a friend
 - sahilister: fiber is here. Now will try all the distros i ever wanted to fiddle with. 
-
-## 2020-07-27
+  
+## 2020-07-27  
+  
 - jasonbraganza: got done with all my python courses.
 - sahilister: went through IRC logs to learn about Debian packaging. Truly irc is one of best medium for technical teaching. An irc log truly makes a good wiki in itself.
-
-## 2020-07-26
+  
+## 2020-07-26  
+  
 - j605: vacuumed and mopped the flat and it feels amazing.  
 - jasonbraganza: spent time with my niece.  
 - sahilister: [This](https://fosstodon.org/web/statuses/104579455021648649). Though i might not be ready yet but that won't be long.
-
-## 2020-07-25
+  
+## 2020-07-25  
+  
 - j605: Had a good run of 40 minutes and walked an hour to get back home :) In the end cooked up a nice dinner.
 - jasonbraganza: monster study day. managed close to eight and a half hours.  
 - sahilister: wrote my first mail in a mailing list (a link for a guide). Feeling of helping someone through a new medium feels good.
-
-## 2020-07-24
+  
+## 2020-07-24  
+  
 - jasonbraganza: made massive progress with the Python objects class. two days of 6+ hours of focussed study. feels good.
 - sahilister: today's #dgplug. Started with architecture, just a boot loader and mind blown.
-
-## 2020-07-23
+  
+## 2020-07-23  
+  
 - jasonbraganza: had a really good, study day
 - sahilister: successfully embedded video using invidious in place of direct youtube embed. 
-
-## 2020-07-22
+  
+## 2020-07-22  
+  
 - jasonbraganza: finished up another Python course today. Realising the compounding effect of small amounts of disciplined, daily effort.
 - sahilister: received real warm welcome today on joining Pune Linux Users Group (#Pluggies on irc). Felt nice.
-
-## 2020-07-21
+ 
+## 2020-07-21  
+  
 - jasonbraganza: two long and one short phone calls with friends. Feels good to be of service somehow in this day and age
 - sahilister: had long, informative chats on #dgplug during and after class. felt good interacting with so many like minded folks.
-
-## 2020-07-20
+  
+## 2020-07-20  
+  
 - j605: went on a 80km bike ride and had an amazing dinner at Saravana Bhavan. By some miracle there are no cramps :)
 - jasonbraganza: had my first ‘flow state’ in months  
 - sahilister: today i realised editing and contributing to Wikipedia and openlibrary is also giving back to community (something other than coding and programming) so added a breach alert on wattpad wiki.
-
-## 2020-07-19
+  
+## 2020-07-19  
+  
 - jasonbraganza: had a slow day to recover
 - sahilister: slept for almost 13 hours straight. been sleeping for less than 6 hours straight for almost 3 weeks.
  
 ## 2020-07-18  
+  
 - jasonbraganza: made a plan of action, on how to approach my Python studies.     
-
-## 2020-07-17
+  
+## 2020-07-17  
+  
 - j605: down by 5kg! I started reading at 21:00 in the hall sitting and it is a lot better than just reading 15 minutes before dozing off while lying in the bed.
 - jasonbraganza: no particular thing stands out. just had a really good day. hard work. dead tired at the end.  
 - sahilister: hosted ILUG Delhi weekly quiz. it was fun.
-
-## 2020-07-16
+  
+## 2020-07-16  
+  
 - jasonbraganza: finally learnt how to tell, when I am mentally tiring, and stopping instead of just powering through. feels similar to when I discovered what real hunger feels like. not the fake, ooh I ought to eat something, but real, your body will crash if you don’t fuel it, hunger
 - sahilister: found xkcd can be used under CC license. Going to use xkcd comics in my blog.
-
-## 2020-07-15
+  
+## 2020-07-15  
+  
 - jasonbraganza: have slowly built up to ~10~, 13 imperfect daily pullups! not at a go, yet XD 
 - sahilister: discovered this repo.
-
-## 2020-07-14
+  
+## 2020-07-14  
+  
 - jasonbraganza: helped a friend with editing. helped a friend with technology. helped a friend with time management. helped a friend deal with a personal loss. was a very good day. so when i feel dumb about not learning quickly enough, i should remember today. i had enough knowledge and wisdom across multiple domains to help a lot of people. i am *not* dumb :)
-
-## 2020-07-13
+  
+## 2020-07-13  
+  
 - jasonbraganza: started relearning python basics
-
-## 2020-07-12
+  
+## 2020-07-12  
+  
 - jasonbraganza: Finished my OOP basics course. An extremely generous friend swooped in and paid for me to do more of them! Am so, so, so, grateful, I do not have the words.
-
-## 2020-07-11
+  
+## 2020-07-11  
+  
 - jasonbraganza: Made more progress at my Python Classes course
-
-## 2020-07-10
+  
+## 2020-07-10  
+  
 - jasonbraganza: finished a module about Python classes, twice as fast as I thought I would. methinks I’m gettin’ the hang of this coding game. Much slower than other folks, for sure, but I am getting there!  
-
-## 2020-07-09
-- jasonbraganza: Went ahead and lowered the bar and did a tiny bit of Python study
-
+  
+## 2020-07-09  
+  
+- jasonbraganza: Went ahead and lowered the bar and did a tiny bit of Python study  
+  
 ## 2020-07-08  
-- jasonbraganza: Started up another round of A hundred days of code.
-
+  
+- jasonbraganza: Started up another round of A hundred days of code.  
+  
 ## 2020-07-07  
+  
 - jasonbraganza: Spent time on irc chatting with friends  
   
 ## 2020-07-06  
+  
 - jasonbraganza: Spent a quiet day, celebrating the better half’s birthday.
-
-## 2020-07-05 
-- jasonbraganza: today is the day, I read as many Asterixs’ as I possibly can :)
-
+  
+## 2020-07-05  
+  
+- jasonbraganza: today is the day, I read as many Asterixs’ as I possibly can :)  
+  
 ## 2020-07-04  
-- jasonbraganza: did my first, really imperfect, pullup
-
+  
+- jasonbraganza: did my first, really imperfect, pullup  
+  
 ## 2020-07-03  
-- jasonbraganza: installed Linux Mint on my desktop!
-
+  
+- jasonbraganza: installed Linux Mint on my desktop!  
+  
 ## 2020-07-02  
-- jasonbraganza: got to do a grocery run! 
-
+  
+- jasonbraganza: got to do a grocery run!  
+  
 ## 2020-07-01  
-- jasonbraganza: setup my monthly budget
-
+  
+- jasonbraganza: setup my monthly budget  
+  
 ## 2020-06-30  
+  
 - jasonbraganza: helped one young friend with career advice and another with nutrition.  
-
+  
 ## 2020-06-29  
-- jasonbraganza: tested myself in studies. 100 odd questions. Knew close to 95. Pleasantly surprised!
-
+  
+- jasonbraganza: tested myself in studies. 100 odd questions. Knew close to 95. Pleasantly surprised!  
+  
 ## 2020-06-28  
-- jasonbraganza: escaped into movie world! Watched City of Angels (Penny Dreadful) and Terminator, Dark Fate
-
-## 2020-06-27
-- jasonbraganza: took a break!
-
-## 2020-06-26
-- j605: did the third run for the week! It wasn't that difficult now.    
-- jasonbraganza: moved my linode
-
-## 2020-06-25   
+  
+- jasonbraganza: escaped into movie world! Watched City of Angels (Penny Dreadful) and Terminator, Dark Fate  
+  
+## 2020-06-27  
+  
+- jasonbraganza: took a break!  
+  
+## 2020-06-26  
+  
+- j605: did the third run for the week! It wasn't that difficult now.  
+- jasonbraganza: moved my linode  
+  
+## 2020-06-25  
+  
 - jasonbraganza: second 10 hour day. getting the hang of deep focus.  
-
-## 2020-06-24 
-- j605: ran for the second time this week. It would be great to the third time on Friday to round out the week.   
-- jasonbraganza: studied for 10 hours. first time, i could pull off such a focus duration. bodes well for me :)  
+  
+## 2020-06-24  
+  
+- j605: ran for the second time this week. It would be great to the third time on Friday to round out the week.  
+- jasonbraganza: studied for 10 hours. first time, i could pull off such a focus duration. bodes well for me :)   
   
 ## 2020-06-23  
+  
 - jasonbraganza: *finally* out of quarantine! Went on two long, leisurely walks  
   
 ## 2020-06-22  
-- jasonbraganza: learnt the art of eating for weight maintenance. My weight is about the same as last week.
+  
+- jasonbraganza: learnt the art of eating for weight maintenance. My weight is about the same as last week.  
   
 ## 2020-06-21
 - j605: went to the weekend market after a long time. It feels like a partial return to normalcy to visit the same baker after three months.
