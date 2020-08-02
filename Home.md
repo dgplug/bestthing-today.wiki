@@ -3,6 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-08-02
 
+- jasonbraganza: managed to do a lot of study despite issues at home.  
 - kushal: still alive.
   
 
