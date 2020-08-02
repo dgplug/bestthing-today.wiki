@@ -191,336 +191,428 @@ Write based on your IRC nickname, sorted order.
   
 ## 2020-06-22  
   
-- jasonbraganza: learnt the art of eating for weight maintenance. My weight is about the same as last week.  
+- jasonbraganza: learnt the art of eating for weight maintenance. My weight is about the same as last week.    
   
-## 2020-06-21
-- j605: went to the weekend market after a long time. It feels like a partial return to normalcy to visit the same baker after three months.
-- jasonbraganza: Binge watched a Korean TV drama. 
+## 2020-06-21  
   
-## 2020-06-20   
-- jasonbraganza: learning to live with uncertainty. Trying to stop worrying about the unknown and at the same time realise that I can face, whatever happens.
+- j605: went to the weekend market after a long time. It feels like a partial return to normalcy to visit the same baker after three months.  
+- jasonbraganza: Binge watched a Korean TV drama.  
   
-## 2020-06-19
-- j605: biked with a friend and talked a lot. I missed doing this.    
-- jasonbraganza: cooked a vegetable Biryani. Turned out a bit sour, but had fun making it :)
-
+## 2020-06-20  
+  
+- jasonbraganza: learning to live with uncertainty. Trying to stop worrying about the unknown and at the same time realise that I can face, whatever happens.  
+    
+## 2020-06-19  
+  
+- j605: biked with a friend and talked a lot. I missed doing this.  
+- jasonbraganza: cooked a vegetable Biryani. Turned out a bit sour, but had fun making it :)  
+  
 ## 2020-06-18  
-- jasonbraganza: took the time to calm my heart and mind ever so often in the middle of a crazy day
-
+  
+- jasonbraganza: took the time to calm my heart and mind ever so often in the middle of a crazy day  
+  
 ## 2020-06-17  
-- jasonbraganza: friend lost her husband at night. Have never been more grateful to see the sunrise
-
+  
+- jasonbraganza: friend lost her husband at night. Have never been more grateful to see the sunrise  
+  
 ## 2020-06-16  
-- jasonbraganza: had a hard day. Learnt to be calm in the middle of it all. Practiced Amor Fati
-
-## 2020-06-15   
+  
+- jasonbraganza: had a hard day. Learnt to be calm in the middle of it all. Practiced Amor Fati  
+  
+## 2020-06-15  
+  
 - jasonbraganza: Continuing the practice of slowly working at multiple hard things without panic or frustration.  
-
-## 2020-06-14     
-- jasonbraganza: finally reached the end of my weight-loss journey. Lost 30kgs, coming down from 97 to my goal weight of 67kgs
-
-## 2020-06-13     
-- jasonbraganza: figured out that the only way to pursue multiple goals that are cognitively or physically demanding is to work at all of them, a little bit, consistently every day.
-
-## 2020-06-12    
-- jasonbraganza: practiced saying no
-
-## 2020-06-11
-- j605: good progress on the day at work and ended it nicely with long ride to another town this time.
-- jasonbraganza: had another crazy day, only this time I met it with intention. Slow, calm, progress works.
-
+  
+## 2020-06-14  
+  
+- jasonbraganza: finally reached the end of my weight-loss journey. Lost 30kgs, coming down from 97 to my goal weight of 67kgs  
+  
+## 2020-06-13  
+  
+- jasonbraganza: figured out that the only way to pursue multiple goals that are cognitively or physically demanding is to work at all of them, a little bit, consistently every day.  
+  
+## 2020-06-12  
+  
+- jasonbraganza: practiced saying no  
+  
+## 2020-06-11  
+  
+- j605: good progress on the day at work and ended it nicely with long ride to another town this time.  
+- jasonbraganza: had another crazy day, only this time I met it with intention. Slow, calm, progress works.  
+  
 ## 2020-06-10  
+
 - jasonbraganza: finished everything that I planned for. Now I realise what slow, methodical progress while conserving energy means.  
-
-
-## 2020-06-09
-- j605: Biked in the woods yesterday evening and started today fresh. Solved some issues and going strong :)
-- jasonbraganza: learnt to slow down and prioritise intentionally, rather than letting energetic momentum guide me
-
+  
+## 2020-06-09  
+  
+- j605: Biked in the woods yesterday evening and started today fresh. Solved some issues and going strong :)  
+- jasonbraganza: learnt to slow down and prioritise intentionally, rather than letting energetic momentum guide me  
+  
 ## 2020-06-08  
-- jasonbraganza: Solved a dodgy sync problem hounding my computers and read some Asterix.   
+  
+- jasonbraganza: Solved a dodgy sync problem hounding my computers and read some Asterix.  
   
 ## 2020-06-07  
+  
 - jasonbraganza: Read a lot of Asterix.  
-
+  
 ## 2020-06-06  
-- jasonbraganza: Read a book
-
+  
+- jasonbraganza: Read a book  
+  
 ## 2020-06-05  
+  
 - jasonbraganza: Got groceries! lots of it!  
   
 ## 2020-06-04  
+  
 - jasonbraganza: Learnt the power of slow progress. Comfortable doing 2 review sessions in French now, instead of the single one, I was doing all these months. Have also learnt to very slowly increase focus. Today was only the second time, I could finish a whole 300 page technical book in a day. and understand most of it.  
-
+  
 ## 2020-06-03  
-- jasonbraganza: spent the day, battening down the hatches for Cyclone Nisarga, both at mom’s and mine. Really grateful the storm decided to swerve away a few miles outside the city.
-
+  
+- jasonbraganza: spent the day, battening down the hatches for Cyclone Nisarga, both at mom’s and mine. Really grateful the storm decided to swerve away a few miles outside the city.  
+  
 ## 2020-06-02  
-- jasonbraganza: finished up a tiny little program. for the first time, i felt like things … just flowed. I still had to look things up, but I did not struggle much.  feels good. feels like tiny progress :) 
+  
+- jasonbraganza: finished up a tiny little program. for the first time, i felt like things … just flowed. I still had to look things up, but I did not struggle much.  feels good. feels like tiny progress :)  
  
-## 2020-06-01
-- j605: after Jason's session, followed it up with some tracking on cronometer. I am hoping to first limit the amount of large carbs (rice, bread) and try to keep tabs on other macronutrients. Interesting to see that I mostly get my share of iron without trying. I think growing up with eating every vegetable in sight helps :)
+## 2020-06-01  
+  
+- j605: after Jason's session, followed it up with some tracking on cronometer. I am hoping to first limit the amount of large carbs (rice, bread) and try to keep tabs on other macronutrients. Interesting to see that I mostly get my share of iron without trying. I think growing up with eating every vegetable in sight helps :)  
 - jasonbraganza: had a virtual powwow with a small group of young friends and shared the basics of nutrition with them. Felt really nice.  
-
-## 2020-05-31
-- j605: had a nice chat with some folks from the channel.
-- jasonbraganza: got done with standing up my new ubuntu linode!
-
-## 2020-05-30
-- jasonbraganza: got to finally attend a live programming session. Kushal was awesome. 
-
-## 2020-05-29
-- jasonbraganza: got a chance to practice meditation and intentional decision making in a chaotic day
-
+  
+## 2020-05-31  
+  
+- j605: had a nice chat with some folks from the channel.  
+- jasonbraganza: got done with standing up my new ubuntu linode!  
+  
+## 2020-05-30  
+  
+- jasonbraganza: got to finally attend a live programming session. Kushal was awesome.  
+  
+## 2020-05-29  
+  
+- jasonbraganza: got a chance to practice meditation and intentional decision making in a chaotic day  
+  
 ## 2020-05-28  
-- jasonbraganza: got a basic system up, using Ansible
-
+  
+- jasonbraganza: got a basic system up, using Ansible  
+  
 ## 2020-05-27  
+  
 - jasonbraganza: began practicing Ansible skills  
-
+  
 ## 2020-05-26  
-- jasonbraganza: learnt how to make coconut & dried prawns chutney, just like my grandmother used to …
-
+  
+- jasonbraganza: learnt how to make coconut & dried prawns chutney, just like my grandmother used to …  
+  
 ## 2020-05-25  
-- j605: Slept well in the weekend and finished off the day with good deal of work done.
+  
+- j605: Slept well in the weekend and finished off the day with good deal of work done.  
 - jasonbraganza: More solitude today :) Also bought myself the Happy Scale App, to track weight  
-
+  
 ## 2020-05-24  
+  
 - jasonbraganza: got up early for once, and had 5 hours of quiet solitude, all to myself.  
-
+  
 ## 2020-05-23  
+  
 - jasonbraganza: took stock of all the things I am currently doing and dropped/deferred, quite a few  
-
-## 2020-05-22 
-- jasonbraganza: realised that i have now learnt 500 words in French
+  
+## 2020-05-22   
+  
+- jasonbraganza: realised that i have now learnt 500 words in French  
  
-## 2020-05-21
-- jasonbraganza: spoke to an old friend for hours
-
-## 2020-05-20
+## 2020-05-21  
+  
+- jasonbraganza: spoke to an old friend for hours  
+  
+## 2020-05-20  
+  
 - j605: Got some CDs and found even the discs are art which you miss out on streaming among other things.  
 <small>*now imagine records and their liner art :) — mjb*</small>  
 - jasonbraganza: Another day off! Made me feel pretty happy  
-
-## 2020-05-19 
-- jasonbraganza: Not well. Taking the day off :)
   
-## 2020-05-18 
+## 2020-05-19  
+  
+- jasonbraganza: Not well. Taking the day off :)  
+  
+## 2020-05-18  
+  
 - jasonbraganza: Hit a weight loss goal!  
   
-## 2020-05-17 
-- jasonbraganza: Probably tmi, but got up from my Indian potty, on my own, without using the wall to help myself up and then use it again to support my standing position a bit. Better late than never, but lesson learnt! *Taking care of my physical health is really, really, important!*
-
-## 2020-05-16 
+## 2020-05-17  
+  
+- jasonbraganza: Probably tmi, but got up from my Indian potty, on my own, without using the wall to help myself up and then use it again to support my standing position a bit. Better late than never, but lesson learnt! *Taking care of my physical health is really, really, important!*  
+  
+## 2020-05-16  
+  
 - jasonbraganza: finished a regex course! understand the basics now.  
-
+  
 ## 2020-05-15  
+  
 - jasonbraganza: busy day. got nothing done. just proud of noticing myself and consciously letting plans and goals drop/change  
-
+  
 ## 2020-05-14  
-- j605: fixed a bug at work and explained the deep sea cable system to my roommate!
-- jasonbraganza: managed to do a huge load of work without tiring myself out!
-
+  
+- j605: fixed a bug at work and explained the deep sea cable system to my roommate!  
+- jasonbraganza: managed to do a huge load of work without tiring myself out!  
+  
 ## 2020-05-13  
-- j605: managed to do the dutch class after a tiring day of work.
+  
+- j605: managed to do the dutch class after a tiring day of work.  
 - jasonbraganza: wrote a program all by myself to solve a problem I had
-
+  
 ## 2020-05-12  
-- j605: submitted an issue to pygments and had a productive work day trying to track down a bug with a colleague.
-- jasonbraganza: realised my focus is improving, i could do an 12 learning hour session.
-- mrinalraj_ : started learning Firebase cloud Firestore. 
-
+  
+- j605: submitted an issue to pygments and had a productive work day trying to track down a bug with a colleague.  
+- jasonbraganza: realised my focus is improving, i could do an 12 learning hour session.  
+- mrinalraj_ : started learning Firebase cloud Firestore.  
+  
 ## 2020-05-11  
-- jasonbraganza: reorganised my day
-
-## 2020-05-10
-- j605: Cleared a lot of chores yesterday and oiled the chains in the cycle. Now it runs without squeaking and gears change smoothly. Now getting some studying done would round out the weekend nicely.    
+  
+- jasonbraganza: reorganised my day  
+  
+## 2020-05-10  
+  
+- j605: Cleared a lot of chores yesterday and oiled the chains in the cycle. Now it runs without squeaking and gears change smoothly. Now getting some studying done would round out the weekend nicely.  
 - jasonbraganza: The realisation that I have a vocabulary problem with most things I am learning now. I realised that as I was learning my French. and then i realised I had what Taleb calls, domain blindness. I had the *exact same issue* with Python and programming too. I know enough to know I don’t know enough.  
 So what do I do about it? Continue with the practice as usual. Practice Python. Review French.  
 And add small amounts of learning at regular intervals. Just hard enough, that I can stretch and reach it.  
 Read a book / watch a video with Python every week.  
 Add five words to French vocabulary every day.  
-
-## 2020-05-09    
+  
+## 2020-05-09  
+  
 - jasonbraganza: Somehow managed to read an entire 300 page book in a day. AND understand it :)  
   
 ## 2020-05-08  
 - jasonbraganza: Slow and steady wins the race? Well, I believe it today! Have lost enough weight to be considered normal 😄  
-  
+    
 ## 2020-05-07  
-- jasonbraganza: Read a new Wild Cards story, [Berlin is never Berlin](https://www.tor.com/2020/05/06/berlin-is-never-berlin-marko-kloos/) *and* a beautiful poem, [The Laughing Heart](https://wordsfortheyear.com/2016/10/05/the-laughing-heart-by-charles-bukowski-repost/)
-
+  
+- jasonbraganza: Read a new Wild Cards story, [Berlin is never Berlin](https://www.tor.com/2020/05/06/berlin-is-never-berlin-marko-kloos/) *and* a beautiful poem, [The Laughing Heart](https://wordsfortheyear.com/2016/10/05/the-laughing-heart-by-charles-bukowski-repost/)  
+  
 ## 2020-05-06  
+  
 - jasonbraganza: Spent time with friends on the irc channel #learnandteach  
-
+  
 ## 2020-05-05  
+  
 - jasonbraganza: done solving papers for two subjects out of three. that’s a load off my head!  
-
+  
 ## 2020-05-04  
-- jasonbraganza: grateful I got to guide a bunch of youngsters on the basics of time management.      
-
+  
+- jasonbraganza: grateful I got to guide a bunch of youngsters on the basics of time management.  
+  
 ## 2020-05-03  
+  
 - jasonbraganza: just generally grateful!  
-
+  
 ## 2020-05-02  
-- jasonbraganza: managed to workout whole day with minimal back pain
-
+  
+- jasonbraganza: managed to workout whole day with minimal back pain  
+  
 ## 2020-05-01  
-- jasonbraganza: Learnt the basics of CSS
-
+  
+- jasonbraganza: Learnt the basics of CSS  
+  
 ## 2020-04-30  
+  
 - jasonbraganza: I wrote a heartfelt blog post. Words tumbled out after a long time  
-
+  
 ## 2020-04-29  
-- jasonbraganza: another day of rest! 
-
+  
+- jasonbraganza: another day of rest!  
+  
 ## 2020-04-28  
-- jasonbraganza: back is hurt. took the day off and rested! 
-
+  
+- jasonbraganza: back is hurt. took the day off and rested!  
+  
 ## 2020-04-27  
+  
 - jasonbraganza: Finished up a Python program faster than expected!  
 Lost weight, 700g  
 
 ## 2020-04-26  
-- jasonbraganza: took the day off for self care.
-
+  
+- jasonbraganza: took the day off for self care.  
+  
 ## 2020-04-25  
-- jasonbraganza: finished up another program from the Python Jumpstart course. I did the laundry!
-
+  
+- jasonbraganza: finished up another program from the Python Jumpstart course. I did the laundry!  
+  
 ## 2020-04-24  
-- jasonbraganza: made a bunch of questions for Geo & BS and put them into Anki
-
+  
+- jasonbraganza: made a bunch of questions for Geo & BS and put them into Anki  
+  
 ## 2020-04-23  
-- jasonbraganza: I finished a bunch of Geography portion
-
+  
+- jasonbraganza: I finished a bunch of Geography portion  
+  
 ## 2020-04-22  
-- jasonbraganza: I learnt to cook a basic fried rice.
-
+  
+- jasonbraganza: I learnt to cook a basic fried rice.  
+  
 ## 2020-04-21  
+  
 - jasonbraganza: Two happy things …  
     1. My BMI has finally slid to normal on my scale. (At the high end of normal, but still … normal!)  
 *I am no longer overweight!*
     2. My metabolic age reads a year younger that my actual age. Never saw that coming!
-
-## 2020-04-20  
-- jasonbraganza: missed a few days. But I kept working. Grateful for the biggest amount of weight I ever lost in a week. Also grateful for finishing up a whole cutesy, tiny program.  
-
-## 2020-04-16  
-- jasonbraganza: began programming in earnest  
-
-## 2020-04-15  
-- jasonbraganza: getting better at school tests
-
-## 2020-04-13  
-- jasonbraganza: grateful for my Easter feast and my day of rest!
-
-## 2020-04-12  
-- jasonbraganza: Happy Easter! I’m going to do nothing today :)
-
-## 2020-04-11  
-- jasonbraganza: grateful for my health. 10kgs down today since I started to work on my weight in earnest (ok, panic :P) and 20kgs lower than I was at my highest weight. 20 kgs was my first Salora National Color TV! I was carrying a whole 21" colour tv around.
-
-## 2020-04-10  
-- jasonbraganza: Did geography tests and flunked them. Shows me I have a ways to go :)
-
-## 2020-04-09  
-- jasonbraganza: grateful all the elders in my family are ok
-
-## 2020-04-08  
-- jasonbraganza: Grateful I am nearing the end of studying all my school subjects and I can get on with revision and testing
-
-## 2020-04-07  
-- jasonbraganza: Realised that my life is now a really good routine. helps me [chop wood, carry water](https://www.sloww.co/enlightenment-chop-wood-carry-water/). grateful that my circumstances and my family enable me doing that.  
   
+## 2020-04-20  
+  
+- jasonbraganza: missed a few days. But I kept working. Grateful for the biggest amount of weight I ever lost in a week. Also grateful for finishing up a whole cutesy, tiny program.  
+  
+## 2020-04-16  
+  
+- jasonbraganza: began programming in earnest  
+  
+## 2020-04-15  
+  
+- jasonbraganza: getting better at school tests  
+  
+## 2020-04-13  
+  
+- jasonbraganza: grateful for my Easter feast and my day of rest!  
+  
+## 2020-04-12  
+  
+- jasonbraganza: Happy Easter! I’m going to do nothing today :)  
+  
+## 2020-04-11  
+    
+- jasonbraganza: grateful for my health. 10kgs down today since I started to work on my weight in earnest (ok, panic :P) and 20kgs lower than I was at my highest weight. 20 kgs was my first Salora National Color TV! I was carrying a whole 21" colour tv around.  
+  
+## 2020-04-10  
+  
+- jasonbraganza: Did geography tests and flunked them. Shows me I have a ways to go :)  
+  
+## 2020-04-09  
+  
+- jasonbraganza: grateful all the elders in my family are ok  
+  
+## 2020-04-08  
+  
+- jasonbraganza: Grateful I am nearing the end of studying all my school subjects and I can get on with revision and testing  
+  
+## 2020-04-07  
+  
+- jasonbraganza: Realised that my life is now a really good routine. helps me [chop wood, carry water](https://www.sloww.co/enlightenment-chop-wood-carry-water/). grateful that my circumstances and my family enable me doing that.  
+   
 ## 2020-04-06  
+  
 - jasonbraganza: Lost 1.8kgs since last week. Pleased as punch :)  
   
 ## 2020-04-03  
-- jasonbraganza: finished reading, Stillness is the Key. That goes on my Lindy list. Perfect book for these turbulent times. grateful i got to read it at just the right moment  
-aha moment.  
+  
+- jasonbraganza: finished reading, Stillness is the Key. That goes on my Lindy list. Perfect book for these turbulent times. grateful i got to read it at just the right moment aha moment.  
 the effects of stuff that you practice, stay with you for long and help you grow, even if you don’t notice it yourself.  
 when you do, it’s a really pleasant surprise.  
-I learnt some basics of french using the fluent forever app for a couple of months and abandoned it, because life …  
+I learnt some basics of french using the fluent forever app for a couple of months and abandoned it, because life … 
 and yesterday, i read a couple of french quotes and it took me a moment before i realised that i had *read* french and understood it.
-without me noticing! 
+without me noticing!  
 
-## 2020-04-02
-- jasonbraganza: grateful i’m healthy and am able to support my family
-
-## 2020-04-01
+## 2020-04-02  
+  
+- jasonbraganza: grateful i’m healthy and am able to support my family  
+  
+## 2020-04-01  
+  
 - jasonbraganza: weight still continues to fall. for which i am *eternally* grateful!  
-
-## 2020-03-31
-- jasonbraganza: I learnt how to concatenate lots of mp3 files in to a single one. Makes life easy for me :)
-
-## 2020-03-30
-- jasonbraganza: Read the Oatmeal’s wonderful comic mini-series on creativity  
-https://theoatmeal.com/comics/creativity_things  
-
+  
+## 2020-03-31  
+  
+- jasonbraganza: I learnt how to concatenate lots of mp3 files in to a single one. Makes life easy for me :)  
+  
+## 2020-03-30  
+  
+- jasonbraganza: Read the Oatmeal’s wonderful comic mini-series on creativity https://theoatmeal.com/comics/creativity_things   
+  
 ## 2020-03-29  
-- jasonbraganza: Got up on time on a Sunday for once. More weight loss after a few days of gaining weight :)
-
-## 2020-03-28
-- jasonbraganza: found a site dedicated to old pulp fiction and movies!
-
-## 2020-03-26
-- jasonbraganza: lost another 500 grams in the past 48 hours! yippee!
-
-## 2020-03-25
-- jasonbraganza: Best thing about these past 10 days was that I lost a kilo of weight.
-
-## 2020-03-13
-- jasonbraganza: finished with one practical exam. one more to go!
-
-## 2020-03-12
-- jasonbraganza: sticking to matching my calories daily. no large overages anymore
-
-## 2020-03-09
-- jasonbraganza: lost the most weight in my 3 month weight loss journey
-
-## 2029-03-08
-- jasonbraganza: another day out with my better half! Watching a movie!
-
-## 2020-03-07
-- jasonbraganza: day out with the better half!
-
+  
+- jasonbraganza: Got up on time on a Sunday for once. More weight loss after a few days of gaining weight :)  
+  
+## 2020-03-28  
+  
+- jasonbraganza: found a site dedicated to old pulp fiction and movies!  
+  
+## 2020-03-26  
+  
+- jasonbraganza: lost another 500 grams in the past 48 hours! yippee!  
+  
+## 2020-03-25  
+  
+- jasonbraganza: Best thing about these past 10 days was that I lost a kilo of weight.  
+  
+## 2020-03-13  
+  
+- jasonbraganza: finished with one practical exam. one more to go!  
+  
+## 2020-03-12  
+  
+- jasonbraganza: sticking to matching my calories daily. no large overages anymore  
+  
+## 2020-03-09  
+  
+- jasonbraganza: lost the most weight in my 3 month weight loss journey  
+  
+## 2029-03-08  
+  
+- jasonbraganza: another day out with my better half! Watching a movie!  
+  
+## 2020-03-07  
+  
+- jasonbraganza: day out with the better half!  
+  
 ## 2020-03-06  
-- jasonbraganza: tired. so taking the day off for self care
-
-## 2020-03-05
-- jasonbraganza: Figured out how to eat at a calorie deficit, consistently. it took a while, but this was the first time, i did a week :)
-
+  
+- jasonbraganza: tired. so taking the day off for self care  
+  
+## 2020-03-05  
+  
+- jasonbraganza: Figured out how to eat at a calorie deficit, consistently. it took a while, but this was the first time, i did a week :)  
+  
 ## 2020-03-04  
+  
 - jasonbraganza: Found the full Byomkesh Bakshi TV Series on Youtube. Bookmarked to watch in May.  
 https://www.youtube.com/playlist?list=PLrjaG9TUwzTv3h7nNy0v4j27hY_vjR1wC
-
+  
 ## 2020-03-03  
+  
 - jasonbraganza: Finally started cranking through my 12th standard portion. as in stuff has started clicking for me.  
-
+  
 ## 2020-02-25  
-- jasonbraganza: Learnt about how to properly warm up my calves before I run, so they don’t lock up
-
-## 2020-02-15
-- jasonbraganza: Decided to get back to writing one thought here. Gratitude journalling helps me
-
-## 2019-09-19
-- pradhvan: Revised casual greeting in Hiragana in the morning for 20 min.
-- sidntrivedi: Ordered a copy of Permanent Record by Edward Snowden.
-
-## 2019-09-18
-- pradhvan: Read two chapters of Permanent Record 
-
-## 2019-09-17
-- pradhvan: Bought Permanent Record by Edward Snowden
-
-## 2019-09-15
-
-- jasonbraganza: Slowly crawling out from under a sick spell. Happy to learn today, that I am not slowly going blind.
-- kushal: Spent some time is designing an idea with Saptak.
-- priyankasaggu119: I started reading the book "Kubernetes Up & Running". Besides, had some hands-on practice on Docker swarm and stack.
-
-## 2019-09-14
-
+  
+- jasonbraganza: Learnt about how to properly warm up my calves before I run, so they don’t lock up  
+  
+## 2020-02-15  
+  
+- jasonbraganza: Decided to get back to writing one thought here. Gratitude journalling helps me  
+  
+## 2019-09-19  
+  
+- pradhvan: Revised casual greeting in Hiragana in the morning for 20 min.  
+- sidntrivedi: Ordered a copy of Permanent Record by Edward Snowden.  
+  
+## 2019-09-18  
+  
+- pradhvan: Read two chapters of Permanent Record  
+  
+## 2019-09-17  
+  
+- pradhvan: Bought Permanent Record by Edward Snowden  
+  
+## 2019-09-15  
+  
+- jasonbraganza: Slowly crawling out from under a sick spell. Happy to learn today, that I am not slowly going blind.  
+- kushal: Spent some time is designing an idea with Saptak.  
+- priyankasaggu119: I started reading the book "Kubernetes Up & Running". Besides, had some hands-on practice on Docker swarm and stack.  
+  
+## 2019-09-14  
+  
 - kushal: Spent more time with Elastic
 
 ## 2019-09-13
