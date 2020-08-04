@@ -1,6 +1,11 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-08-04
+
+- sahilister: a good exam and peertube.
+  
+
 ## 2020-08-03
 
 - sahilister: Read someone's blog using wayback machine dating back to 2004. Internet, wayback machine and personal blogs, best things ever.
