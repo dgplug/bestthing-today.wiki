@@ -3,17 +3,21 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-08-05
 
+- jasonbraganza: Read the King of Thorns  
 - sahilister: my writings.
   
 
 ## 2020-08-04
 
+- jasonbraganza: Read the Prince of Thorns  
 - sahilister: a good exam and peertube.
   
 
 ## 2020-08-03
 
+- jasonbraganza: sick in bed. got to reading fiction.
 - sahilister: Read someone's blog using wayback machine dating back to 2004. Internet, wayback machine and personal blogs, best things ever.
+
   
 
 ## 2020-08-02
