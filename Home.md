@@ -1,6 +1,11 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-08-07
+  
+- sahilister: no luck with ansible playbook and matrix server but hopes still high.
+  
+
 ## 2020-08-05
 
 - jasonbraganza: Read the King of Thorns  
