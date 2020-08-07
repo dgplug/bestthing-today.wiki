@@ -6,6 +6,11 @@ Write based on your IRC nickname, sorted order.
 - sahilister: no luck with ansible playbook and matrix server but hopes still high.
   
 
+## 2020-08-06
+  
+- sahilister: i think got a way to bridge whatsapp, telegram indirectly through matrix.
+  
+
 ## 2020-08-05
 
 - jasonbraganza: Read the King of Thorns  
