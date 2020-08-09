@@ -1,6 +1,11 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-08-09
+  
+- sahilister: blocked internet access to services which don't require them on phone. Funny how many needless server requests are made by apps doing basic stuff.
+  
+
 ## 2020-08-08
   
 - sahilister: debian + ec2 + yonohost.
