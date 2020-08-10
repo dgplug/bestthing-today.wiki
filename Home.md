@@ -3,7 +3,12 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-08-09
   
-- sahilister: blocked internet access to services which don't require them on phone. Funny how many needless server requests are made by apps doing basic stuff.
+- sahilister: 
+  
+
+## 2020-08-10
+  
+- sahilister: got searx running on my domain. Though it went down due to some ec2 issue but it will probably come online tomorrow. Self hosting is the way to go.
   
 
 ## 2020-08-08
