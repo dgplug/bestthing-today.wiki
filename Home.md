@@ -1,12 +1,17 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
-## 2020-08-09
+## 2020-08-11
   
-- sahilister: 
-  
+- sahilister: though i had 10 posts on my blog (miscalculated). so though that i achieved an achievement, then realized the mistake. 9th post uploaded today, I have the topic in mind for 10th, will come in a day or two.
+
 
 ## 2020-08-10
+  
+- sahilister: not sure what happened but i deleted this by mistake or not sure how i left this place blank.
+  
+
+## 2020-08-09
   
 - sahilister: got searx running on my domain. Though it went down due to some ec2 issue but it will probably come online tomorrow. Self hosting is the way to go.
   
