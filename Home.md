@@ -1,6 +1,10 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-08-12  
+
+- jasonbraganza: Been sick, since the last update. Still recovering. Managed to read quite a bit.  
+
 ## 2020-08-11
   
 - sahilister: though i had 10 posts on my blog (miscalculated). so though that i achieved an achievement, then realized the mistake. 9th post uploaded today, I have the topic in mind for 10th, will come in a day or two.
