@@ -3,7 +3,9 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-08-12  
 
-- jasonbraganza: Been sick, since the last update. Still recovering. Managed to read quite a bit.  
+- jasonbraganza: Been sick, since the last update. Still recovering. Managed to read quite a bit. 
+- sahilister: feeling that i have so much to write and tell the world and personal Searx instance is back up. Searx blog next. 
+
 
 ## 2020-08-11
   
