@@ -1,6 +1,11 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-08-13  
+  
+- jasonbraganza: Not too well. So reorganised all my audiobooks  
+  
+
 ## 2020-08-12  
 
 - jasonbraganza: Been sick, since the last update. Still recovering. Managed to read quite a bit. 
