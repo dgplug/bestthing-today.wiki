@@ -3,7 +3,8 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-08-13  
   
-- jasonbraganza: Not too well. So reorganised all my audiobooks  
+- jasonbraganza: Not too well. So reorganised all my audiobooks.
+- sahilister: made a PR to [tldr-pages](https://github.com/tldr-pages/tldr) after almost a month, felt nice. 
   
 
 ## 2020-08-12  
