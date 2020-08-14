@@ -1,6 +1,11 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-08-15
+  
+- sahilister: self hosted jitsi meet on personal/free tier ec2. Hands down the easiest thing done in a while, documentation was excellent, installation was a breeze.
+
+
 ## 2020-08-14  
   
 - jasonbraganza: Made peace with my physios after weeks of arguing with them. Should have some free time now :)
