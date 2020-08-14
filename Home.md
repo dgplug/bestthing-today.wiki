@@ -4,6 +4,7 @@ Write based on your IRC nickname, sorted order.
 ## 2020-08-14  
   
 - jasonbraganza: Made peace with my physios after weeks of arguing with them. Should have some free time now :)
+- sahilister: felt i also know quite a bit (only a bit ;)) about FOSS stuff, felt quite equally with the LUG peers.
 
 
 ## 2020-08-13  
