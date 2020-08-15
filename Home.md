@@ -3,7 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-08-15
   
-- sahilister: self hosted jitsi meet on personal/free tier ec2. Hands down the easiest thing done in a while, documentation was excellent, installation was a breeze.
+- sahilister: self hosted jitsi meet on personal/free tier ec2. Hands down the easiest thing done in a while, documentation was excellent, installation was a breeze. World is beautiful.
 
 
 ## 2020-08-14  
