@@ -3,7 +3,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-08-16
   
-- sahilister: was busy the whole day but due to talks with like minded people on matters of privacy.
+- sahilister: was busy the whole day but due to talks with like minded people on matters of privacy. and forget to mention, it's been a month since i starting writing in this wiki.
 
 
 ## 2020-08-15
