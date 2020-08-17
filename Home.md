@@ -1,6 +1,12 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+
+## 2020-08-17
+  
+- sahilister: switching from plasma+i3 to i3-gaps. DebConf20 this weekend.
+
+ 
 ## 2020-08-16
   
 - jasonbraganza: binge watched the third season of Villanelle.
