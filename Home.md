@@ -3,11 +3,13 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-08-16
   
+- jasonbraganza: binge watched the third season of Villanelle.
 - sahilister: was busy the whole day but due to talks with like minded people on matters of privacy. and forget to mention, it's been a month since i starting writing in this wiki.
 
 
 ## 2020-08-15
   
+- jasonbraganza: thought up and drew up a plan for the next few months
 - sahilister: self hosted jitsi meet on personal/free tier ec2. Hands down the easiest thing done in a while, documentation was excellent, installation was a breeze. World is beautiful.
 
 
