@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-08-18
+  
+- jasonbraganza: some study. some planning. all in all, a good day
+
+
 ## 2020-08-17
   
 - jasonbraganza: first day of study after a short break. for once i anticipated everything. life shit. body hurt. and my capacity. managed to do more than I expected, and less than I planned. A very good start!
