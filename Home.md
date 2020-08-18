@@ -4,6 +4,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-08-17
   
+- jasonbraganza: first day of study after a short break. for once i anticipated everything. life shit. body hurt. and my capacity. managed to do more than I expected, and less than I planned. A very good start!
 - sahilister: switching from plasma+i3 to i3-gaps. DebConf20 this weekend.
 
  
