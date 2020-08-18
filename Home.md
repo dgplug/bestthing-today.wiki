@@ -5,6 +5,7 @@ Write based on your IRC nickname, sorted order.
 ## 2020-08-18
   
 - jasonbraganza: some study. some planning. all in all, a good day
+- sahilister: my i3 gaps setup feels nice and funky.
 
 
 ## 2020-08-17
