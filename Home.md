@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-08-19
+  
+- sahilister: Finally the tenth post is up on the blog (on searx).
+
+
 ## 2020-08-18
   
 - jasonbraganza: some study. some planning. all in all, a good day
