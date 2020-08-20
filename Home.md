@@ -3,7 +3,8 @@ Write based on your IRC nickname, sorted order.
 
 
 ## 2020-08-19
-  
+
+- j605: did a 6min/km run. Although it was not for 30 minutes, this was one of the best pace we've achieved.
 - jasonbraganza: finished a book, reading it, that is :joy: 
 - sahilister: Finally the tenth post is up on the blog (on searx).
 
