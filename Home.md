@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-08-20
+
+- sahilister: Not sure what to write today. A normal day it was, nothing special.
+
+
 ## 2020-08-19
 
 - j605: did a 6min/km run. Although it was not for 30 minutes, this was one of the best pace we've achieved.
