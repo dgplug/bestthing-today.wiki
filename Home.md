@@ -4,6 +4,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-08-19
   
+- jasonbraganza: finished a book.
 - sahilister: Finally the tenth post is up on the blog (on searx).
 
 
