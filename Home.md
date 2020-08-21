@@ -2,8 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-## 2020-08-21  
-  
+## 2020-08-21
+
+- j605: finally finished up a feature at work.  
 - jasonbraganza: day two of study and work. much less stress than yesterday. still haven’t gotten the hang of it though. but getting better.
 
 ## 2020-08-20
