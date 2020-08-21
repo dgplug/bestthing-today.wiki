@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-08-21  
+  
+- jasonbraganza: day two of study and work. much less stress than yesterday. still haven’t gotten the hang of it though. but getting better.
+
 ## 2020-08-20
 
 - jasonbraganza: first day, i attempted physio, study and work. went well. have to practice this a while, before I throw cooking into the mix.
