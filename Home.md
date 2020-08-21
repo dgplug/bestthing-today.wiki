@@ -4,6 +4,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-08-20
 
+- jasonbraganza: first day, i attempted physio, study and work. went well. have to practice this a while, before I throw cooking into the mix.
 - sahilister: Not sure what to write today. A normal day it was, nothing special.
 
 
