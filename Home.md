@@ -6,6 +6,7 @@ Write based on your IRC nickname, sorted order.
 
 - j605: finally finished up a feature at work.  
 - jasonbraganza: day two of study and work. much less stress than yesterday. still haven’t gotten the hang of it though. but getting better.
+- sahilister: DebConf20 this weekend. Trying to help in FOSS projects feels nice.
 
 ## 2020-08-20
 
