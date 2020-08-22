@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-08-22
+
+- sahilister - a little stressed about volunteering with the video team at DebConf20 but let's take it as a challenge, let's see what comes here tomorrow.
+
+
 ## 2020-08-21
 
 - j605: finally finished up a feature at work.  
