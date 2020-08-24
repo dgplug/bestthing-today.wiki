@@ -8,7 +8,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-08-23
 
-- jasonbraganza: Used the DSLR after a long, long time. Found a RAW image editor that works for me! (on Linux)
+- jasonbraganza: Used the DSLR after a long, long time. Found a [RAW image editor](https://www.aftershotpro.com/en/) that works for me! (on Linux)
 - sahilister: did my first Talk Meister, for DebConf20, totally fun interacting on jitsi with people giving the talk. Director task next at 4 and 4:30 in the morning `:) and already sleepy.
 
 
