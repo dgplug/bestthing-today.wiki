@@ -2,13 +2,19 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-08-24  
+
+- jasonbraganza: had a good day of study
+
 ## 2020-08-23
 
+- jasonbraganza: Used the DSLR after a long, long time. Found a RAW image editor that works for me! (on Linux)
 - sahilister: did my first Talk Meister, for DebConf20, totally fun interacting on jitsi with people giving the talk. Director task next at 4 and 4:30 in the morning `:) and already sleepy.
 
 
 ## 2020-08-22
 
+- jasonbraganza: did house cleaning!
 - sahilister: a little stressed about volunteering with the video team at DebConf20 but let's take it as a challenge, let's see what comes here tomorrow.
 
 
