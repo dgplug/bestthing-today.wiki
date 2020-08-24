@@ -5,6 +5,8 @@ Write based on your IRC nickname, sorted order.
 ## 2020-08-24  
 
 - jasonbraganza: had a good day of study
+- sahilister: DebConf again. Last day went well. Did the talk meister again today and more than anything, enjoyed interacting with folks from around the world.
+
 
 ## 2020-08-23
 
