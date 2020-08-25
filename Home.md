@@ -6,7 +6,7 @@ Write based on your IRC nickname, sorted order.
 
 - jasonbraganza: rested
 - mrinalraj_   : Thanks DGPLUG, https://blogs.dgplug.org/mrinalraj/thank-you-dgplug
-- sahilister: Directing for DebConf20 streams. Feels nice handling everything that goes on stream.
+- sahilister: Directing for DebConf20 stream as volunteer. Feels nice handling everything that goes on stream.
 
 
 ## 2020-08-24  
