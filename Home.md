@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-08-25  
+
+- jasonbraganza: rested
+
 ## 2020-08-24  
 
 - jasonbraganza: had a good day of study
