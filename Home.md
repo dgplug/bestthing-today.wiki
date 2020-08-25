@@ -5,6 +5,7 @@ Write based on your IRC nickname, sorted order.
 ## 2020-08-25  
 
 - jasonbraganza: rested
+- mrinalraj_   : Thanks DGPLUG, https://blogs.dgplug.org/mrinalraj/thank-you-dgplug
 
 ## 2020-08-24  
 
