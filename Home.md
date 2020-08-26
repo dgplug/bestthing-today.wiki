@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-08-26
+
+- sahilister: the random gentleman who told me, "don't take life too seriously", when i messed up directing a talk during DebConf20. :peace_symbol: :smile:  would probably write a short blog on it.
+
+
 ## 2020-08-25  
 
 - jasonbraganza: rested
