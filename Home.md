@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-08-28
+
+- sahilister: made a new friend from swaziland during debconf20. Interacted a got to know a lot about him. Another thing, realized one can do anything if one put in the work to do it and overcome any obstacle.
+
+
 ## 2020-08-27
 
 - sahilister: nothing special as such just wrote the [blogpost](https://blog.sahilister.tech/2020/08/dont-take-life-so-seriously/) mentioned yesterday.
