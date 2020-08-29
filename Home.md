@@ -2,9 +2,14 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-08-29
+
+- sahilister: successfully reinstalled debian without losing the data for the first time.
+
+
 ## 2020-08-28
 
-- sahilister: made a new friend from swaziland during debconf20. Interacted a got to know a lot about him. Another thing, realized one can do anything if one put in the work to do it and overcome any obstacle.
+- sahilister: made a new friend from Swaziland during debconf20. Interacted a got to know a lot about him. Another thing, realized one can do anything if one put in the work to do it and overcome any obstacle.
 
 
 ## 2020-08-27
