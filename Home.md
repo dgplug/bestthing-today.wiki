@@ -9,16 +9,19 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-08-28
 
+- jasonbraganza: started reading the Sandman again, after eons, from a gorgeous new [Omnibus](https://www.dccomics.com/graphic-novels/the-sandman-1989/the-sandman-omnibus-vol-3 ). Thank you so much my hidden pal. This means more to me, than you will ever know. Reading Sandman Overture from Vol 3, because that is a modern new story, I haven’t yet read. And because Vor 1 is still making its way to me across the country.  
 - sahilister: made a new friend from Swaziland during debconf20. Interacted a got to know a lot about him. Another thing, realized one can do anything if one put in the work to do it and overcome any obstacle.
 
 
 ## 2020-08-27
 
+- jasonbraganza: made a will  
 - sahilister: nothing special as such just wrote the [blogpost](https://blog.sahilister.tech/2020/08/dont-take-life-so-seriously/) mentioned yesterday.
 
 
 ## 2020-08-26
 
+- jasonbraganza: Birthday!  
 - sahilister: the random gentleman who told me, "don't take life too seriously", when i messed up directing a talk during DebConf20. :peace_symbol: :smile:  would probably write a short blog on it.
 
 
