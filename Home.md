@@ -5,13 +5,13 @@ Write based on your IRC nickname, sorted order.
 ## 2020-08-30  
   
 - jasonbraganza: still drowning in dreams with [Morpheus](https://www.dccomics.com/graphic-novels/the-sandman-1989/the-sandman-omnibus-vol-2)
+- sahilister: forgot to mention, got DebConf shirt finally, though missed the chance of going on camera with it. Had an interesting time editing FSCI's wiki with updated info.
 
 
 ## 2020-08-29
 
 - jasonbraganza: Read a lot  
 - sahilister: successfully reinstalled debian without losing the data for the first time.
-
 
 
 ## 2020-08-28
