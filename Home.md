@@ -5,6 +5,8 @@ Write based on your IRC nickname, sorted order.
 ## 2020-08-31  
   
 - jasonbraganza: Watched [Jackie Brown](https://youtu.be/HlAECQzTkfY).
+- sahilister: meet people behind DebConf India. Good folks who care about free software and community. 
+
 
 ## 2020-08-30  
   
