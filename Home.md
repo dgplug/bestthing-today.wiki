@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-09-02
+
+- sahilister: found some amazing blogs through present rss feeds. feeds are too good.
+
+
 ## 2020-09-01
 
 - sahilister: trying debian packaging since the last two days, still not successful, but will try afresh tomorrow :sweat_smile: and birthday month is on let's see how birthday in pandemic goes other than my plan of buying my .in domain and blog migration to it.
