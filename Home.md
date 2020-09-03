@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-09-03
+
+- sahilister: relatively calm day. slept a lot, not much work.
+
+
 ## 2020-09-02
 
 - sahilister: found some amazing blogs through present rss feeds. feeds are too good.
