@@ -4,16 +4,19 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-09-03
 
+- jasonbraganza: took a day off
 - sahilister: relatively calm day. slept a lot, not much work.
 
 
 ## 2020-09-02
 
+- jasonbraganza: finally finished a whole load of paperwork
 - sahilister: found some amazing blogs through present rss feeds. feeds are too good.
 
 
 ## 2020-09-01
 
+- jasonbraganza: got done with 2 volumes of Sandman. Can’t wait to get my hands on the last one!
 - sahilister: trying debian packaging since the last two days, still not successful, but will try afresh tomorrow :sweat_smile: and birthday month is on let's see how birthday in pandemic goes other than my plan of buying my .in domain and blog migration to it.
 
 
