@@ -5,6 +5,8 @@ Write based on your IRC nickname, sorted order.
 ## 2020-09-05  
   
 - jasonbraganza: began writing again
+- sahilister: a long conversation on #pluggies on topics ranging from self hosting dns server to privacy vs security and other stuff.
+
 
 ## 2020-09-04   
 
