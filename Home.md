@@ -4,6 +4,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-09-06
 
+- jasonbraganza: did nothing  
 - sahilister: interacted with old classmates over self hosted jitsi instance. It was fun seeing the 1GB ram instance hold more 7 concurrent participants at once with peaking at around 722MB RAM usage. Nice!
 
 
