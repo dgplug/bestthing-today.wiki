@@ -2,11 +2,12 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-
 ## 2020-09-07  
   
 - jasonbraganza: did nothing!  
+- sahilister: finally completed the DebConf experience blog. \o/
   
+
 ## 2020-09-06
 
 - jasonbraganza: did nothing!  
