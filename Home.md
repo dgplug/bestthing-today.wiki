@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-09-08
+
+- sahilister: trying testing the diaspora-installer, till now not much success but exciting work it is.
+
+
 ## 2020-09-07  
   
 - jasonbraganza: did nothing!  
