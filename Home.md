@@ -5,7 +5,9 @@ Write based on your IRC nickname, sorted order.
 ## 2020-09-09    
   
 - jasonbraganza: got through another day
-  
+- sahilister: lotte choco pie, yum!!! and diaspora installtions (though still not successful).
+
+
 ## 2020-09-08
 
 - jasonbraganza: got through the day, somehow
