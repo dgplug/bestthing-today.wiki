@@ -2,7 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-## 2020-09-08  
+## 2020-09-09    
   
 - jasonbraganza: got through another day
   
