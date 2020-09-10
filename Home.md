@@ -2,16 +2,16 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-
-
 ## 2020-09-10  
   
-- jasonbraganza: celebrated nine years of togetherness with the better half!
+- jasonbraganza: celebrated nine years of togetherness with the better half! _(many many congratulations, jasonbraganza - sahilister)_
+- sahilister: wrote a blog for a simple IRC bouncer setup. Nowadays I keep on thinking how much the pandemic helped me learn technologically. If I see me in april, I had no idea about IRC, Matrix, bridges, packages, tiling windows manager,  self hosting, domains, FSUG, LUGs and blogging + only a vague idea about Debian, searx, bash, bash programming, mailing client, PGP, console commands, working only in console and free software. Feels like I have come a long way since then. Would continue this explorations and documenting them here too :) . Now that I'm documenting this, I should write a blog post about this. Nice!
+
 
 ## 2020-09-09    
   
 - jasonbraganza: got through another day
-- sahilister: lotte choco pie, yum!!! and diaspora installtions (though still not successful).
+- sahilister: lotte choco pie, yum!!! and diaspora installations (though still not successful).
 
 
 ## 2020-09-08
