@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-09-12
+
+- sahilister: got a PR merged, nice reviews it got.
+
+
 ## 2020-09-11
 
 - sahilister: enjoyed a long session on diaspora bug fixing it for debian. Had a lot of my questions answered.
