@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-09-13
+
+- sahilister: spend the day helping a few friends and love reading blogs and articles shared by folks on mastodon everynight before going to sleep.
+
+
 ## 2020-09-12
 
 - sahilister: got a PR merged, nice reviews it got.
