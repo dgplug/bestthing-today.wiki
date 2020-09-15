@@ -5,6 +5,8 @@ Write based on your IRC nickname, sorted order.
 ## 2020-09-15  
   
 - jasonbraganza: dead tired. The good kind. After an honest days work. And then some.  
+- sahilister: the feeling, I can contribute a lot to the community through software contributions, software packaging, wikipedia/wikivoyage/wikidata, wikis, community participations, translations and just answering queries.
+
 
 ## 2020-09-14
 
