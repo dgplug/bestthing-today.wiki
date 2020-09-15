@@ -4,21 +4,25 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-09-14
 
-- sahilister: had a long video call with friends remembering the pre-covid trip and my present work to try to package my first debian package (though still not successfull).
+- jasonbraganza: got through a whole 30 minute session of badminton, playing left handed.  
+- sahilister: had a long video call with friends remembering the pre-covid trip and my present work to try to package my first debian package (though still not successful).
 
 
 ## 2020-09-13
 
-- sahilister: spend the day helping a few friends and love reading blogs and articles shared by folks on mastodon everynight before going to sleep.
+- jasonbraganza: cooked a decent meal.  
+- sahilister: spend the day helping a few friends and love reading blogs and articles shared by folks on mastodon every night before going to sleep.
 
 
 ## 2020-09-12
 
+- jasonbraganza: got my final Sandman volume in the mail!  
 - sahilister: got a PR merged, nice reviews it got.
 
 
 ## 2020-09-11
 
+- jasonbraganza: had my first ‘flow state’ while porgramming  
 - sahilister: enjoyed a long session on diaspora bug fixing it for debian. Had a lot of my questions answered.
 
 
