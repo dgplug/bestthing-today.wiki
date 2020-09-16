@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-09-16  
+  
+- jasonbraganza: learnt [LaTeX](https://www.edx.org/course/latex-for-students-engineers-and-scientists-2)  
+
 ## 2020-09-15  
   
 - jasonbraganza: dead tired. The good kind. After an honest days work. And then some.  
