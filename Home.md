@@ -28,7 +28,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-09-11
 
-- jasonbraganza: had my first ‘flow state’ while porgramming  
+- jasonbraganza: had my first ‘flow state’ while programming  
 - sahilister: enjoyed a long session on diaspora bug fixing it for debian. Had a lot of my questions answered.
 
 
