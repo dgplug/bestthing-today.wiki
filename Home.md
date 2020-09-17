@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-09-17  
+  
+- jasonbraganza: started cooking! after a long time.  
+   
 ## 2020-09-16  
   
 - jasonbraganza: learnt [LaTeX](https://www.edx.org/course/latex-for-students-engineers-and-scientists-2)  
