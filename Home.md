@@ -5,10 +5,13 @@ Write based on your IRC nickname, sorted order.
 ## 2020-09-17  
   
 - jasonbraganza: started cooking! after a long time.  
+- sahilister: finally looked up and did the first debian package(locally) after working on it for almost 4 days.
+
    
 ## 2020-09-16  
   
 - jasonbraganza: learnt [LaTeX](https://www.edx.org/course/latex-for-students-engineers-and-scientists-2)  
+
 
 ## 2020-09-15  
   
