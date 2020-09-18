@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-09-18  
+  
+- jasonbraganza: created a teensy snippet in vscode to automatically type in the python init string for me. Very silly. and it made me really happy.    
+
 ## 2020-09-17  
   
 - jasonbraganza: started cooking! after a long time.  
