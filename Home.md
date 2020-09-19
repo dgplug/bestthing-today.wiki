@@ -2,14 +2,14 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-## 2020-09-18  
+## 2020-09-19  
   
 - jasonbraganza: Restarted learning French, restarted writing for the blog, restarted learning guitar!  
   
 ## 2020-09-18  
   
 - jasonbraganza: created a teensy snippet in vscode to automatically type in the python init string for me. Very silly. and it made me really happy.   
-- sahilister: fascinated by hindi language. Discovered hindi can be set as system language and went ahead to do it. Added a few lines in hindi to masto account too. Hindi translation, next the area of contribution to FOSS. (sorely needed! thank you! - jasonbraganza)
+- sahilister: fascinated by hindi language. Discovered hindi can be set as system language and went ahead to do it. Added a few lines in hindi to masto account too. Hindi translation, next the area of contribution to FOSS. (*sorely needed! thank you! - jasonbraganza*)
 
 
 ## 2020-09-17  
