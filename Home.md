@@ -2,13 +2,20 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-09-21
+
+- sahilister: selected some books as a gift to myself, don't know why I tend to always look for Ruskin Bond book's when start selecting one to buy, but no Ruskin Bond this time. Books will arrive in due time. The smell and feel of new books is just too good. Buying and not taking a book from library after almost 2-3 years. (btw Stephen Hawking, Anita Desai, Vinod Kumar Shukla and a translated work of Marcus Aurelius this time (hi jasonbraganza :) )).
+
+
 ## 2020-09-20  
   
 - jasonbraganza: Did nothing at all!
+
   
 ## 2020-09-19  
   
 - jasonbraganza: Restarted learning French, restarted writing for the blog, restarted learning guitar!  
+
   
 ## 2020-09-18  
   
