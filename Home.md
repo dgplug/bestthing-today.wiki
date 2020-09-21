@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-09-20  
+  
+- jasonbraganza: Did nothing at all!
+  
 ## 2020-09-19  
   
 - jasonbraganza: Restarted learning French, restarted writing for the blog, restarted learning guitar!  
