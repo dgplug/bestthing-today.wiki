@@ -6,6 +6,7 @@ Write based on your IRC nickname, sorted order.
 
 - jasonbraganza: spent time with mum  
 - sahilister: selected some books as a gift to myself, don't know why I tend to always look for Ruskin Bond book's when start selecting one to buy, but no Ruskin Bond this time. Books will arrive in due time. The smell and feel of new books is just too good. Buying and not taking a book from library after almost 2-3 years. (btw Stephen Hawking, Anita Desai, Vinod Kumar Shukla and a translated work of Marcus Aurelius this time. (_hi jasonbraganza, I'm presently looking into stoic knowledge/literature, starting with "Meditations" :)_).
+*(hope it changes your life for the better as much as it did mine. — jasonbraganza)*
 
 
 ## 2020-09-20  
