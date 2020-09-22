@@ -4,7 +4,8 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-09-22  
   
-- jasonbraganza: busy day. Also a day of [personal remembrance](https://ele.janusworx.com/@jason/104906714996329319). Did nothing. Still content.  
+- jasonbraganza: busy day. Also a day of [personal remembrance](https://ele.janusworx.com/@jason/104906714996329319). Did nothing. Still content. 
+- sahilister: partially successful in scheduling a session, let's see how it goes. Seeing my life getting busier and busier, time management is the need of hour and would have to start saying no to a few of the things now onwards.
   
 
 ## 2020-09-21
