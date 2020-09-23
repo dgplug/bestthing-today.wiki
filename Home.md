@@ -2,10 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-
 ## 2020-09-23  
   
 - jasonbraganza: could not get through the day, somehow. too distracted. so just gave up and read.  
+- sahilister: gratitude.
+
   
 ## 2020-09-22  
   
