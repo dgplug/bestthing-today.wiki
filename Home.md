@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+
+## 2020-09-23  
+  
+- jasonbraganza: could not get through the day, somehow. too distracted. so just gave up and read.  
+  
 ## 2020-09-22  
   
 - jasonbraganza: busy day. Also a day of [personal remembrance](https://ele.janusworx.com/@jason/104906714996329319). Did nothing. Still content. 
