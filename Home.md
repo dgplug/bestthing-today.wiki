@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-09-24   
+  
+- jasonbraganza: tried reading the last one as slowly as I could, but even so, I have, with a heavy heart, finished [the Sandman](https://ele.janusworx.com/@jason/104920063806924078)  
+Au revoir, for now, Morpheus.
+  
 ## 2020-09-23  
   
 - jasonbraganza: could not get through the day, somehow. too distracted. so just gave up and read.  
