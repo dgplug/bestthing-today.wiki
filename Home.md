@@ -6,7 +6,9 @@ Write based on your IRC nickname, sorted order.
   
 - jasonbraganza: tried reading the last one as slowly as I could, but even so, I have, with a heavy heart, finished [the Sandman](https://ele.janusworx.com/@jason/104920063806924078)  
 Au revoir, for now, Morpheus.
-  
+- sahilister: facebook is gone (though they take 30 days from initiation to start with termination process).  
+
+
 ## 2020-09-23  
   
 - jasonbraganza: could not get through the day, somehow. too distracted. so just gave up and read.  
