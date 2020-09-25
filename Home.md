@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-09-25
+
+- sahilister: many things; got .in domain, facebook is gone, first batch of books arrived and did my first of translations.
+
+
 ## 2020-09-24   
   
 - jasonbraganza: tried reading the last one as slowly as I could, but even so, I have, with a heavy heart, finished [the Sandman](https://ele.janusworx.com/@jason/104920063806924078)  
