@@ -4,7 +4,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-09-25
 
-- sahilister: many things; got .in domain, facebook is gone, first batch of books arrived and did my first of translations.
+- sahilister: many things; got .in domain, first batch of books arrived and did my first of translations.
 
 
 ## 2020-09-24   
