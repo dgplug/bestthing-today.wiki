@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-09-26
+
+- sahilister: another book arrived, made a pr after reading and understanding code somewhere without any help \o/
+
+
 ## 2020-09-25
 
 - sahilister: many things; got .in domain, first batch of books arrived and did my first of translations.
