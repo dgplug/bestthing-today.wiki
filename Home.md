@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-09-27
+
+sahilister: nice, surprise filled birthday it was. Jolly mood throughout the day.
+
+
 ## 2020-09-26
 
 - sahilister: another book arrived, made a pr after reading and understanding code somewhere without any help \o/
