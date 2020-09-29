@@ -2,18 +2,25 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-09-28  
+  
+- jasonbraganza: had a big physio checkup. back is now in better shape than ever. finally got the go ahead to lift weights or do compound exercises if i want to.  
+
 ## 2020-09-27
 
-sahilister: nice, surprise filled birthday it was. Jolly mood throughout the day.
+- jasonbraganza: spent the day reading  
+- sahilister: nice, surprise filled birthday it was. Jolly mood throughout the day. *(my brother’s too :))*
 
 
 ## 2020-09-26
 
+- jasonbraganza: got air conditioning at home. this must be the longest i have waited for something to be delivered. ordered in March XD  
 - sahilister: another book arrived, made a pr after reading and understanding code somewhere without any help \o/
 
 
 ## 2020-09-25
 
+- jasonbraganza: did nothing
 - sahilister: many things; got .in domain, first batch of books arrived and did my first of translations.
 
 
