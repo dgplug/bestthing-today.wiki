@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-09-29  
+  
+- jasonbraganza: spent time with an old friend who is moving away
+
 ## 2020-09-28  
   
 - jasonbraganza: had a big physio checkup. back is now in better shape than ever. finally got the go ahead to lift weights or do compound exercises if i want to.  
@@ -9,7 +13,7 @@ Write based on your IRC nickname, sorted order.
 ## 2020-09-27
 
 - jasonbraganza: spent the day reading  
-- sahilister: nice, surprise filled birthday it was. Jolly mood throughout the day. *(my brother’s too :))*
+- sahilister: nice, surprise filled birthday it was. Jolly mood throughout the day. *(my brother’s too :) — jasonbraganza)*
 
 
 ## 2020-09-26
