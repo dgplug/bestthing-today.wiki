@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-09-30  
+  
+- jasonbraganza: spent the whole day, trying to get back into my routine after nearly a week and a half of mayhem. kinda, sorta did it. tomorrow should hopefully be even better
+
 ## 2020-09-29  
   
 - jasonbraganza: spent time with an old friend who is moving away
