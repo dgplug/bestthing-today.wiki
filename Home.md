@@ -5,7 +5,8 @@ Write based on your IRC nickname, sorted order.
 ## 2020-09-30  
   
 - jasonbraganza: spent the whole day, trying to get back into my routine after nearly a week and a half of mayhem. kinda, sorta did it. tomorrow should hopefully be even better
-- sahilister: lots of reading.
+- sahilister: lots of reading in email encryption, openPGP, keyservers and my new hindi fiction title.
+
 
 ## 2020-09-29  
   
