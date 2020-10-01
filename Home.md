@@ -5,6 +5,8 @@ Write based on your IRC nickname, sorted order.
 ## 2020-10-01  
   
 - jasonbraganza: did nothing!
+- sahilister: nothing as such.
+
   
 ## 2020-09-30  
   
