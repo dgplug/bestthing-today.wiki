@@ -2,10 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-
 ## 2020-10-02  
   
 - jasonbraganza: marathon learning session. got done with my english lessons. Now to start work on next semester’s reads.
+- sahilister: hosting the weekly ilug d quiz. It was fun experience.
+
 
 ## 2020-10-01  
   
