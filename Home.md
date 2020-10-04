@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-10-04
+
+- sahilister: excited for the planning of a wedding.
+
+
 ## 2020-10-03
 
 - sahilister: easy going day, no work done.
