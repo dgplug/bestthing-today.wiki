@@ -4,11 +4,13 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-10-04
 
+- jasonbraganza: wrote today’s newsletter as a timed exclusive
 - sahilister: excited for the planning of a wedding.
 
 
 ## 2020-10-03
 
+- jasonbraganza: finally got back on the fat burning train again
 - sahilister: easy going day, no work done.
 
 
