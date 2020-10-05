@@ -5,7 +5,7 @@ Write based on your IRC nickname, sorted order.
 ## 2020-10-05  
   
 - jasonbraganza: still got it, when it comes to reading fiction. Read five, Lee Child novellas.
-- sahilister: had a productive day. Did API calls in react, migrated blog from .tech to new .in and made a long PR. Missed mentioning a few things here - instagram is gone, new personal domain email is on winter feels nice :smile: 
+- sahilister: had a productive day. Did API calls in react, migrated blog from .tech to new .in and made a long PR. Missed mentioning a few things here - instagram is gone, new personal domain email is on and winter feels nice :smile: 
 
 
 ## 2020-10-04  
