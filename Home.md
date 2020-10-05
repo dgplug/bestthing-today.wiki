@@ -2,8 +2,12 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-## 2020-10-04
+## 2020-10-05  
+  
+- jasonbraganza: still got it, when it comes to reading fiction. Read five, Lee Child novellas.
 
+## 2020-10-04  
+  
 - jasonbraganza: wrote today’s newsletter as a timed exclusive
 - sahilister: excited for the planning of a wedding.
 
