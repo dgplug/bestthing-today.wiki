@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+
+## 2020-10-06  
+  
+- jasonbraganza: sick day. rested
+
 ## 2020-10-05  
   
 - jasonbraganza: still got it, when it comes to reading fiction. Read five, Lee Child novellas.
