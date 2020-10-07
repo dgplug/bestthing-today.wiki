@@ -2,10 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-
 ## 2020-10-06  
   
 - jasonbraganza: sick day. rested
+- sahilister: went to bed early and full 8 hours of continues sleep.
+
 
 ## 2020-10-05  
   
