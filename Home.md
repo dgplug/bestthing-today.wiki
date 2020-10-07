@@ -11,7 +11,7 @@ Write based on your IRC nickname, sorted order.
 ## 2020-10-05  
   
 - jasonbraganza: still got it, when it comes to reading fiction. Read five, Lee Child novellas.
-- sahilister: had a productive day. Did API calls in react, migrated blog from .tech to new .in and made a long PR. Missed mentioning a few things here - instagram is gone (made an account on pixfed.com but nothing posted yet, will do when the heart desire), new personal domain email is on (sahil@sahilister.in \o/) and winter feels nice :smile: *(subscribed - jasonbraganza)* *(thanks jasonjasonbraganza - sahilister)*
+- sahilister: had a productive day. Did API calls in react, migrated blog from .tech to new .in and made a long PR. Missed mentioning a few things here - instagram is gone (made an account on pixfed.com but nothing posted yet, will do when the heart desire), new personal domain email is on (sahil@sahilister.in \o/) and winter feels nice :smile: *(subscribed - jasonbraganza)* *(thanks jasonbraganza - sahilister)*
 
 
 ## 2020-10-04  
