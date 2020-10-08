@@ -5,6 +5,8 @@ Write based on your IRC nickname, sorted order.
 ## 2020-10-07    
   
 - jasonbraganza: more resting :) 
+- sahilister: worked to get jitsi on another server (extremly low spec). The CPU failed terribly :D Took the server whole night to recover and again crashed it today but it was fun. Worked on Ubuntu after a while though.
+
   
 ## 2020-10-06  
   
