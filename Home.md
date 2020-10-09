@@ -4,6 +4,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-10-08
 
+- jasonbraganza: slept, read, slept, read  
 - sahilister: delagte some work to someone else, I was happy to have some less work and he had time contribute. Delegating when possible to reduce stress/workload is the TIL.
 
 
