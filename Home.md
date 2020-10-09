@@ -5,6 +5,8 @@ Write based on your IRC nickname, sorted order.
 ## 2020-10-09  
   
 - jasonbraganza: saw kushal livecoding. felt dumb. in a good way.  
+- sahilister: self hosted Nextcloud is up \o/ (and at no cost :D )
+
 
 ## 2020-10-08
 
