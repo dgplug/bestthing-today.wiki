@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-10-10
+
+- sahilister: won India Fact Quiz, saturday edition, a book as prize on the way \o/
+
+
 ## 2020-10-09  
   
 - jasonbraganza: saw kushal livecoding. felt dumb. in a good way.  
