@@ -5,6 +5,7 @@ Write based on your IRC nickname, sorted order.
 ## 2020-10-11
 
 - jasonbraganza: read fiction  
+- sahilister: (this present debian package I'm trying to update; spent almost a 5 days on it, still no luck. Would be too happy if successful in this :sweat: )
 
 ## 2020-10-10
 
