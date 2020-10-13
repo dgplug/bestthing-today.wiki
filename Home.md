@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-10-13
+
+- sahilister: listened to an episode of freetalk.show
+
+
 ## 2020-10-11
 
 - jasonbraganza: read fiction  
