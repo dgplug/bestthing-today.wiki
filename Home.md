@@ -2,10 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-
 ## 2020-10-14
 
-- jasonbraganza: still sick. read some more.  
+- jasonbraganza: still sick. read some more.  _(get well soon :) - sahilister)_
+- sahilster: made two PRs.
+
 
 ## 2020-10-13
 
