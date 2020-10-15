@@ -4,7 +4,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-10-15
   
-- jasonbraganza: did quite a bit of writing today.  
+- jasonbraganza: did quite a bit of writing today. read some.  
 
 ## 2020-10-14
 
