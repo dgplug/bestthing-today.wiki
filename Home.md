@@ -2,9 +2,15 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-10-16
+
+- sahilister: sent a mentorship proposal for free software camp (self hosting foss services)
+
+
 ## 2020-10-15
   
 - jasonbraganza: did quite a bit of writing today. read some.  
+
 
 ## 2020-10-14
 
