@@ -5,7 +5,7 @@ Write based on your IRC nickname, sorted order.
 ## 2020-10-19  
   
 - jasonbraganza: could not focus. so played around and created a new template for my email newsletter.
-- sahilister: wrote a blog after almost a fortnight.
+- sahilister: wrote a blog post after almost a fortnight.
 
   
 ## 2020-10-18  
