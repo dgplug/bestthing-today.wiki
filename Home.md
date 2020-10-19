@@ -2,8 +2,22 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-## 2020-10-16
 
+## 2020-10-19  
+  
+- jasonbraganza: could not focus. so played around and created a new template for my email newsletter  
+  
+## 2020-10-18  
+  
+- jasonbraganza: read  
+  
+## 2020-10-17  
+  
+- jasonbraganza: cooked  
+  
+## 2020-10-16  
+  
+- jasonbraganza: wrote some more.  
 - sahilister: sent a mentorship proposal for free software camp (self hosting foss services)
 
 
