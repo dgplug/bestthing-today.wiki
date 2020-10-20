@@ -5,7 +5,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-10-20  
   
-- jasonbraganza: tried to comfort a friend
+- jasonbraganza: tried to comfort a friend. being sick, has also done [wonders for my fiction reading quota](https://mjbraganza.com/books-ive-read-2020/#october)
   
 ## 2020-10-19  
   
