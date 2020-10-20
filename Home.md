@@ -5,9 +5,9 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-10-20  
   
-- jasonbraganza: tried to comfort a friend.
-being sick, has also done [wonders for my fiction reading quota](https://mjbraganza.com/books-ive-read-2020/#october)
-also realised that I could just use plain html ids to create anchor tags for my blog! the best solutions always occur when, you’re not actually stressing about the problem!
+- jasonbraganza: tried to comfort a friend.  
+being sick, has also done [wonders for my fiction reading quota](https://mjbraganza.com/books-ive-read-2020/#october)  
+also realised that I could just use plain html ids to create anchor tags for my blog! the best solutions always occur when, you’re not actually stressing about the problem!  
   
 ## 2020-10-19  
   
