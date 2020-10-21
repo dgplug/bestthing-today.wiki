@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-10-21
+
+- sahilister: saw a movie.
+
+
 ## 2020-10-20  
   
 - jasonbraganza: tried to comfort a friend.  
