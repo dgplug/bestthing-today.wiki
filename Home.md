@@ -2,8 +2,14 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-## 2020-10-21
 
+## 2020-10-22  
+ 
+- jasonbraganza: tried to study today. got a lot done.  
+  
+## 2020-10-21  
+ 
+- jasonbraganza: first day working after another sick spell. got quite a lot done.
 - sahilister: saw a movie.
 
 
@@ -11,7 +17,7 @@ Write based on your IRC nickname, sorted order.
   
 - jasonbraganza: tried to comfort a friend.  
 being sick, has also done [wonders for my fiction reading quota](https://mjbraganza.com/books-ive-read-2020/#october)  
-also realised that I could just use plain html ids to create anchor tags for my blog! the best solutions always occur when, you’re not actually stressing about the problem! _(jasonbraganza, can I dm on mastodon? want to talk about the reading and books - sahilister)_
+also realised that I could just use plain html ids to create anchor tags for my blog! the best solutions always occur when, you’re not actually stressing about the problem! _(jasonbraganza, can I dm on mastodon? want to talk about the reading and books - sahilister - sure-j)_
 - sahilister: made pull request and raised an UI bug issue which I had in mind for quite sometime.
 
   
