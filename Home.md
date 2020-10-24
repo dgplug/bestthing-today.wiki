@@ -3,6 +3,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-10-23  
+ 
+- jasonbraganza: had lots of work, so could not study. So went and installed Pleroma, to replace my mastodon instance, so that my little server’s resources wouldn’t be so heavily taxed.  
+  
 ## 2020-10-22  
  
 - jasonbraganza: tried to study today. got a lot done.  
