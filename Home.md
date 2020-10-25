@@ -2,9 +2,14 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-10-25
+
+- sahilister: attended marathon sessions on Free Software.
+
+
 ## 2020-10-24
 
-- sahilister: collabrative presentation using Free Software tools only.
+- sahilister: collaborative presentation using Free Software tools only.
 
 
 ## 2020-10-23  
