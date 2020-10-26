@@ -3,12 +3,14 @@ Write based on your IRC nickname, sorted order.
 
 
 ## 2020-10-25
-
+  
+- jasonbraganza: read two fiction books in a day!  
 - sahilister: attended marathon sessions on Free Software.
 
 
-## 2020-10-24
-
+## 2020-10-24  
+  
+- jasonbraganza: got a lot of study done.  
 - sahilister: collaborative presentation using Free Software tools only.
 
 
