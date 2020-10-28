@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-10-27  
+ 
+- jasonbraganza: went to office for day. was fun catching up with folk. finished another book 
+  
 ## 2020-10-26
   
 - jasonbraganza: read two more books. installed gitea on the linode, now that i have ram to spare. still have to configure it. will probably do it when i have another block of free time. 
