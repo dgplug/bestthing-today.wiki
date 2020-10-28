@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-10-28
+
+- sahilister: helped some setup wordpress on their server.
+
+
 ## 2020-10-27  
  
 - jasonbraganza: went to office for day. was fun catching up with folk. finished another book 
