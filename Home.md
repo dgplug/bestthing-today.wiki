@@ -2,10 +2,15 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-10-29
+
+- sahilister: made some PRs, attended a FS session.
+
+
 ## 2020-10-28  
   
 - jasonbraganza: chatted with a really old friend.
-- sahilister: helped some setup wordpress on their server.
+- sahilister: helped someone setup wordpress on their server.
 
 
 ## 2020-10-27  
