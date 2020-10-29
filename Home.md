@@ -11,7 +11,7 @@ Write based on your IRC nickname, sorted order.
 ## 2020-10-27  
  
 - jasonbraganza: went to office for day. was fun catching up with folk. finished another book 
-- sahilister: learned how to host multiple domains from one server through nginx. Basic and Neat! *(hurray!)*
+- sahilister: learned how to host multiple domains from one server through nginx. Basic and Neat! *(hurray! - jb)*
   
 
 ## 2020-10-26
