@@ -6,7 +6,7 @@ Write based on your IRC nickname, sorted order.
 
 - jasonbraganza: finished up all my Reuven Lerner Python course exercises. Now on to solving mentor exercises!  
 Shot [Abby’s flowers](https://mjbraganza.com/images/2020/IMG_1256.jpg), for her.  
-- sahilister: made some PRs, attended a FS session.
+- sahilister: made some PRs, attended a FS session. *(farnam street? fruity sweets? filesystems? :P - jb)* 
 
 
 ## 2020-10-28  
