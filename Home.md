@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-10-30  
+  
+- jasonbraganza: coached a much older friend, with personal finance
+  
 ## 2020-10-29
 
 - jasonbraganza: finished up all my Reuven Lerner Python course exercises. Now on to solving mentor exercises!  
