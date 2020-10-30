@@ -5,12 +5,14 @@ Write based on your IRC nickname, sorted order.
 ## 2020-10-30  
   
 - jasonbraganza: coached a much older friend, with personal finance
+- sahilister: collab in making a extension/plugin script with a stranger on the internet, WIP.
+
   
 ## 2020-10-29
 
 - jasonbraganza: finished up all my Reuven Lerner Python course exercises. Now on to solving mentor exercises!  
-Shot [Abby’s flowers](https://mjbraganza.com/images/2020/IMG_1256.jpg), for her.  
-- sahilister: made some PRs, attended a FS session. *(farnam street? fruity sweets? filesystems? :P - jb)* 
+Shot [Abby’s flowers](https://mjbraganza.com/images/2020/IMG_1256.jpg), for her.  _(Getting a 404 - sahilister)_
+- sahilister: made some PRs, attended a FS session. *(farnam street? fruity sweets? filesystems? :P - jb)* _(Free Software sessions jb. - sahilister)_
 
 
 ## 2020-10-28  
