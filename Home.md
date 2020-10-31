@@ -5,6 +5,8 @@ Write based on your IRC nickname, sorted order.
 ## 2020-10-31  
     
 - jasonbraganza: wrote a new installment of the newsletter.  
+- sahilister: 4 hour long jitsi meet call with friends.
+
   
 ## 2020-10-30  
   
