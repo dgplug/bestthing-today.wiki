@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-11-01  
+   
+- jasonbraganza: ate blueberry cheesecake!
+
 ## 2020-10-31  
     
 - jasonbraganza: wrote a new installment of the newsletter.  
