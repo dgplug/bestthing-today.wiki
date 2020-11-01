@@ -5,6 +5,8 @@ Write based on your IRC nickname, sorted order.
 ## 2020-11-01  
    
 - jasonbraganza: ate blueberry cheesecake!
+- sahilister: made a quiz, tried getting etherpad lite on server (development pad up) and learned about `proxy_pass`.
+
 
 ## 2020-10-31  
     
