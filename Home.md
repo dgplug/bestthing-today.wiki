@@ -1,6 +1,10 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-11-11  
+   
+- jasonbraganza: [This says it all](https://cb.janusworx.com/notice/A15ihyIWDFPI4LH7yK).
+  
 ## 2020-11-10  
    
 - jasonbraganza: was on a weeklong work trip. was mostly alone. had plenty of time for reflection.  
