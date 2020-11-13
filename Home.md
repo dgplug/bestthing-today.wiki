@@ -1,6 +1,10 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2020-11-12  
+   
+- jasonbraganza: managed to learn something, despite a chaotic day.  
+  
 ## 2020-11-11  
    
 - jasonbraganza: [This says it all](https://cb.janusworx.com/notice/A15ihyIWDFPI4LH7yK).
