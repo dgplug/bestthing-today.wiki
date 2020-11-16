@@ -2,9 +2,9 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-## 2020-11-15  
-   
-- jasonbraganza: too many personal issues today. so with the scattered time i had, i learnt how to install and use a bot that would mirror [a twitter account to the fediverse](https://cb.janusworx.com/@ptjwbot) 
+## 2020-11-16  
+  
+- jasonbraganza: too many personal issues today. so with the scattered time i had, i learnt how to install and use a bot that would mirror [a twitter account to the fediverse](https://cb.janusworx.com/@ptjwbot)  
   
 ## 2020-11-15  
    
