@@ -1,6 +1,19 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+
+## 2020-11-15  
+   
+- jasonbraganza: went and saw mom on her birthday
+  
+## 2020-11-14  
+   
+- jasonbraganza: read a *lot*! Happy Diwali!
+  
+## 2020-11-13  
+   
+- jasonbraganza: wrote my self a new Python program
+  
 ## 2020-11-12  
    
 - jasonbraganza: managed to learn something, despite a chaotic day.  
