@@ -12,7 +12,7 @@ Write based on your IRC nickname, sorted order.
   
 ## 2020-11-14  
    
-- jasonbraganza: read a *lot*! Happy Diwali!
+- jasonbraganza: read a *lot!* Happy Diwali!
   
 ## 2020-11-13  
    
