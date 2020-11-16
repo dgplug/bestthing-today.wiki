@@ -4,6 +4,10 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-11-15  
    
+- jasonbraganza: too many personal issues today. so with the scattered time i had, i learnt how to install and use a bot that would mirror [a twitter account to the fediverse](https://cb.janusworx.com/@ptjwbot) 
+  
+## 2020-11-15  
+   
 - jasonbraganza: went and saw mom on her birthday
   
 ## 2020-11-14  
