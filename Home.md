@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-11-19  
+  
+- jasonbraganza: made a ton of progress on my python project. rejigged my email newsletter template. wrote a new edition of the newsletter  
+  
 ## 2020-11-18  
   
 - jasonbraganza: worked hard at programming.  
