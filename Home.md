@@ -2,45 +2,60 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-11-22
+
+- sahilister: volunteered for MiniDebConf.
+
+
 ## 2020-11-19  
   
 - jasonbraganza: made a ton of progress on my python project. rejigged my email newsletter template. wrote a new edition of the newsletter  
+
   
 ## 2020-11-18  
   
 - jasonbraganza: worked hard at programming.  
+
   
 ## 2020-11-17  
   
 - jasonbraganza: the best thing about this crazy day, was that I could just about meditate and do my Maui habit.  
+
   
 ## 2020-11-16  
   
 - jasonbraganza: too many personal issues today. so with the scattered time i had, i learnt how to install and use a bot that would mirror [a twitter account to the fediverse](https://cb.janusworx.com/@ptjwbot)  
+
   
 ## 2020-11-15  
    
 - jasonbraganza: went and saw mom on her birthday
+
   
 ## 2020-11-14  
    
 - jasonbraganza: read a *lot!* Happy Diwali!
+
   
 ## 2020-11-13  
    
 - jasonbraganza: wrote my self a new Python program
+
   
 ## 2020-11-12  
    
 - jasonbraganza: managed to learn something, despite a chaotic day.  
+
   
 ## 2020-11-11  
    
 - jasonbraganza: [This says it all](https://cb.janusworx.com/notice/A15ihyIWDFPI4LH7yK).
+
   
 ## 2020-11-10  
    
 - jasonbraganza: was on a weeklong work trip. was mostly alone. had plenty of time for reflection.  
+
 
 ## 2020-11-04
 
