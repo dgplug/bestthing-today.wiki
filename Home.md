@@ -4,9 +4,17 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-11-22
 
+- jasonbraganza: had one of those nights. read two whole books, back to back.   
 - sahilister: volunteered for MiniDebConf.
-
-
+  
+## 2020-11-21  
+  
+- jasonbraganza: turned it support engineer for a friend. 
+  
+## 2020-11-20  
+  
+- jasonbraganza: finally figured out the bones of my python project. now to package it.
+  
 ## 2020-11-19  
   
 - jasonbraganza: made a ton of progress on my python project. rejigged my email newsletter template. wrote a new edition of the newsletter  
