@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-11-23
+
+- jasonbraganza: My [morning gratitude](https://cb.janusworx.com/notice/A1TZOsO2XVTCoCtIA4).  
+  
 ## 2020-11-22
 
 - jasonbraganza: had one of those nights. read two whole books, back to back.   
