@@ -2,16 +2,19 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-## 2020-11-23
-
-- jasonbraganza: My [morning gratitude](https://cb.janusworx.com/notice/A1TZOsO2XVTCoCtIA4).  
-- sahilister: did a bunch of stuff today.
-
+## 2020-11-24  
   
-## 2020-11-22
+- jasonbraganza: read two insightful posts on [first principles thinking](https://cb.janusworx.com/@jason/posts/A1XhjyIARa2JNtlh20) and [tackling procrastination](https://cb.janusworx.com/@jason/posts/A1XclfKNQN0NNMn39E)  
 
+## 2020-11-23  
+  
+- jasonbraganza: My [morning gratitude](https://cb.janusworx.com/notice/A1TZOsO2XVTCoCtIA4).  
+- sahilister: did a bunch of stuff today.  
+    
+## 2020-11-22  
+  
 - jasonbraganza: had one of those nights. read two whole books, back to back.   
-- sahilister: volunteered for MiniDebConf.
+- sahilister: volunteered for MiniDebConf.  
   
 ## 2020-11-21  
   
