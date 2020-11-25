@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+
+## 2020-11-25  
+  
+- jasonbraganza: got my phone replaced. Finally!
+  
 ## 2020-11-24  
   
 - jasonbraganza: read two insightful posts on [first principles thinking](https://cb.janusworx.com/@jason/posts/A1XhjyIARa2JNtlh20) and [tackling procrastination](https://cb.janusworx.com/@jason/posts/A1XclfKNQN0NNMn39E)  
