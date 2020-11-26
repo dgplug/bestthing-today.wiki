@@ -3,6 +3,11 @@ Write based on your IRC nickname, sorted order.
 
 
 
+
+## 2020-11-26  
+  
+- jasonbraganza: Found [Sheldon](http://www.sheldoncomics.com/new.html)  
+  
 ## 2020-11-25  
   
 - jasonbraganza: got my phone replaced. Finally!
