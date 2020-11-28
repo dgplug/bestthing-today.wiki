@@ -5,6 +5,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-11-28  
+  
+- jasonbraganza: worked all day. First 12 hour push on programming. Tired. The good kind.  
+  
 ## 2020-11-27  
   
 - jasonbraganza: getting comfortable with the daily grind. even if i don’t quite finish learning. i’ve now realised that even slow progress is progress.  
