@@ -4,6 +4,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-11-29  
+  
+- jasonbraganza: relaxed. Began watching Lovecraft Country!
 
 ## 2020-11-28  
   
