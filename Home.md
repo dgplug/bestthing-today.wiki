@@ -4,6 +4,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-11-30  
+  
+- jasonbraganza: read up on how to use my brand new [time block planner](https://cb.janusworx.com/notice/A1iI4QNW9zSVW4NCy0)  
+    
 ## 2020-11-29  
   
 - jasonbraganza: relaxed. Began watching [Lovecraft Country](https://youtu.be/eEvK1Zwi9XY)!
