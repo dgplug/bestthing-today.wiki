@@ -5,6 +5,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-12-02  
+  
+- jasonbraganza: Watched [Priyanka Saggu’s youtube video](https://www.youtube.com/watch?v=LnnFjscF4Wc&feature=youtu.be).
+  
 ## 2020-12-01  
   
 - jasonbraganza: First day with the timeblock planner. I realised how busy my life really is.
