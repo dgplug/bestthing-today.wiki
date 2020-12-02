@@ -4,6 +4,11 @@ Write based on your IRC nickname, sorted order.
 
 
 
+
+## 2020-12-01  
+  
+- jasonbraganza: First day with the timeblock planner. I realised how busy my life really is.
+  
 ## 2020-11-30  
   
 - jasonbraganza: read up on how to use my brand new [time block planner](https://cb.janusworx.com/notice/A1iI4QNW9zSVW4NCy0)  
