@@ -5,6 +5,9 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-12-04  
+  
+- jasonbraganza: more bike coaching!
 
 ## 2020-12-03  
   
