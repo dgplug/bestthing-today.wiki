@@ -5,6 +5,15 @@ Write based on your IRC nickname, sorted order.
 
 
 
+
+## 2020-12-06  
+  
+- jasonbraganza: Mummy made biryani!
+  
+## 2020-12-05  
+  
+- jasonbraganza: had a delightful life coaching session, helping young friends on IRC.
+  
 ## 2020-12-04  
   
 - jasonbraganza: more bike coaching!
