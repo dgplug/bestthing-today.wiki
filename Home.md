@@ -6,6 +6,11 @@ Write based on your IRC nickname, sorted order.
 
 
 
+
+## 2020-12-07  
+  
+- jasonbraganza: disassembled an old laptop!  
+  
 ## 2020-12-06  
   
 - jasonbraganza: Mummy made biryani!
