@@ -7,6 +7,12 @@ Write based on your IRC nickname, sorted order.
 
 
 
+
+
+## 2020-12-08  
+  
+- jasonbraganza: made [gajar ka halwa](https://cb.janusworx.com/notice/A1yusNjCiCghZUedI8)  
+  
 ## 2020-12-07  
   
 - jasonbraganza: disassembled an old laptop!  
