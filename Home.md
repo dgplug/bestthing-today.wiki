@@ -15,7 +15,8 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-12-10  
   
-- jasonbraganza: everything went to plan, for once :)  
+- jasonbraganza: everything went to plan, for once :) 
+- Finished the amazing TLS training.
 
 ## 2020-12-09  
   
