@@ -9,6 +9,18 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-12-11  
+  
+- jasonbraganza: and everything went to pot today :joy: decided to just rest.   
+
+## 2020-12-10  
+  
+- jasonbraganza: everything went to plan, for once :)  
+
+## 2020-12-09  
+  
+- jasonbraganza: Abby and I made a funny photo of me for a friends’ collage  
+  
 ## 2020-12-08  
   
 - jasonbraganza: made [gajar ka halwa](https://cb.janusworx.com/notice/A1yusNjCiCghZUedI8)  
