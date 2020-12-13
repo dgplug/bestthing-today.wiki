@@ -9,6 +9,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2020-12-12  
+  
+- jasonbraganza: Mentored and advised two friends in two days. Feels good to help
+
 ## 2020-12-11  
   
 - jasonbraganza: and everything went to pot today :joy: decided to just rest.   
