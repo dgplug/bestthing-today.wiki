@@ -2,106 +2,127 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-12-15
 
-
-
-
-
+- sahilister: Bunch of stuff happened since I last mentioned here. To bring up to speed, got [contributor access](https://github.com/tldr-pages/tldr/issues/4994) to [tldr-pages](https://github.com/tldr-pages/tldr), became maintainer of a [Debian package](https://tracker.debian.org/pkg/fasttrack-archive-keyring) and got internship in a company. Presently, volunteering for [MDCO India 2021](https://in2021.mini.debconf.org/), a jitsi crowdfunding campaign and packaging stuff for debian. _(hey Jason o/, how're you?)_
 
 
 ## 2020-12-12  
   
 - jasonbraganza: Mentored and advised two friends in two days. Feels good to help
 
+
 ## 2020-12-11  
   
 - jasonbraganza: and everything went to pot today :joy: decided to just rest.   
+
 
 ## 2020-12-10  
   
 - jasonbraganza: everything went to plan, for once :) 
 - Finished the amazing TLS training.
 
+
 ## 2020-12-09  
   
 - jasonbraganza: Abby and I made a funny photo of me for a friends’ collage  
   
+
 ## 2020-12-08  
   
 - jasonbraganza: made [gajar ka halwa](https://cb.janusworx.com/notice/A1yusNjCiCghZUedI8)  
   
+
 ## 2020-12-07  
   
 - jasonbraganza: disassembled an old laptop!  
   
+
 ## 2020-12-06  
   
 - jasonbraganza: Mummy made biryani!
   
+
 ## 2020-12-05  
   
 - jasonbraganza: had a delightful life coaching session, helping young friends on IRC.
   
+
 ## 2020-12-04  
   
 - jasonbraganza: more bike coaching!
+
 
 ## 2020-12-03  
   
 - jasonbraganza: began teaching Abby how to ride a motorbike  
   
+
 ## 2020-12-02  
   
 - jasonbraganza: Watched [Priyanka Saggu’s youtube video](https://www.youtube.com/watch?v=LnnFjscF4Wc&feature=youtu.be).
   
+
 ## 2020-12-01  
   
 - jasonbraganza: First day with the timeblock planner. I realised how busy my life really is.
   
+
 ## 2020-11-30  
   
 - jasonbraganza: read up on how to use my brand new [time block planner](https://cb.janusworx.com/notice/A1iI4QNW9zSVW4NCy0)  
     
+
 ## 2020-11-29  
   
 - jasonbraganza: relaxed. Began watching [Lovecraft Country](https://youtu.be/eEvK1Zwi9XY)!
+
 
 ## 2020-11-28  
   
 - jasonbraganza: worked all day. First 12 hour push on programming. Tired. The good kind.  
   
+
 ## 2020-11-27  
   
 - jasonbraganza: getting comfortable with the daily grind. even if i don’t quite finish learning. i’ve now realised that even slow progress is progress.  
   
+
 ## 2020-11-26  
   
 - jasonbraganza: Found [Sheldon](http://www.sheldoncomics.com/new.html)  
   
+
 ## 2020-11-25  
   
 - jasonbraganza: got my phone replaced. Finally!
   
+
 ## 2020-11-24  
   
 - jasonbraganza: read two insightful posts on [first principles thinking](https://cb.janusworx.com/@jason/posts/A1XhjyIARa2JNtlh20) and [tackling procrastination](https://cb.janusworx.com/@jason/posts/A1XclfKNQN0NNMn39E)  
+
 
 ## 2020-11-23  
   
 - jasonbraganza: My [morning gratitude](https://cb.janusworx.com/notice/A1TZOsO2XVTCoCtIA4).  
 - sahilister: did a bunch of stuff today.  
     
+
 ## 2020-11-22  
   
 - jasonbraganza: had one of those nights. read two whole books, back to back.   
 - sahilister: volunteered for MiniDebConf.  
   
+
 ## 2020-11-21  
   
 - jasonbraganza: turned it support engineer for a friend. 
   
+
 ## 2020-11-20  
   
+
 - jasonbraganza: finally figured out the bones of my python project. now to package it.
   
 ## 2020-11-19  
