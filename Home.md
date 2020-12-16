@@ -2,6 +2,12 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+
+
+## 2020-12-16
+  
+- jasonbraganza: more fires to put out. glad i have friends and family who are amazingly supportive!  
+  
 ## 2020-12-15
   
 - jasonbraganza: the best part today is just writing this note here. too many fires to put out today. am just glad the day has ended :joy: 
