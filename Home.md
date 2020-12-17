@@ -6,7 +6,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2020-12-17  
   
-- jasonbraganza: cooked!
+- jasonbraganza: cooked! Did French and English lessons
   
 ## 2020-12-16  
   
