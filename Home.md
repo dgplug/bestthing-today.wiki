@@ -5,12 +5,13 @@ Write based on your IRC nickname, sorted order.
 ## 2020-12-17  
   
 - jasonbraganza: cooked! Did French and English lessons
+- sahilister: internet.
 
   
 ## 2020-12-16  
   
 - jasonbraganza: more fires to put out. glad i have friends and family who are amazingly supportive!  
-- sahilister: got appreciated for the all the community work, felt nice. Recieved a book in prize, not sure when going to read this one but recieving something always excites.
+- sahilister: got appreciated for the all the community work, felt nice. Received a book in prize, not sure when going to read this one but recieving something always excites.
 
   
 ## 2020-12-15
