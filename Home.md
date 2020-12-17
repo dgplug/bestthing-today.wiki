@@ -2,20 +2,21 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-
-
 ## 2020-12-17  
   
 - jasonbraganza: cooked! Did French and English lessons
+
   
 ## 2020-12-16  
   
 - jasonbraganza: more fires to put out. glad i have friends and family who are amazingly supportive!  
+- sahilister: got appreciated for the all the community work, felt nice. Recieved a book in prize, not sure when going to read this one but recieving something always excites.
+
   
 ## 2020-12-15
   
 - jasonbraganza: the best part today is just writing this note here. too many fires to put out today. am just glad the day has ended :joy: 
-- sahilister: Bunch of stuff happened since I last mentioned here. To bring up to speed, got [contributor access](https://github.com/tldr-pages/tldr/issues/4994) to [tldr-pages](https://github.com/tldr-pages/tldr), became maintainer of a [Debian package](https://tracker.debian.org/pkg/fasttrack-archive-keyring) and got internship in a company. Presently, volunteering for [MDCO India 2021](https://in2021.mini.debconf.org/), a jitsi crowdfunding campaign and packaging stuff for debian. _(hey Jason o/, how're you? - aal ij well :stuck_out_tongue: - jb)_
+- sahilister: Bunch of stuff happened since I last mentioned here. To bring up to speed, got [contributor access](https://github.com/tldr-pages/tldr/issues/4994) to [tldr-pages](https://github.com/tldr-pages/tldr), became maintainer of a [Debian package](https://tracker.debian.org/pkg/fasttrack-archive-keyring) and got internship in a company. Presently, volunteering for [MDCO India 2021](https://in2021.mini.debconf.org/), a jitsi crowdfunding campaign and packaging stuff for debian. _(hey Jason o/, how're you? - aal ij well :stuck_out_tongue: - jb. well and beating, trying to get back to old routine - s )_
   
 ## 2020-12-14  
   
