@@ -4,7 +4,11 @@ Write based on your IRC nickname, sorted order.
 
 
 
-## 2020-12-16
+## 2020-12-17  
+  
+- jasonbraganza: cooked!
+  
+## 2020-12-16  
   
 - jasonbraganza: more fires to put out. glad i have friends and family who are amazingly supportive!  
   
