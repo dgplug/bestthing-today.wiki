@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-12-18  
+  
+- jasonbraganza: Binge watched three episodes of the new season of [The Expanse](https://youtu.be/caLji74IIp4)  
+  
 ## 2020-12-17  
   
 - jasonbraganza: cooked! Did French and English lessons
