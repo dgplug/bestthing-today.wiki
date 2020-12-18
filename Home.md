@@ -5,7 +5,9 @@ Write based on your IRC nickname, sorted order.
 ## 2020-12-18  
   
 - jasonbraganza: Binge watched three episodes of the new season of [The Expanse](https://youtu.be/caLji74IIp4)  
-  
+- sahilister: the thought of accepting accomplishments, the realization.
+
+
 ## 2020-12-17  
   
 - jasonbraganza: cooked! Did French and English lessons
