@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-12-19
+
+- sahilister: a good project viva.
+
+
 ## 2020-12-18  
   
 - jasonbraganza: Binge watched three episodes of the new season of [The Expanse](https://youtu.be/caLji74IIp4)  
