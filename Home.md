@@ -2,9 +2,14 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2020-12-20  
+  
+- jasonbraganza: relaxed.  
+  
 ## 2020-12-19
-
-- sahilister: a good project viva.
+  
+- jasonbraganza: chatted for *hours* with an old friend.  
+- sahilister: a good project viva.  
 
 
 ## 2020-12-18  
