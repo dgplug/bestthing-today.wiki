@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+
+## 2020-12-23  
+  
+- jasonbraganza: Adieu for now! I shall be back after Jan 10th. Merry Christmas and a Happy New Year, all! :)    
+  
 ## 2020-12-22  
   
 - jasonbraganza: finished watching Go videos
