@@ -2,7 +2,7 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
-## 2020-12-23
+## 2020-12-27
 
 - j605: read the backlog of the best-things I have missed and also trying to get some positivity back after feeling lonely during quarantine holidays. Read The Total Money Makeover in 4 days and felt like I had similar advice from my parents growing up and feeling blessed that I didn't need to go deep into debt to realize some of the lessons.
 
