@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2021-01-22  
+  
+- jasonbraganza: feel blessed to have friends who indulge you in all the small things
+
 ## 2021-01-21  
   
 - jasonbraganza: Time to start the new year with gratitude! I have begun reading books :)   
