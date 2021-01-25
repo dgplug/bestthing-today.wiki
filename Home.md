@@ -2,6 +2,18 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+## 2021-01-25  
+  
+- jasonbraganza: Reworked my cv. I remember my rusty LaTeX skills :)
+
+## 2021-01-24  
+  
+- jasonbraganza: Binge watched Dirk Gently
+
+## 2021-01-23  
+  
+- jasonbraganza: Began learning the basics of Kubernetes
+
 ## 2021-01-22  
   
 - jasonbraganza: feel blessed to have friends who indulge you in all the small things
