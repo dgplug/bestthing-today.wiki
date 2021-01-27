@@ -1,7 +1,11 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
 
+## 2021-01-27  
+  
+- jasonbraganza: Found all of [Steve Job’s All Things D interviews](https://cb.janusworx.com/notice/A3eqSRVrWqw6EyYouu)
 
+#mjbgratitudejournal 
 
 ## 2021-01-26  
   
