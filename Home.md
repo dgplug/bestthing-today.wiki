@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
 
 
+
+## 2021-01-26  
+  
+- jasonbraganza: Worked a full, full day. 
+
 ## 2021-01-25  
   
 - jasonbraganza: Reworked my cv. I remember my rusty LaTeX skills :)
