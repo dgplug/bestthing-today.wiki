@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
   
   
+
+## 2021-01-28  
+   
+- jasonbraganza: Made a big ask in a long time. So happy to see my friends all helping me out with no reservations!  
+  
 ## 2021-01-27  
   
 - jasonbraganza: Found all of [Steve Job’s All Things D interviews](https://cb.janusworx.com/notice/A3eqSRVrWqw6EyYouu)
