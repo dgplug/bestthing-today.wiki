@@ -3,6 +3,10 @@ Write based on your IRC nickname, sorted order.
   
   
 
+2021-01-30  
+  
+- jasonbraganza: learnt the basics of github actions (and ci/cd) in general  
+  
 ## 2021-01-29  
   
 - jasonbraganza: spent a day, having fun on irc.  
