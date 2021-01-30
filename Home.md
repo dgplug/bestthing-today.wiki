@@ -3,7 +3,7 @@ Write based on your IRC nickname, sorted order.
   
   
 
-2021-01-30  
+## 2021-01-30  
   
 - jasonbraganza: learnt the basics of github actions (and ci/cd) in general  
   
