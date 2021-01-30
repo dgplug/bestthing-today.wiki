@@ -3,6 +3,10 @@ Write based on your IRC nickname, sorted order.
   
   
 
+## 2021-01-29  
+  
+- jasonbraganza: spent a day, having fun on irc.  
+  
 ## 2021-01-28  
    
 - jasonbraganza: Made a big ask in a long time. So happy to see my friends all helping me out with no reservations!  
