@@ -3,6 +3,11 @@ Write based on your IRC nickname, sorted order.
   
   
 
+## 2021-02-01  
+  
+- jasonbraganza: wrote my first newsletter post of the year. go read.  
+https://janusworx.com/blog/what-to-read-how-to-read-recommendations-from-folks-i-admire-and-follow-2021-edition/
+  
 ## 2021-01-30  
   
 - jasonbraganza: learnt the basics of github actions (and ci/cd) in general  
