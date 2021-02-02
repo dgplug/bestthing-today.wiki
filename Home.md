@@ -3,6 +3,10 @@ Write based on your IRC nickname, sorted order.
   
   
 
+## 2021-02-02  
+  
+- jasonbraganza: learnt about container based linux distributions  
+  
 ## 2021-02-01  
   
 - jasonbraganza: wrote my first newsletter post of the year. go read.  
