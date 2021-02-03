@@ -3,6 +3,10 @@ Write based on your IRC nickname, sorted order.
   
   
 
+## 2021-02-03
+  
+- jasonbraganza: got a lovely book as a gift! reading and sharing is great 😂   
+  
 ## 2021-02-02  
   
 - jasonbraganza: learnt about container based linux distributions  
