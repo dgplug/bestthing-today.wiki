@@ -5,7 +5,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2021-02-03
   
-- jasonbraganza: got a lovely book as a gift! reading and sharing is great 😂   
+- jasonbraganza: got a [lovely book](https://cb.janusworx.com/notice/A3th2GafCNWZvfwxiC) as a gift! reading and sharing is great 😂   
   
 ## 2021-02-02  
   
