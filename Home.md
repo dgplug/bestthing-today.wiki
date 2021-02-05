@@ -5,7 +5,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2021-02-04  
   
--jasonbraganza: helped a friend get over a health hump. makes me glad :) on a short break. will be back on the 16th.  
+- jasonbraganza: helped a friend get over a health hump. makes me glad :) on a short break. will be back on the 16th.  
   
 ## 2021-02-03
   
