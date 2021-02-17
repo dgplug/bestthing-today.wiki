@@ -7,7 +7,11 @@ Write based on your IRC nickname, sorted order.
   
 - jasonbraganza: got back from a small vacation to [beautiful Arunachal!](https://janusworx.com/images/2021/IMG_1265.jpg)  
 Understood what [sympatheia](https://dailystoic.com/what-is-sympatheia-and-why-its-important/) really means  
-  
+
+## 2021-02-16
+
+- kushal: Almost finished "We Are Bellingcat"
+ 
 ## 2021-02-04  
   
 - jasonbraganza: helped a friend get over a health hump. makes me glad :) on a short break. will be back on the 16th.  
