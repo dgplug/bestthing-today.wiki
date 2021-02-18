@@ -5,6 +5,10 @@ Write based on your IRC nickname, sorted order.
 
 ## 2021-02-17  
   
+- jasonbraganza: spoke to a friend for an hour.
+  
+## 2021-02-16  
+  
 - jasonbraganza: got back from a small vacation to [beautiful Arunachal!](https://janusworx.com/images/2021/IMG_1265.jpg)  
 Understood what [sympatheia](https://dailystoic.com/what-is-sympatheia-and-why-its-important/) really means  
 
