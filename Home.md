@@ -6,6 +6,7 @@ Write based on your IRC nickname, sorted order.
 ## 2021-02-17  
   
 - jasonbraganza: spoke to a friend for an hour.
+- kushal: Received a very kind help from someone on Internet
     
 ## 2021-02-16
   
