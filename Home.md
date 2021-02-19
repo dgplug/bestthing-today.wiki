@@ -7,6 +7,7 @@ Write based on your IRC nickname, sorted order.
   
 - jasonbraganza: got rejected for a job.
 - kushal: Jumped around in rain along with daughter, for pure fun.
+- Anwesha: Having more fun with list comprehesion
   
 ## 2021-02-17  
   
