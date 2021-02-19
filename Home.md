@@ -3,6 +3,10 @@ Write based on your IRC nickname, sorted order.
   
   
 
+## 2021-02-18  
+  
+- jasonbraganza: got rejected for a job.  
+  
 ## 2021-02-17  
   
 - jasonbraganza: spoke to a friend for an hour.
