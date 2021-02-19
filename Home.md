@@ -5,7 +5,8 @@ Write based on your IRC nickname, sorted order.
 
 ## 2021-02-18  
   
-- jasonbraganza: got rejected for a job.  
+- jasonbraganza: got rejected for a job.
+- kushal: Jumped around in rain along with daughter, for pure fun.
   
 ## 2021-02-17  
   
