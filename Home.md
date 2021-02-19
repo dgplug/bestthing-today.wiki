@@ -3,11 +3,16 @@ Write based on your IRC nickname, sorted order.
   
   
 
+## 2021-02-19
+  
+- jasonbraganza: created and pushed my first container to docker  
+  
 ## 2021-02-18  
   
+- Anwesha: Having more fun with list comprehesion  
 - jasonbraganza: got rejected for a job.
 - kushal: Jumped around in rain along with daughter, for pure fun.
-- Anwesha: Having more fun with list comprehesion
+
   
 ## 2021-02-17  
   
