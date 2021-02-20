@@ -3,6 +3,10 @@ Write based on your IRC nickname, sorted order.
   
   
 
+## 2021-02-20
+  
+- jasonbraganza: [I preordered Cal Newport’s, A World without Email.](https://janusworx.com/blog/yes-i-preordered-cal-newports-a-world-without-email/)
+  
 ## 2021-02-19
   
 - jasonbraganza: created and pushed my first container to docker  
