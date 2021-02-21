@@ -3,6 +3,10 @@ Write based on your IRC nickname, sorted order.
   
   
 
+## 2021-02-21  
+  
+- jasonbraganza: Figured out how to get a whole planet published using docker and github actions  
+  
 ## 2021-02-20
   
 - jasonbraganza: [I preordered Cal Newport’s, A World without Email.](https://janusworx.com/blog/yes-i-preordered-cal-newports-a-world-without-email/)
