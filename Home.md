@@ -3,6 +3,10 @@ Write based on your IRC nickname, sorted order.
   
   
 
+## 2021-02-22  
+  
+- jasonbraganza: had a good day, practicing docker and spelunking through code.  
+  
 ## 2021-02-21  
   
 - jasonbraganza: Figured out how to get a whole planet published using docker and github actions  
