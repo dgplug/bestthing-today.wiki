@@ -3,6 +3,10 @@ Write based on your IRC nickname, sorted order.
   
   
 
+## 2021-02-23  
+  
+- jasonbraganza: learnt some bash  
+  
 ## 2021-02-22  
   
 - jasonbraganza: had a good day, practicing docker and spelunking through code.  
