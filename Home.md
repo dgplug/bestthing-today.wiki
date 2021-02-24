@@ -5,7 +5,8 @@ Write based on your IRC nickname, sorted order.
 
 ## 2021-02-23  
   
-- jasonbraganza: learnt some bash  
+- jasonbraganza: learnt some bash
+- kushal: After being stuck for 7 hours in debugging an issue, Lennart jumped in solved the problem for me. 
   
 ## 2021-02-22  
   
