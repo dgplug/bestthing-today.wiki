@@ -6,7 +6,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2021-02-26
   
--jasonbraganza: did nothing  
+- jasonbraganza: did nothing  
   
 ## 2021-02-25  
   
