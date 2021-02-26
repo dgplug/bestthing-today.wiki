@@ -4,6 +4,10 @@ Write based on your IRC nickname, sorted order.
   
 
 
+## 2021-02-25  
+  
+- jasonbraganza: did nothing  
+  
 ## 2021-02-24  
   
 - jasonbraganza: wrote a [eulogy for my grandmother](https://janusworx.com/blog/a-eulogy-for-mai/) who i lost today  
