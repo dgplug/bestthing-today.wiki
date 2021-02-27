@@ -4,6 +4,10 @@ Write based on your IRC nickname, sorted order.
   
 
 
+## 2021-02-27  
+  
+- jasonbraganza: watched [1% Better Every Day](https://youtu.be/mNeXuCYiE0U)
+  
 ## 2021-02-26
   
 - jasonbraganza: did nothing  
