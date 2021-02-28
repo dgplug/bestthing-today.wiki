@@ -4,6 +4,10 @@ Write based on your IRC nickname, sorted order.
   
 
 
+## 2021-02-28  
+  
+- jasonbraganza: made the monthly budget and (re)organised my music  
+  
 ## 2021-02-27  
   
 - jasonbraganza: watched [1% Better Every Day](https://youtu.be/mNeXuCYiE0U)
