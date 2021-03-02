@@ -4,6 +4,10 @@ Write based on your IRC nickname, sorted order.
   
 
 
+## 2021-03-01  
+  
+- jasonbraganza: wrote the newsletter
+  
 ## 2021-02-28  
   
 - jasonbraganza: made the monthly budget and (re)organised my music  
