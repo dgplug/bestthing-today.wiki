@@ -4,6 +4,10 @@ Write based on your IRC nickname, sorted order.
   
 
 
+## 2021-03-02  
+  
+- jasonbraganza: got back to work. first day went well
+  
 ## 2021-03-01  
   
 - jasonbraganza: wrote the newsletter
