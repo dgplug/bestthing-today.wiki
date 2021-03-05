@@ -7,7 +7,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2021-03-04  
   
-- jasonbraganza: wrote some bash.  
+- jasonbraganza: wrote some bash. (ooh, also had my biggest weight drop in months. fingers crossed, it holds :joy:)   
   
 ## 2021-03-03  
   
