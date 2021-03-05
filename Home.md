@@ -5,6 +5,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2021-03-04  
+  
+- jasonbraganza: wrote some bash.  
+  
 ## 2021-03-03  
   
 - jasonbraganza: spoke to a friend for an hour.  
