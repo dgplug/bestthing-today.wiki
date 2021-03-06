@@ -5,6 +5,14 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2021-03-06  
+  
+- jasonbraganza: learnt a lot of bash
+
+## 2021-03-05  
+  
+- jasonbraganza: learnt a lot of bash
+  
 ## 2021-03-04  
   
 - jasonbraganza: wrote some bash. (ooh, also had my biggest weight drop in months. fingers crossed, it holds :joy:)   
