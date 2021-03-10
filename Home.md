@@ -5,6 +5,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2021-03-09  
+  
+- jasonbraganza: modified and *almost* got a bash script to work, the way i wanted it to
+  
 ## 2021-03-08  
   
 - jasonbraganza: got my little scooter serviced  
