@@ -5,6 +5,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2021-03-11  
+  
+- jasonbraganza: got the bash script to work!  
+  
 ## 2021-03-10  
   
 - jasonbraganza: wrote a copy of the newsletter  
