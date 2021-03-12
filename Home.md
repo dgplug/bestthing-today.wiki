@@ -5,6 +5,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2021-03-12  
+  
+- jasonbraganza: helped a friend get over their fear of doggies!  
+  
 ## 2021-03-11  
   
 - jasonbraganza: got the bash script to work!  
