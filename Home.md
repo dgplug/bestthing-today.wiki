@@ -5,6 +5,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2021-03-14  
+  
+- jasonbraganza: Lunch at mum’s!  
+  
 ## 2021-03-13  
   
 - jasonbraganza: Sayan gifted me with a couple of hours of his time the other day, helping untangle git errors. I was happy to pay it forward today, helping a young friend untangle sysadmin errors  
