@@ -5,6 +5,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2021-03-16  
+  
+- jasonbraganza: wrote up a newsletter
+  
 ## 2021-03-15  
   
 - jasonbraganza: Made progress, learning TDD
