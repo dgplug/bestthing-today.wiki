@@ -5,6 +5,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2021-03-17  
+  
+- jasonbraganza: too upset by a setback, so went and walked 20000 leisurely steps today, listening to a *lot* of Richard Marx, now that I’ve figured out an app that plays flacs and alacs on my iphone.  
+  
 ## 2021-03-16  
   
 - jasonbraganza: wrote up a newsletter
