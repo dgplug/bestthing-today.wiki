@@ -5,6 +5,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2021-03-18  
+  
+- jasonbraganza: learnt the basics of working with the python ecosystem as a whole and the basics of continuous integration
+  
 ## 2021-03-17  
   
 - jasonbraganza: too upset by a setback, so went and walked 20000 leisurely steps today, listening to a *lot* of Richard Marx, now that I’ve figured out an app that plays flacs and alacs on my iphone.  
