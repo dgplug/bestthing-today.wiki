@@ -5,6 +5,18 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2021-03-21  
+  
+- jasonbraganza: started and finished [Reuven Lerner’s Ace Python Interviews.](https://store.lerner.co.il/ace-python-interviews)
+  
+## 2021-03-20  
+  
+- jasonbraganza: made progress with a large-ish chapter in the TDD book
+  
+## 2021-03-19  
+  
+- jasonbraganza: spend the day learning about the basics of Django. the software, not the musician.  
+  
 ## 2021-03-18  
   
 - jasonbraganza: learnt the basics of working with the python ecosystem as a whole and the basics of continuous integration
