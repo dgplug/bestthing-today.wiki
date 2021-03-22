@@ -5,6 +5,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2021-03-22
+  
+- jasonbraganza: learnt to make chapatis  
+  
 ## 2021-03-21  
   
 - jasonbraganza: started and finished [Reuven Lerner’s Ace Python Interviews.](https://store.lerner.co.il/ace-python-interviews)
