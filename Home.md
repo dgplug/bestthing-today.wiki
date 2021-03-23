@@ -5,6 +5,10 @@ Write based on your IRC nickname, sorted order.
 
 
 
+## 2021-03-23  
+  
+- jasonbraganza: [my first code pr got merged!](https://github.com/kinvolk/init/pull/37)  
+
 ## 2021-03-22
   
 - jasonbraganza: learnt to make chapatis  
