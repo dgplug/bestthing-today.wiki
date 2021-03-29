@@ -4,7 +4,12 @@ Write based on your IRC nickname, sorted order.
   
 
 
-
+## 2021-03-24 to 2021-03-29  
+  
+- jasonbraganza: grateful that i can function well, in times of crisis. two parents are really sick, one extremely so, in hospital.  
+grateful that i have the mindspace and the margin to think through it all  
+also grateful that this time, i am eating properly and well, instead of being mindless, like in times past.  
+  
 ## 2021-03-23  
   
 - jasonbraganza: [my first code pr got merged!](https://github.com/kinvolk/init/pull/37)  
