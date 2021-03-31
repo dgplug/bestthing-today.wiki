@@ -4,6 +4,10 @@ Write based on your IRC nickname, sorted order.
   
 
 
+## 2021-03-30  
+  
+- jasonbraganza: ran lots of errands. got quite a bit of stuff out of the way. 
+
 ## 2021-03-24 to 2021-03-29  
   
 - jasonbraganza: grateful that i can function well, in times of crisis. two parents are really sick, one extremely so, in hospital.  
