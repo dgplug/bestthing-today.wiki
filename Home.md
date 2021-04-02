@@ -4,6 +4,10 @@ Write based on your IRC nickname, sorted order.
   
 
 
+## 2021-04-01  
+
+- jasonbraganza: wrote a newsletter
+  
 ## 2021-03-31  
   
 - jasonbraganza: mentored a young friend and an old friend, both on the same day :joy:   
