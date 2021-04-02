@@ -4,6 +4,10 @@ Write based on your IRC nickname, sorted order.
   
 
 
+## 2021-04-02  
+  
+- jasonbraganza: one of the parents, has begun recovering  
+  
 ## 2021-04-01  
 
 - jasonbraganza: wrote a newsletter
