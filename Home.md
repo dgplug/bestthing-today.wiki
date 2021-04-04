@@ -4,6 +4,10 @@ Write based on your IRC nickname, sorted order.
   
 
 
+## 2021-04-03  
+  
+- jasonbraganza: had some time to focus enough to finish a whole book on javascript  
+  
 ## 2021-04-02  
   
 - jasonbraganza: one of the parents, has begun recovering  
