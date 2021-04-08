@@ -4,6 +4,10 @@ Write based on your IRC nickname, sorted order.
   
 
 
+## 2021-04-08  
+   
+- jasonbraganza: brought my parent home from hospital.  
+  
 ## 2021-04-07  
    
 - jasonbraganza: just happy i got through another day.   
