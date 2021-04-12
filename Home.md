@@ -4,6 +4,10 @@ Write based on your IRC nickname, sorted order.
   
 
 
+## 2021-04-09 - 2021-04-11    
+  
+- jasonbraganza: spent time getting parent settled in and picking up the pieces of my life.
+  
 ## 2021-04-08  
    
 - jasonbraganza: brought my parent home from hospital.  
