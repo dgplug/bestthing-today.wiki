@@ -10,7 +10,7 @@ Write based on your IRC nickname, sorted order.
 
 ## 2021-04-13  
    
-- jasonbraganza: had fun trolling friends with my [twenty four year old resume.](https://cb.janusworx.com/notice/A6A2zze9BmZ9AWR0YS)*(the resume is twenty four, now me :stuck_out_tongue: )*  
+- jasonbraganza: had fun trolling friends with my [twenty four year old resume.](https://cb.janusworx.com/notice/A6A2zze9BmZ9AWR0YS)*(the resume is twenty four, not me :stuck_out_tongue: )*  
   
 ## 2021-04-12  
    
