@@ -4,6 +4,10 @@ Write based on your IRC nickname, sorted order.
   
 
 
+## 2021-04-16  
+  
+- jasonbraganza: helped a friend teach a lot more friends  
+  
 ## 2021-04-15  
    
 - jasonbraganza: learning C basics.  
