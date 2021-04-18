@@ -7,7 +7,8 @@ Write based on your IRC nickname, sorted order.
 - jasonbraganza: finished watching all the videos for [Harvard’s CS50](https://www.youtube.com/playlist?list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8)
 without a doubt this has changed my life for the better.  
 the only course with bigger impact is Barb Oakley’s [Learning How to Learn](https://www.youtube.com/playlist?list=PL-9r0qXR0Kq1TA2W6SpKLYZTP-_xfbebw).  
-  
+
+
 on a related note [the 2020 CS50 classical musical piece](https://www.youtube.com/watch?v=OYDVxOKbbaE)  for the intro/outro is now seared into my brain as a mark of doing something hard and succeeding. And then seeing that young folk, who trained hard did this inspires me even more
 
 ## 2021-04-16  
