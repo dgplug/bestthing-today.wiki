@@ -2,6 +2,14 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
   
   
+## 2021-04-19  
+  
+- jasonbraganza: helped ma get vaccinated against the corona virus. that is a *load* off of my mind! nothing can be better today :)   
+  
+## 2021-04-18  
+  
+- jasonbraganza: worked my way through a lot of CS50W videos  
+  
 ## 2021-04-17  
   
 - jasonbraganza: finished watching all the videos for [Harvard’s CS50](https://www.youtube.com/playlist?list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8)
