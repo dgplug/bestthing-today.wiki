@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
   
   
+## 2021-04-20  
+  
+- jasonbraganza: started up with my [#cnc2021](https://janusworx.com/blog/starting-up-cnc2021/) journey
+  
 ## 2021-04-19  
   
 - jasonbraganza: helped ma get vaccinated against the corona virus. that is a *load* off of my mind! nothing can be better today :)   
