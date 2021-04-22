@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
   
   
+## 2021-04-22  
+  
+- jasonbraganza: began phase two of my programming journey. to write a lot more code.  
+  
 ## 2021-04-21  
   
 - jasonbraganza: did nothing  
