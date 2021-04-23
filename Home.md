@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
   
   
+## 2021-04-23  
+  
+- jasonbraganza: I got an [awesome gift](https://cb.janusworx.com/notice/A6WxZyAup886djJ5jk). Thank you Book Santa!  
+  
 ## 2021-04-22  
   
 - jasonbraganza: began phase two of my programming journey. to write a lot more code.  
