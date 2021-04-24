@@ -1,6 +1,10 @@
 Write down the best thing you did today. Feel free to write more than one line if you want to.
 Write based on your IRC nickname, sorted order.
   
+
+## 2021-04-24  
+  
+- jasonbraganza: [Grateful, for Abby’s flowers that bloom daily!](https://cb.janusworx.com/media/f653c7652d862fd2da7db7f0a6243d67c7114b9713ad967012c6a17912ca318d.jpg)  
   
 ## 2021-04-23  
   
