@@ -2,6 +2,10 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
   
 
+## 2021-05-06  
+  
+- jasonbraganza: learnt the basics of Jekyll
+  
 ## 2021-05-04  
   
 - jasonbraganza: Grateful for a good day of studying.
