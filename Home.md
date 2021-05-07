@@ -2,6 +2,11 @@ Write down the best thing you did today. Feel free to write more than one line i
 Write based on your IRC nickname, sorted order.
   
 
+## 2021-05-07  
+
+- jasonbraganza: [found a hidden flower](https://cb.janusworx.com/media/873c96f2ae9e9601eefc66e3f54508d26b140c079d324f47bc47d8905a049184.jpg) :)  
+ever grateful for my better half who tends to them :)  
+  
 ## 2021-05-06  
   
 - jasonbraganza: learnt the basics of Jekyll
