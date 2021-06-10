@@ -4,8 +4,8 @@ Write based on your IRC nickname, sorted order.
 
 ## 2021-06-10    
   
-- jasonbraganza: came here to wave a sad goodbye to this wiki. Grateful that it’s helped me so much with my life.
-Need to simplify my life though, because I’ve over committed to so many things. So many good things. But still too many for my addled brain to handle. So, [via negativa](https://www.artofmanliness.com/articles/via-negativa-adding-to-your-life-by-subtracting/) 
+- jasonbraganza: came here to wave a sad goodbye to this wiki. Grateful that it’s helped me so much with my life.  
+Need to simplify my life though, because I’ve over committed to so many things. So many good things. But still too many for my addled brain to handle. So, [via negativa.](https://www.artofmanliness.com/articles/via-negativa-adding-to-your-life-by-subtracting/) 
   
 ## 2021-05-07  
 
